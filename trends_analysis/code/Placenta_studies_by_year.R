@@ -7,7 +7,7 @@
 #   2) Number of placenta samples submitted to GEO by year
 # ------
 
-# Data sheet last downloaded: June 23, 2026
+# Data sheet last downloaded: October 16, 2026
 
 # Install and load packages
 library(dplyr)
