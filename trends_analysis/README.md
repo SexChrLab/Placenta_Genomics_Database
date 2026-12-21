@@ -8,7 +8,7 @@ This directory contains code, figures, and supplementary material for analyzing 
 ├── Final_repository_metadata_combined_dbs.xlsx   # input data (other repositories)
 ├── Additional_db_ai_answers.xlsx                 # input data (AI answers for other repositories)
 ├── code/
-│   ├── *.R                                       # one script per figure
+│   ├── *.R                                       # one script per figure panel
 │   └── files_used_in_code/                       # lookup tables and other files used by the scripts
 │       ├── geo_tissue_summaries/                 # GEO search results for each tissue
 │       └── tissue_repository_database/           # study lists for each tissue in the other repositories
@@ -22,7 +22,7 @@ Most scripts read the spreadsheets from the top level of this directory. All scr
 
 * *geo_completed_sheet.xlsx* (GEO entries, "Answers" sheet; last downloaded 11-04-2026)
 * *Final_repository_metadata_combined_dbs.xlsx* (entries from the other repositories, one sheet per repository; last downloaded 11-06-2026)
-* *Additional_db_ai_answers.xlsx* (AI answers for the papers linked to entries in the other repositories, one sheet per repository; used in `summary_geo_ai_bar.R`)
+* *Additional_db_ai_answers.xlsx* (AI answers for the papers linked to entries in the other repositories, one sheet per repository; last downloaded 12-21-2026)
 
 The tissue comparison (`placenta_vs_other_tissues.R`) uses its own search results, which are in `code/files_used_in_code/` (see below).
 
@@ -62,12 +62,12 @@ The `code/files_used_in_code/` directory contains files that are only used by th
 
 The `figures/` directory contains the final figures for the paper (*Figure 1* to *Figure 6*) as .ai (the Illustrator versions), .pdf, and .png files. Each figure was assembled in Illustrator from the "_raw" plots made by the scripts above, which are also in this directory.
 
-* **Figure 1.** A: placenta compared to other tissues in GEO. B: studies by repository and molecule type.
-* **Figure 2.** A: entries by year and repository. B: samples by year.
-* **Figure 3.** A: datasets per year by molecular category and assay type. B: cumulative datasets over time.
-* **Figure 4.** Completeness of study, pregnancy, and fetal information in GEO entries.
-* **Figure 5.** Pregnancy complications and maternal conditions studied in GEO placenta datasets.
-* **Figure 6.** A: organisms used in placenta research. B: global distribution of the organizations conducting placenta studies.
+* **Figure 1.** A) Number of datasets of human and non-human samples from multiple tissues submitted to GEO. B) Proportion of placenta datasets submitted between 2002 and 2025 to GEO, PRIDE, MassIVE, Metabolomics Workbench, dbGaP, and MetaboLights
+* **Figure 2.** A) Number of placenta-related entries submitted to six public data repositories. B) Total number of placenta samples in placenta-related GEO entries.
+* **Figure 3.** A) Number of placenta datasets submitted each year, grouped by extracted molecule and assay category. B) Cumulative number of datasets over time for each assay category.
+* **Figure 4.** Availability of study information and pregnancy and fetal characteristics in our database from GEO placenta datasets submitted between 2002 and 2025.
+* **Figure 5.** Pregnancy complications and maternal risk conditions in GEO placenta datasets submitted between 2002 and 2025.
+* **Figure 6.** A) Organisms represented in placenta-related datasets. B) Location of the institution that submitted each dataset.
 
 ## Supplementary
 
