@@ -1,0 +1,85 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000072,Ovary,ovarian; ovary,Full mwTab record,Effect of diet and age on ovarian metabolome (via tissue),Macaca fascicularis,Non-human
+ST000073,Ovary,ovarian; ovary,Full mwTab record,Effect of diet and age on ovarian metabolome (serum metabolome compared to ovarian),Macaca fascicularis,Non-human
+ST000087,Ovary,ovarian,Full mwTab record; Sample source,A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: GC-TOF MS analysis,Homo sapiens,Human
+ST000089,Ovary,ovarian,Full mwTab record; Sample source,A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: UHPLC-QTOF MS analysis,Homo sapiens,Human
+ST000096,Ovary,ovarian,Full mwTab record,A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: UPLC-QTRAP MS analysis,Homo sapiens,Human
+ST000105,Ovary,ovary,Full mwTab record,SCOR Metabolomics,Homo sapiens,Human
+ST000324,Ovary,ovarian,Full mwTab record,"Progesterone level effects on primary metabolites in uterus, blood, and ovaries (Part 3:Ovaries)",Bos taurus,Non-human
+ST000445,Ovary,ovarian,Full mwTab record,Follicular fluid lipidomics reveals lipid alterations by LH addition during IVF cycles,Homo sapiens,Human
+ST000585,Ovary,ovarian; ovary,Full mwTab record,Metabolomic profiling of follicular fluid from patients with infertility-related deep endometriosis.,Homo sapiens,Human
+ST000618,Ovary,ovarian; ovary,Full mwTab record,Metabolomic Profiling of Follicular Fluid from Patients with Polycystic Ovary Syndrome and Hyper Response to In Vitro Fertilization Treatment,Homo sapiens,Human
+ST000726,Ovary,ovarian,Full mwTab record,Polycystic Ovarian Syndrome(PCOS) metabolomics,Homo sapiens,Human
+ST000923,Ovary,ovarian,Full mwTab record,Longitudinal Metabolomics of the Human Microbiome in Inflammatory Bowel Disease,Homo sapiens,Human
+ST000947,Ovary,ovary,Full mwTab record,"Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome with metformin therapy: aminoadipic acid, lysine concentrations, and enrichment (part I)",Homo sapiens,Human
+ST000948,Ovary,ovary,Full mwTab record,"Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome: aminoadipic acid, lysine concentrations, and enrichment (part II)",Homo sapiens,Human
+ST001112,Ovary,ovary,Full mwTab record,The nutrition value of fish fillet is related to fish maturation or fish age?,Megalobrama amblycephala,Non-human
+ST001142,Ovary,ovary,Full mwTab record,Cancer Cell Line Encyclopedia Metabolomics,Homo sapiens,Human
+ST001172,Ovary,ovarian,Full mwTab record,Deep Metabolomics of a High-Grade Serous Ovarian Cancer Triple Knockout Mouse Model.,Mus musculus,Non-human
+ST001177,Ovary,ovary,Full mwTab record,Analysis of short chain phosphatidylcholine (PC) on the Golgi membrane,Cricetulus griseus,Non-human
+ST001286,Ovary,ovary,Full mwTab record,Lipid composition of isolated lipid droplets from the functional bovine corpus luteum,Bos taurus,Non-human
+ST001730,Ovary,ovarian,Full mwTab record,Mitochondrial ATP fuels ABC transporter-mediated drug efflux in cancer chemoresistance,Homo sapiens,Human
+ST001732,Ovary,ovarian,Full mwTab record,Mitochondrial ATP fuels ABC transporter-mediated drug efflux in cancer chemoresistance (part-III),Homo sapiens,Human
+ST001861,Ovary,ovarian,Full mwTab record,"Parallelized multidimensional analytic framework, PAMAF, applied to mammalian cells uncovers novel regulatory principles in EMT",Homo sapiens,Human
+ST001983,Ovary,ovarian,Full mwTab record; Sample source,Metabolomic Fingerprinting of Human High Grade Serous Ovarian Carcinoma Cell Lines,Homo sapiens,Human
+ST001984,Ovary,ovarian,Full mwTab record,Metabolic adaptations in an endocrine-related breast cancer mouse model unveil potential markers of tumor response to hormonal therapy,Mus musculus,Non-human
+ST002010,Ovary,ovarian,Full mwTab record,Chemoresistant Ovarian Cancer Global Metabolomics,Homo sapiens,Human
+ST002067,Ovary,ovarian,Full mwTab record,Time-Resolved Metabolomics of a Mouse Model of Ovarian High-Grade Serous Carcinoma (LC-MS),Mus musculus,Non-human
+ST002083,Ovary,ovarian; ovary,Full mwTab record,Time-Resolved Metabolomics of a Mouse Model of High-Grade Serous Ovarian Cancer (MSI),Mus musculus,Non-human
+ST002091,Ovary,ovarian,Full mwTab record,Serum lipids are associated with nonalcoholic fatty liver disease: a pilot case-control study in Mexico,Homo sapiens,Human
+ST002104,Ovary,ovarian,Full mwTab record,"Chemoresistant Cancer Cell Lines are Characterized by Migratory, Amino Acid Metabolism, Protein Catabolism and IFN1 Signalling Perturbations",Homo sapiens,Human
+ST002116,Ovary,ovarian,Full mwTab record,Comparative NMR metabolomics of the responses of A2780 human ovarian cancer cells to clinically established Pt based drugs,Homo sapiens,Human
+ST002136,Ovary,ovarian,Full mwTab record,Targeted Microchip Capillary Electrophoresis-Orbitrap Mass Spectrometry Metabolomics to Monitor Ovarian Cancer Progression (calibration standards),NA,Unknown
+ST002137,Ovary,ovarian,Full mwTab record,Targeted Microchip Capillary Electrophoresis-Orbitrap Mass Spectrometry Metabolomics to Monitor Ovarian Cancer Progression. (Ovarian cancer mouse data),Mus musculus,Non-human
+ST002276,Ovary,ovarian,Full mwTab record,Machine Learning Reveals Lipidome Dynamics in a Mouse Model of Ovarian Cancer,Mus musculus,Non-human
+ST002460,Ovary,ovarian,Full mwTab record,Paleamon metabolomics,Palaemon serratus,Non-human
+ST002521,Ovary,ovarian,Full mwTab record,Wide-Coverage Serum Metabolomic Profiling Reveals a Comprehensive Lipidome Signature of Ovarian Cancer.,Homo sapiens,Human
+ST002555,Ovary,ovarian,Full mwTab record,Ethnicity-Specific Differences in Ovarian Cancer Metabolic Signatures,Homo sapiens,Human
+ST002578,Ovary,ovarian,Full mwTab record; Sample source,Steady State Metabolomics Study in SMARCA4 mutant(BIN-67) cells cultured in the absence of glucose or glutamine,Homo sapiens,Human
+ST002586,Ovary,ovarian,Full mwTab record; Sample source,Stable isotope tracer analysis (SITA) using 13C6-glucose and 13C5-glutamine measured by GC/MS in BIN-67 cells ± SMARCA4 restoration,Homo sapiens,Human
+ST002587,Ovary,ovarian,Full mwTab record; Sample source,Stable isotope tracer analysis (SITA) using 13C6-glucose and 13C5-glutamine measured by GC/MS in H1703 cells ± SMARCA4/A2 restoration,Homo sapiens,Human
+ST003101,Ovary,ovary,Full mwTab record,"Parallel pheromonal, metabolite, and lipid analyses reveal patterns associated with early life transitions and ovary activation in honey bee (Apis mellifera) queens",Apis mellifera,Non-human
+ST003102,Ovary,ovarian,Full mwTab record; Sample source,Cellular adaptation to cancer therapy occurs by progressive state transitions along a resistance continuum,Homo sapiens,Human
+ST003201,Ovary,ovarian,Full mwTab record,Molecular signatures of xenograft colon cancer models treated with topotecan: A Mass Spectrometry-Based Study,Mus musculus,Non-human
+ST003221,Ovary,ovarian,Full mwTab record,"Untargeted NMR-lipidomic study in R7, R7sgRON, R7shDEK cells",Mus musculus,Non-human
+ST003267,Ovary,ovarian,Full mwTab record,FDX2-KO induces global down-regulation of iron-sulfur cluster-containing proteins and senescence-like growth arrest or death in ovarian cancer cells,Homo sapiens,Human
+ST003285,Ovary,ovarian,Full mwTab record,Human dermal interstitial fluid metabolomics LC-MS/MS,Homo sapiens,Human
+ST003315,Ovary,ovarian,Full mwTab record,Randomized phase II trial of pre-operative fulvestrant with or without enzalutamide for ER+/Her2- primary breast cancer: effects on tumor immune microenvironment and clinical outcomes.,Homo sapiens,Human
+ST003413,Ovary,ovary,Full mwTab record,LampreyDB: a spatial metabolomics dataset for lampreys,Lethenteron camtschaticum,Non-human
+ST003416,Ovary,ovarian,Full mwTab record,The “metabolic fingerprint” of cytotoxic gold drugs in cancer cells disclosed by NMR,Homo sapiens,Human
+ST003564,Ovary,ovarian,Full mwTab record,Metabolomics of Papanicolaou Tests for the Discovery of Ovarian Cancer Biomarkers,Homo sapiens,Human
+ST003579,Ovary,ovarian,Full mwTab record,Landscape of Metabolic Fingerprinting for Diagnosis of Ovarian Endometriosis.,Homo sapiens,Human
+ST003689,Ovary,ovary,Full mwTab record,Role of pyruvate dehydrogenase kinase 1 (PDK1) in glucose metabolism in H9c2 cardiomyocyte cells,Rattus norvegicus,Non-human
+ST003730,Ovary,ovary,Full mwTab record,Virus infection of honey bee queens alters lipid profiles and indirectly suppresses a retinue pheromone component via reducing ovary mass,Apis mellifera,Non-human
+ST003750,Ovary,ovarian,Full mwTab record,Investigating mouse serum metabolites after fecal transplant from young and estropausal female mice,Mus musculus,Non-human
+ST003770,Ovary,ovarian,Full mwTab record,"Metabolomics profiling of ovarian cancer ascites, patient plasma, and healthy donor plasma",Homo sapiens,Human
+ST003773,Ovary,ovarian,Full mwTab record,Lipidomic analysis of T cells activated or rested in ovarian cancer ascites fluid compared to standard media,Homo sapiens,Human
+ST003774,Ovary,ovarian,Full mwTab record,"Lipidomic analysis of R10 media, ovarian cancer ascites, delipidated ovarian cancer ascites, non-malignant ascites, and supernatants of ascites or R10 media incubated with T cells",Homo sapiens,Human
+ST003815,Ovary,ovarian,Full mwTab record,Serum metabolic fingerprints encode functional biomarkers for ovarian cancer diagnosis: a large-scale cohort study,Homo sapiens,Human
+ST003869,Ovary,ovarian,Full mwTab record,A long non-coding RNA (lncRNA}-mediated metabolic rewiring of cell senescence,Homo sapiens,Human
+ST003895,Ovary,ovarian,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Ovary,ovarian,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST003984,Ovary,ovarian; ovary,Full mwTab record,Metabolome analysis as a potential source of endometriosis biomarkers with the use of multiomics approach in its diagnosis,Homo sapiens,Human
+ST004065,Ovary,ovarian,Full mwTab record,LC-TOFMS-based metabolomic analysis of serum from Normal and High-fat diet-fed mice,Mus musculus,Non-human
+ST004078,Ovary,ovarian,Full mwTab record,Analysis of metabolic substances in the muscle tissue of dairy cows,Bos taurus,Non-human
+ST004127,Ovary,ovarian,Full mwTab record,Metabolomic analysis of supernatants from ovarian cancer ascites fluid with pre-activated T cells.,Homo sapiens,Human
+ST004136,Ovary,ovarian,Full mwTab record,Bifidobacterium animalis subsp. lactis secretes acetate to delay the progression of epithelial ovarian cancer via regulating the NRF2-HO-1-ferroptosis pathway,Homo sapiens,Human
+ST004174,Ovary,ovarian,Full mwTab record,"Metabolomic analysis of supernatants from ovarian cancer ascites fluid with activated T cells, unactivated T cells, and T cells stimulated in ovarian cancer ascites fluid",Homo sapiens,Human
+ST004252,Ovary,ovary,Full mwTab record,Acetyl-CoA Carboxylase Maintains Energetic Balance for Functional Oogenesis,Drosophila melanogaster,Non-human
+ST004284,Ovary,ovary,Full mwTab record,Acetyl-CoA Carboxylase depletion in germline results in increased Acetyl-CoA level,Drosophila melanogaster,Non-human
+ST004345,Ovary,ovarian,Full mwTab record,Quantifying long chain fatty acids associated with T cell dysfunction in ovarian cancer ascites,Homo sapiens,Human
+ST004346,Ovary,ovarian,Full mwTab record,Quantifying phosphatidylcholine species associated with T cell dysfunction in ovarian cancer ascites,Homo sapiens,Human
+ST004423,Ovary,ovarian; ovary,Full mwTab record,Follicular Fluid from Women with PCOS Induces Granulosa Cells Metabolic Dysfunction that is Amplified by Obesity,Homo sapiens,Human
+ST004499,Ovary,ovarian,Full mwTab record,Compounded effects of warming and drought accelerate microbially mediated organic matter decomposition and suppress methanogenesis in peatlands,NA,Unknown
+ST004582,Ovary,ovarian,Full mwTab record,"Cysteine boosts fitness to hypoxia by promoting sulphur and carbon metabolism reprograming, in ovarian cancer",Homo sapiens,Human
+ST004688,Ovary,ovarian,Full mwTab record,Progesterone Induces Steroidome and Lipidome Remodeling in a BRCA-Resembling Mouse Model of High-Grade Serous Ovarian Cancer,Mus musculus,Non-human
+ST004690,Ovary,ovarian,Full mwTab record,"LC–MS Platform Benchmarking for Near-Single-Cell Lipidomic Profiling of Ovarian Cancer from Residual Papanicolaou Samples (Spiking, High-Flow)",Homo sapiens,Human
+ST004691,Ovary,ovarian,Full mwTab record,"LC–MS Platform Benchmarking for Near-Single-Cell Lipidomic Profiling of Ovarian Cancer from Residual Papanicolaou Samples (Spiking, Nano-Flow)",Homo sapiens,Human
+ST004692,Ovary,ovarian,Full mwTab record,"LC–MS Platform Benchmarking for Near-Single-Cell Lipidomic Profiling of Ovarian Cancer from Residual Papanicolaou Samples (Pilot, High-Flow)",Homo sapiens,Human
+ST004710,Ovary,ovarian,Full mwTab record,"LC–MS Platform Benchmarking for Near-Single-Cell Lipidomic Profiling of Ovarian Cancer from Residual Papanicolaou Samples (Pilot, Nano-Flow)",Homo sapiens,Human
+ST004762,Ovary,ovary,Full mwTab record,Worker honey bee lipidomics analysis in queenless and broodless conditions,Apis mellifera,Non-human
+ST004775,Ovary,ovarian,Full mwTab record,APOE is a presynaptic protein that accumulates with age and modulates neurotransmitter release - Part 2,Mus musculus,Non-human
+ST004792,Ovary,ovarian,Full mwTab record,Metabolic Changes Induced by Berberine Pretreatment and Subsequent FMT in Antibiotic–PRRSV Damaged Piglets,Sus scrofa,Non-human
+ST004946,Ovary,ovarian,Full mwTab record,Untargeted LC-MS metabolomics of serum and intestinal luminal contents from db/db and wild-type mice,Mus musculus,Non-human
+ST005067,Ovary,ovarian,Full mwTab record,Integrated chemical exposome–metabolome profiling of follicular fluid and associations with fertility outcomes during assisted reproduction,Homo sapiens,Human
+ST005114,Ovary,ovarian,Full mwTab record,Lipidomes of 59 human cancer cell lines across 11 cancer types plus 3 immortalised reference lines,Homo sapiens,Human

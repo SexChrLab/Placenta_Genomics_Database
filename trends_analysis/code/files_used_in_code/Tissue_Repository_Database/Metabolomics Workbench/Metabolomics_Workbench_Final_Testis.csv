@@ -1,0 +1,12 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST001816,Testis,testis,Full mwTab record; Sample source,Quantification of PIPs species in mouse tissues.,Mus musculus,Non-human
+ST002666,Testis,testes,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Testes - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST003413,Testis,testis,Full mwTab record,LampreyDB: a spatial metabolomics dataset for lampreys,Lethenteron camtschaticum,Non-human
+ST003745,Testis,testes; testicular; testis,Full mwTab record,Screen potential marker proteins influencing spermatogenesis in the testes of Shandong Black Cattle bulls via multi-omics integrated analysis.,Bos taurus,Non-human
+ST003895,Testis,testes,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Testis,testes,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST004149,Testis,testes; testicular,Full mwTab record,Nicotinamide mononucleotide treatment improves spermatogenesis in obese mice by reducing lysine acetylation of lactate dehydrogenase C,Mus musculus,Non-human
+ST004757,Testis,testis,Full mwTab record,Varicocele induces dysbiosis in the epididymis and impairs sperm motility via polyamine synthesis,Homo sapiens,Human
+ST005316,Testis,testes; testis,Full mwTab record,Metabolic Profiling of Germ Cells during Spermatogenesis,Mus musculus,Non-human
+ST005341,Testis,testicular; testis,Full mwTab record,Sea buckthorn (Hippophae rhamnoides L.) seed oil improves spermatogenic dysfunction in high-fat diet-fed obese male mice: untargeted faecal metabolomics links gut microbiota-short-chain fatty acid remodelling to suppressed cortisol and testicular AGE-RAGE/PI3K-Akt signalling,Mus musculus,Non-human
+ST005350,Testis,testicular; testis,Full mwTab record,Sea buckthorn seed oil ameliorates high-fat diet-induced spermatogenic dysfunction in obese male mice by remodelling gut microbiota and faecal metabolites and suppressing testicular AGE-RAGE/PI3K-Akt signalling,Mus musculus,Non-human

@@ -1,0 +1,338 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000010,Lung,lung,Full mwTab record; Sample source,Lung Cancer Cells 4,Homo sapiens,Human
+ST000042,Lung,lung,Full mwTab record; Sample source,BALF Control vs ALI by RPLC-MS,Homo sapiens,Human
+ST000069,Lung,lung,Full mwTab record; Sample source,Metabolomic profiling of influenza: a 2009 pandemic H1N1 influenza in lean and obese mice (via blood and tissue),Mus musculus,Non-human
+ST000070,Lung,lung,Full mwTab record; Sample source,Metabolomic profiling of influenza: a 2009 pandemic H1N1 influenza in lean and obese mice (via tissue),Mus musculus,Non-human
+ST000071,Lung,lung,Full mwTab record; Sample source,Metabolomic profiling of influenza: a 2009 pandemic H1N1 influenza in lean and obese mice (via Urine),Mus musculus,Non-human
+ST000076,Lung,lung,Full mwTab record; Sample source,A549 Cell Study,Homo sapiens,Human
+ST000104,Lung,lung,Full mwTab record,Factors for Epigenetic Silencing of Lung Cancer Genes,Homo sapiens,Human
+ST000111,Lung,NA,Sample source,Study of biological variation in PC9 cell culture,Homo sapiens,Human
+ST000142,Lung,NA,Sample source,H1299 13C-labeled Cell Study,Homo sapiens,Human
+ST000143,Lung,alveolar epithelial cell; alveolar epithelial cells; lung,Full mwTab record,Metabolic analysis of Normal Mouse Lung Fiboblasts with/without TGFbeta treatment (Part 1),Mus musculus,Non-human
+ST000169,Lung,NA,Sample source,Baby Mice Hyperoxia treatment (G64-N.H-7d14d),Mus musculus,Non-human
+ST000183,Lung,lung,Full mwTab record,Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts (Part 3),Mus musculus,Non-human
+ST000199,Lung,lung,Full mwTab record,IDH1 and Glioma knockdown idh1 (part II),Homo sapiens,Human
+ST000220,Lung,lung,Full mwTab record; Sample source,Small cell lung cancer metabolome (part II),Homo sapiens,Human
+ST000253,Lung,lung,Full mwTab record; Sample source,NIH WCMC Pilot & Feasibility Project:  Metabolomics of Neonatal Pulmonary Hypertension,Rattus norvegicus,Non-human
+ST000273,Lung,NA,Sample source,Short-chain fatty acid analysis in bronchoalveolar lavage fluid (BAL SCFA),Homo sapiens,Human
+ST000274,Lung,lung,Full mwTab record,HIF 1 alpha type 2 cells metabolomics,Mus musculus,Non-human
+ST000275,Lung,alveolar epithelial cell; alveolar epithelial cells; lung,Full mwTab record,Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts (Part 2),Mus musculus,Non-human
+ST000295,Lung,lung,Full mwTab record,Metabolic analysis of Human and Mouse Lung Fiboblasts,Mus musculus;Homo sapiens,Human
+ST000304,Lung,NA,Sample source,Early in life exposure studies on human and mouse samples,Mus musculus;Homo sapiens,Human
+ST000314,Lung,lung,Full mwTab record,"NSAID treatment alters the metabolomics profile of liver, kidney, lung, and heart in an experimental mouse model of heat stroke",Mus musculus,Non-human
+ST000346,Lung,lung,Full mwTab record; Sample source,Metabolites detected from human bronchoalveolar lavage,Homo sapiens,Human
+ST000362,Lung,bronchi,Full mwTab record,"Associations between 69 Sphingolipids and Emphysema, Chronic Bronchitis, Exacerbations, and FEV1/FVC",Homo sapiens,Human
+ST000367,Lung,lung,Full mwTab record; Sample source,Distinctly perturbed metabolic networks underlie differential tumor tissue damages induced by immune modulator b-glucan in a two-case ex vivo non-small cell lung cancer study,Homo sapiens,Human
+ST000368,Lung,lung,Full mwTab record,Investigation of metabolomic blood biomarkers for detection of adenocarcinoma lung cancer,Homo sapiens,Human
+ST000369,Lung,lung,Full mwTab record,Investigation of metabolomic blood biomarkers for detection of adenocarcinoma lung cancer (part II),Homo sapiens,Human
+ST000385,Lung,lung,Full mwTab record,Investigation of metabolomic blood biomarkers for detection of adenocarcinoma lung cancer (training set),Homo sapiens,Human
+ST000386,Lung,lung,Full mwTab record,Investigation of metabolomic blood biomarkers for detection of adenocarcinoma lung cancer (test/validation),Homo sapiens,Human
+ST000388,Lung,lung,Full mwTab record,Serum phosphatidylethanolamine levels distinguish benign from malignant solitary pulmonary nodules and represent a potential diagnostic biomarker for lung cancer (part I),Homo sapiens,Human
+ST000389,Lung,lung,Full mwTab record,Serum phosphatidylethanolamine levels distinguish benign from malignant solitary pulmonary nodules and represent a potential diagnostic biomarker for lung cancer (part II),Homo sapiens,Human
+ST000390,Lung,lung,Full mwTab record; Sample source,Metabolomic markers of altered nucleotide metabolism in early stage adenocarcinoma (part I),Homo sapiens,Human
+ST000391,Lung,lung,Full mwTab record; Sample source,Metabolomic markers of altered nucleotide metabolism in early stage adenocarcinoma (part II),Homo sapiens,Human
+ST000392,Lung,lung,Full mwTab record,Systemic Metabolomic Changes in Blood Samples of Lung Cancer Patients Identified by Gas Chromatography Time-of-Flight Mass Spectrometry,Homo sapiens,Human
+ST000396,Lung,lung,Full mwTab record,Lung Cancer Plasma Discovery,Homo sapiens,Human
+ST000406,Lung,NA,Sample source,Noninvasive Recognition and Biomarkers of Early Allergic Asthma in Cats using Multivariate Statistics of NMR Spectra of Exhaled Breath Condensate,Felis catus,Non-human
+ST000419,Lung,airway epithelial cells; lung,Full mwTab record; Sample source,Impact Of High Sugar Diet On L-Arginine Metabolism In The Lung (part I),Mus musculus,Non-human
+ST000425,Lung,lung,Full mwTab record,Non targeted metabolomics of gastrocnemius tissue samples obtained from 20 month old (old) mice- Both Sham and after inducing lung injury (part I),Mus musculus,Non-human
+ST000426,Lung,lung,Full mwTab record,Non targeted metabolomics of gastrocnemius tissue samples obtained from 6 month old (adult) mice- Both Sham and after inducing lung injury (part II),Mus musculus,Non-human
+ST000427,Lung,lung,Full mwTab record,targeted metabolomics of gastrocnemius tissue samples obtained from 6 month old (adult) mice- Both Sham and after inducing lung injury (part I),Mus musculus,Non-human
+ST000428,Lung,lung,Full mwTab record,Targeted metabolomics of gastrocnemius tissue samples obtained from 20 month old (old) mice- Both Sham and after inducing lung injury (part II),Mus musculus,Non-human
+ST000479,Lung,lung,Full mwTab record,NMR based quantitative metabolomics studies of heart and lung from mouse exposed to whole body high dose gamma and proton radiation (part I),Mus musculus,Non-human
+ST000480,Lung,lung,Full mwTab record; Sample source,NMR based quantitative metabolomics studies of heart and lung from mouse exposed to whole body high dose gamma and proton radiation (part II),Mus musculus,Non-human
+ST000587,Lung,lung,Full mwTab record,Metabolomics of Exhaled Breath Condensate in Decompensated Heart Failure,Homo sapiens,Human
+ST000588,Lung,lung,Full mwTab record,Metabolomics of Saliva in Decompensated Heart Failure,Homo sapiens,Human
+ST000604,Lung,airway epithelial cells; lung,Full mwTab record; Sample source,Impact Of High Sugar Diet On L-Arginine Metabolism In The Lung (part II),Mus musculus,Non-human
+ST000625,Lung,NA,Sample source,"Non targeted metabolomic analysis of mouse and human bronchoalveolar lavage fluid, Aqueous(+) experiment (part I)",Homo sapiens;Mus musculus,Human
+ST000626,Lung,NA,Sample source,"Non targeted metabolomic analysis of mouse and human bronchoalveolar lavage fluid, Lipid(-) experiment (part II)",Homo sapiens;Mus musculus,Human
+ST000627,Lung,NA,Sample source,"Non targeted metabolomic analysis of mouse and human bronchoalveolar lavage fluid, Lipid(+) experiment (part III)",Homo sapiens;Mus musculus,Human
+ST000657,Lung,lung,Full mwTab record,mTOR regulates metabolic adaptation of APCs in the lung microenvironment and controls the outcome of allergic inflammation,Mus musculus,Non-human
+ST000703,Lung,lung,Full mwTab record,Short chain Fatty Acid (SCFA) analysis in HIV patients,Homo sapiens,Human
+ST000815,Lung,lung,Full mwTab record; Sample source,db/db WT ozone and air exposed mice,Mus musculus,Non-human
+ST000827,Lung,lung,Full mwTab record,Metabolic analysis of Normal Mouse Lung Fiboblasts with/without TGFbeta treatment,Mus musculus,Non-human
+ST000828,Lung,lung,Full mwTab record,Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3,Homo sapiens,Human
+ST000843,Lung,lung,Full mwTab record; Sample source,Statin Immuno-Metabolomics in Asthma (part I),Macaca mulatta,Non-human
+ST000844,Lung,lung,Full mwTab record,Statin Immuno-Metabolomics in Asthma (part II),Macaca mulatta,Non-human
+ST000845,Lung,lung,Full mwTab record,Statin Immuno-Metabolomics in Asthma (part III),Macaca mulatta,Non-human
+ST000846,Lung,lung,Full mwTab record; Sample source,Statin Immuno-Metabolomics in Asthma (part IV),Macaca mulatta,Non-human
+ST000847,Lung,lung,Full mwTab record; Sample source,Statin Immuno-Metabolomics in Asthma (part V),Macaca mulatta,Non-human
+ST000872,Lung,lung,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease",Ovis aries,Non-human
+ST000873,Lung,lung,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease (part II)",Ovis aries,Non-human
+ST000923,Lung,bronchi; lung,Full mwTab record,Longitudinal Metabolomics of the Human Microbiome in Inflammatory Bowel Disease,Homo sapiens,Human
+ST000954,Lung,lung,Full mwTab record,Explore Metabolites and Pathways Associated Increased Airway Hyperresponsiveness in Asthma,Homo sapiens,Human
+ST001048,Lung,lung,Full mwTab record,Pediatric Inner-City Environmental Exposures at School and Home and Asthma Study,Homo sapiens,Human
+ST001094,Lung,lung,Full mwTab record,Early Mechanistic Events Induced by Secondhand Smoke Prevalent Low Molecular Weight Polycyclic Aromatic Hydrocarbons in Mouse Lung Epithelial Cells (part-I),Mus musculus,Non-human
+ST001119,Lung,lung,Full mwTab record,Quantification of microenvironmental metabolites in murine cancers reveals determinants of tumor nutrient availability,Mus musculus,Non-human
+ST001124,Lung,lung,Full mwTab record,Early Mechanistic Events Induced by Secondhand Smoke Prevalent Low Molecular Weight Polycyclic Aromatic Hydrocarbons in Mouse Lung Epithelial Cells,Mus musculus,Non-human
+ST001130,Lung,lung,Full mwTab record,Urea cycle and 1C/serine metabolism in the prevention of oxygen induced retinopathy,Mus musculus,Non-human
+ST001136,Lung,lung,Full mwTab record,Metabolme analysis of OPC-163493 on the Liver of ZDF rats (part-II),Rattus norvegicus,Non-human
+ST001142,Lung,lung,Full mwTab record,Cancer Cell Line Encyclopedia Metabolomics,Homo sapiens,Human
+ST001143,Lung,lung,Full mwTab record; Sample source,Microbial depletion and ozone exposure - Lung tissue (part I),Mus musculus,Non-human
+ST001144,Lung,lung,Full mwTab record,Microbial depletion and ozone exposure - serum (part II),Mus musculus,Non-human
+ST001171,Lung,lung,Full mwTab record,Metabolomics of World Trade Center Exposed New York City Firefighters,Homo sapiens,Human
+ST001190,Lung,lung,Full mwTab record; Sample source,"Sepsis-related metabolic changes in ileum, jejunum, skeletal muscle, liver and lung",Sus scrofa,Non-human
+ST001216,Lung,NA,Sample source,LCMS untargeted BAL Fluid analysis from COPD subjects,Homo sapiens,Human
+ST001231,Lung,lung,Full mwTab record,Plasma untargeted metabolomics study of pulmonary tuberculosis,Homo sapiens,Human
+ST001262,Lung,lung,Full mwTab record,The impact of tobacco smoke exposure and environmental exposures on the pulmonary microbiome of critically ill children,Homo sapiens,Human
+ST001269,Lung,lung,Full mwTab record,Exosomal lipids for classifying early and late stage non-small cell lung cancer,Homo sapiens,Human
+ST001317,Lung,lung,Full mwTab record,"Dynamics of Exposure, Phthalates, and Asthma in a Randomized Trial (DEPART)",Homo sapiens,Human
+ST001328,Lung,lung,Full mwTab record; Sample source,"Multiplatform, non-targeted analysis of lung extracts of uninfected and Mtb-infected C57BL/6 mice at 4 and 9 weeks p.i.",Mus musculus,Non-human
+ST001390,Lung,lung,Full mwTab record,Natural history of the systemic responses to a renal inoculation of uropathogenic E. coli in swine,Sus scrofa,Non-human
+ST001426,Lung,lung,Full mwTab record,Dependence of the Staphylococcal Volatilome Composition on Microbial Nutrition,Staphylococcus epidermidis,Non-human
+ST001445,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Colon NMR 1D,Mus musculus,Non-human
+ST001446,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Colon NMR HSQC,Mus musculus,Non-human
+ST001447,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Colon ICMS,Mus musculus,Non-human
+ST001449,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Colon DI-FTMS,Mus musculus,Non-human
+ST001453,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Liver ICMS,Mus musculus,Non-human
+ST001455,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Liver NMR 1D,Mus musculus,Non-human
+ST001456,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Liver NMR HSQC,Mus musculus,Non-human
+ST001459,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Lung NMR 1D,Mus musculus,Non-human
+ST001460,Lung,lung,Full mwTab record; Sample source,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Lung NMR HSQC,Mus musculus,Non-human
+ST001461,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Plasma NMR 1D,Mus musculus,Non-human
+ST001462,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Plasma NMR HSQC,Mus musculus,Non-human
+ST001463,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Small Intenstines NMR 1D,Mus musculus,Non-human
+ST001465,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Spleen NMR 1D,Mus musculus,Non-human
+ST001466,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation Spleen - NMR HSQC,Mus musculus,Non-human
+ST001468,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Small Intenstines NMR HSQC,Mus musculus,Non-human
+ST001469,Lung,lung,Full mwTab record; Sample source,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Lung DI-FTMS,Mus musculus,Non-human
+ST001470,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Lung ICMS,Mus musculus,Non-human
+ST001471,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Small Intestines DI-FTMS,Mus musculus,Non-human
+ST001472,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Small Intestines ICMS,Mus musculus,Non-human
+ST001473,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Spleen DI-FTMS,Mus musculus,Non-human
+ST001474,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Spleen ICMS,Mus musculus,Non-human
+ST001475,Lung,lung,Full mwTab record,Metabolomics of lung injury after allogeneic hematopoietic cell transplantation - Liver DI-FTMS,Mus musculus,Non-human
+ST001499,Lung,lung,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Heart,Mus musculus,Non-human
+ST001500,Lung,lung,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Liver,Mus musculus,Non-human
+ST001502,Lung,lung,Full mwTab record; Sample source,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Lung,Mus musculus,Non-human
+ST001503,Lung,lung,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Kidney,Mus musculus,Non-human
+ST001504,Lung,lung,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Spleen,Mus musculus,Non-human
+ST001505,Lung,lung,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Plasma,Mus musculus,Non-human
+ST001526,Lung,lung,Full mwTab record,Mitochondrial health is enhanced in rats with higher vs. lower intrinsic exercise capacity and extended lifespan,Rattus norvegicus,Non-human
+ST001527,Lung,lung,Full mwTab record,Lung cancer metabolomics analysis,Homo sapiens,Human
+ST001610,Lung,lung,Full mwTab record; Sample source,Control (DMSO 0.1%; v/v) and 10 µM DRB18 treated A549 lung cancer cells in vitro for 48 hours,Homo sapiens,Human
+ST001615,Lung,lung,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (organic phase samples),Homo sapiens,Human
+ST001616,Lung,lung,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (aqueous phase samples ),Homo sapiens,Human
+ST001617,Lung,lung,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (HR-MAS study),Homo sapiens,Human
+ST001618,Lung,lung,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - MS (part-I),Homo sapiens,Human
+ST001619,Lung,lung,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - NMR (part-II),Homo sapiens,Human
+ST001624,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Kidney (part-I),Mus musculus,Non-human
+ST001625,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Kidney (part-II),Mus musculus,Non-human
+ST001626,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Heart (part-III),Mus musculus,Non-human
+ST001627,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Heart (part-IV),Mus musculus,Non-human
+ST001628,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Liver (part-V),Mus musculus,Non-human
+ST001629,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Liver (part-VI),Mus musculus,Non-human
+ST001630,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Quadricep (part-VII),Mus musculus,Non-human
+ST001631,Lung,lung,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Quadricep (part-VIII),Mus musculus,Non-human
+ST001638,Lung,lung,Full mwTab record,Metabolomics analysis of Vehicle (DMSO/PBS; (1:1) v/v) and DRB18 (10 mg/kg) treated A549 xenograft tumors,Mus musculus,Non-human
+ST001659,Lung,lung,Full mwTab record,Identify putative volatile biomarkers of Coccidioides spp. grown in vitro,Coccidioides posadasii;Coccidioides immitis,Non-human
+ST001668,Lung,lung,Full mwTab record,D-Allulose effects on hepatic metabolomics profile in rodents,Rattus norvegicus,Non-human
+ST001699,Lung,lung,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Muscle) part-I,Mus musculus,Non-human
+ST001701,Lung,lung,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Liver) part-III,Mus musculus,Non-human
+ST001702,Lung,lung,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Heart) part-IV,Mus musculus,Non-human
+ST001703,Lung,lung,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Brain) part-V,Mus musculus,Non-human
+ST001708,Lung,lung,Full mwTab record,Oxylipin biosynthesis reinforces cellular senescence through a RAS/p53 feedback loop and allows detection of senolysis,Mus musculus,Non-human
+ST001709,Lung,airway epithelial cells; lung,Full mwTab record,SARS-CoV-2 infection rewires host cell metabolism and is potentially susceptible to mTORC1 inhibition,Homo sapiens,Human
+ST001747,Lung,lung,Full mwTab record; Sample source,"Lung metabolomics after ischemic acute kidney injury reveals increased oxidative stress, altered energy production, and ATP depletion",Mus musculus,Non-human
+ST001774,Lung,airway epithelial cells,Full mwTab record,Timecourse on primary human highly differentiated airway epithelial cells infected with HRV-C15,Homo sapiens,Human
+ST001775,Lung,lung,Full mwTab record,Plasma metabolomics of diverse mouse strains infected with Plasmodium chabaudi,Mus musculus,Non-human
+ST001779,Lung,lung,Full mwTab record; Sample source,Untargeted Metabolomics analysis of A549 treated with 0.5 mM extracellular ATP and 10 ng/ml TGF-beta,Homo sapiens,Human
+ST001802,Lung,lung,Full mwTab record; Sample source,Human lung exposomics analysis,Homo sapiens,Human
+ST001803,Lung,lung,Full mwTab record,Human thyroid exposomics analysis,Homo sapiens,Human
+ST001804,Lung,lung,Full mwTab record,Human stool exposomics analysis,Homo sapiens,Human
+ST001816,Lung,lung,Full mwTab record; Sample source,Quantification of PIPs species in mouse tissues.,Mus musculus,Non-human
+ST001840,Lung,club cell; club cells; lung,Full mwTab record,Metabolomics of lung microdissections reveals region- and sex-specific metabolic effects of acute naphthalene exposure in mice (part I),Mus musculus,Non-human
+ST001841,Lung,club cell; club cells; lung,Full mwTab record,Metabolomics of lung microdissections reveals region- and sex-specific metabolic effects of acute naphthalene exposure in mice (part II),Mus musculus,Non-human
+ST001921,Lung,lung,Full mwTab record; Sample source,An Airway Organoid-Based Screen Identifies a Role for the HIF1α-Glycolysis Axis in SARS-CoV-2 Infection,Homo sapiens,Human
+ST001937,Lung,lung,Full mwTab record,Comprehensive plasma metabolomics and lipidomics based management of benign and malignant solitary pulmonary nodules,Homo sapiens,Human
+ST001951,Lung,lung,Full mwTab record; Sample source,Quantification of ω-3 fatty acids and their derivatives in lungs from hypoxia-induced pulmonary hypertension (PH) mice.,Mus musculus,Non-human
+ST002055,Lung,lung,Full mwTab record,Metabolomic Profiling of Human Pluripotent Stem Cell Differentiation into Lung Progenitors,Homo sapiens,Human
+ST002058,Lung,lung,Full mwTab record; Sample source,Muscle/Lung/Tumor metabolomics,Mus musculus,Non-human
+ST002059,Lung,lung,Full mwTab record,4T1 and SkM cells,Homo sapiens,Human
+ST002066,Lung,lung,Full mwTab record; Sample source,Glutaminase inhibition impairs CD8 T cell activation in STK11/Lkb1 deficient lung cancer,Mus musculus,Non-human
+ST002082,Lung,lung,Full mwTab record,Predicting dying: a study of the metabolic changes and the dying process in patients with lung cancer,Homo sapiens,Human
+ST002088,Lung,lung,Full mwTab record,Plasma Metabolomic signatures of COPD in a SPIROMICS cohort: A metabolomic severity score for airflow obstructions and emphysema,Homo sapiens,Human
+ST002089,Lung,lung,Full mwTab record,Plasma metabolomic signatures of COPD: A metabolomic severity score for airflow obstruction and emphysema.,Homo sapiens,Human
+ST002093,Lung,lung,Full mwTab record; Sample source,Lipidomics of High Fat vs Control Mice,Mus musculus,Non-human
+ST002097,Lung,lung,Full mwTab record,NA,NA,Unknown
+ST002114,Lung,lung,Full mwTab record,Involvement of Mieap in Cardiolipin metabolism (part I-revised),Homo sapiens,Human
+ST002120,Lung,lung,Full mwTab record; Sample source,Feasibility of detecting AC and SCC using UPLC-HRMS based tissue metabolomics,Homo sapiens,Human
+ST002140,Lung,lung,Full mwTab record,Mitochondrial respiration in B lymphocytes is essential for humoral immunity by controlling flux of the TCA cycle,Mus musculus,Non-human
+ST002223,Lung,lung,Full mwTab record; Sample source,Metabolic profiling of mouse tissues and tissue interstitial fluids,Mus musculus,Non-human
+ST002251,Lung,lung,Full mwTab record,"Untargeted metabolomics on plasma from children with asthma, comparing exacerbation-prone to non-exacerbation-prone",Homo sapiens,Human
+ST002264,Lung,lung,Full mwTab record; Sample source,Transcriptomic-Metabolomic Profiling in Mouse Lung Tissues Reveals Sex- and Strain-Based Differences,Mus musculus,Non-human
+ST002291,Lung,lung,Full mwTab record,"Integrated metabolic and inflammatory signatures associated with severity, fatality, and recovery of COVID-19",Homo sapiens,Human
+ST002298,Lung,lung,Full mwTab record; Sample source,NAD(P) deficiency plays an important role in the restraint-stress-induced depression in the rat model,Rattus norvegicus,Non-human
+ST002350,Lung,lung,Full mwTab record,Identify putative volatile biomarkers of Valley fever using a murine lung infection model,Mus musculus,Non-human
+ST002357,Lung,lung,Full mwTab record,Comparative lipidomics study of brain samples from deep-diving pinnipeds and terrestrial (non-diving) relatives,Cystophora cristata/Pagophilus groenlandicus/Mustela putorius furo/Mus musculus,Non-human
+ST002358,Lung,lung,Full mwTab record,Effect of hypoxia and reoxygenation on the juvenile hooded seal brain lipidome,Cystophora cristata,Non-human
+ST002438,Lung,lung,Full mwTab record; Sample source,Ozone alters glycosphingolipid metabolism and exacerbates characteristics of asthma in mice,Mus musculus,Non-human
+ST002481,Lung,lung,Full mwTab record,Urolithin A (UroA) acts at CYP1A1/1B1 substrates leading to enhanced aryl hydrocarbon receptor (AHR) activity in vivo,Mus musculus,Non-human
+ST002498,Lung,lung,Full mwTab record,Plasma Metabolomics Profiling of 580 Patients from the Weill Cornell Medicine Early Detection Research Network Prostate Cancer Cohort,Homo sapiens,Human
+ST002500,Lung,lung,Full mwTab record,Plasma metabolomic signatures from patients following high-dose total body irradiation,Homo sapiens,Human
+ST002504,Lung,lung,Full mwTab record,Lipid droplets and peroxisomes are co-regulated to drive lifespan extension in response to mono-unsaturated fatty acids,Caenorhabditis elegans,Non-human
+ST002523,Lung,lung,Full mwTab record,Candida expansion in the human gut is associated with an ecological signature that supports growth under dysbiotic conditions,Homo sapiens,Human
+ST002547,Lung,lung,Full mwTab record; Sample source,C57bl/6 mice subjected to either PBS or bleomycin treatment to develop fibrosis,Mus musculus,Non-human
+ST002548,Lung,airway epithelial cells; bronchi; lung,Full mwTab record,Equal Flux of Oxidants study,Homo sapiens,Human
+ST002559,Lung,lung,Full mwTab record,The ECHO Cohort Exposome: First Steps using HHEAR Analysis – An Opportunity for ALL ECHO Cohorts to Contribute Type A Samples – Untargeted Analysis (VCSIP Cohort),Homo sapiens,Human
+ST002608,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Amines",Rattus norvegicus,Non-human
+ST002609,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002610,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002611,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002668,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002669,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002670,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002671,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002672,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002673,Lung,lung,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002703,Lung,lung,Full mwTab record; Sample source,Multi-Omics Analysis Revealed a Significant Molecular Changes in Doxorubicin-Resistant Lung Cancer Cells.,Homo sapiens,Human
+ST002719,Lung,lung,Full mwTab record; Sample source,Comparison of metabolic of A549 cells before and after Gossypol acetate (GAA) treatment,Homo sapiens,Human
+ST002721,Lung,lung,Full mwTab record; Sample source,Repeated Exposure to Wood Smoke Alters Pulmonary Gene and Metabolic Profiles,Rattus norvegicus,Non-human
+ST002743,Lung,lung,Full mwTab record,Metabolomics comparison of lung fibroblasts from Pteropus alecto and Homo sapiens,Pteropus alecto / Homo sapiens,Human
+ST002755,Lung,lung,Full mwTab record; Sample source,"Metabolomics Profiling of the Antiproliferative, Anti-migratory and Anti-invasive Potential of Amlodipine in Lung Cancer Cells",Homo sapiens,Human
+ST002765,Lung,lung,Full mwTab record,Disorder of Lipids Induced by Gestational Asthma and its Effect on the Development of Fetal Lung Function and Fetal Health,Rattus norvegicus,Non-human
+ST002773,Lung,lung,Full mwTab record,A nested case-control study of untargeted plasma metabolomics and lung cancer risk among never-smoking women in Shanghai Women’s Health Study,Homo sapiens,Human
+ST002794,Lung,lung,Full mwTab record,Metabolomics Study on Plasma and Lung Tissue of Rats Exposed to Whole Thorax Irradiation.,Rattus norvegicus,Non-human
+ST002799,Lung,lung,Full mwTab record,Gestational asthma causes lipid disturbance in fetal alveolar lavage fluid,Rattus norvegicus,Non-human
+ST002823,Lung,lung,Full mwTab record,Smoking Induced Gut Microbial Dysbiosis Mediates Cancer Progression Through Adaptive Immune System Modulation,Mus musculus,Non-human
+ST002851,Lung,lung,Full mwTab record; Sample source,Metabolic caracterization of liver metastasis organotropism,Mus musculus,Non-human
+ST002903,Lung,lung,Full mwTab record,Identification and targeting of microbial putrescine acetylation in bloodstream infections,Homo sapiens,Human
+ST002909,Lung,lung,Full mwTab record,Plasma metabolomics reveals distinct biological and diagnostic signatures for melioidosis,Homo sapiens,Human
+ST002911,Lung,lung,Full mwTab record; Sample source,LiLA: Lipid Lung-based ATLAS built Through a Comprehensive Workflow Designed for an Accurate Lipid Annotation,Mus musculus,Non-human
+ST002921,Lung,bronchi,Full mwTab record,Metabolomic Characteristics of Nontuberculous Mycobacterial Pulmonary Disease,Homo sapiens,Human
+ST002962,Lung,lung,Full mwTab record; Sample source,"LC/MS detection for NADPH and NADP+ levels in KRAS-driven lung tumors with LKB1 or p53 deficiency, comparing cases with G6PD wild-type and G6PD knockout",Mus musculus,Non-human
+ST002963,Lung,lung,Full mwTab record; Sample source,"LC/MS detection for GSH and GSSG levels in KRAS-driven lung tumors with LKB1 or p53 deficiency, comparing cases with G6PD wild-type and G6PD knockout",Mus musculus,Non-human
+ST002984,Lung,lung,Full mwTab record,Amino acid catabolite markers for early prognostication of pneumonia in patients with COVID-19,Homo sapiens,Human
+ST002996,Lung,lung,Full mwTab record; Sample source,Tissue Lipidomic Profiling for Detection of Non-Small Cell Lung Cancer,Homo sapiens,Human
+ST002999,Lung,lung,Full mwTab record,Metabolomics and glucose and glutamine labeled isotope tracing analysis in murine lung adenocarcinoma cells in the context of normal or active NRF2 pathway as well as HDAC and glutaminase inhibitor treatment.,Mus musculus,Non-human
+ST003024,Lung,lung,Full mwTab record,Identifying and mathematically modeling the time-course of extracellular metabolic markers associated with resistance to ceftolozane/tazobactam in Pseudomonas aeruginosa - Part 1,Pseudomonas aeruginosa,Non-human
+ST003036,Lung,lung,Full mwTab record,Identifying and mathematically modeling the time-course of extracellular metabolic markers associated with resistance to ceftolozane/tazobactam in Pseudomonas aeruginosa - Part 2,Pseudomonas aeruginosa,Non-human
+ST003038,Lung,lung,Full mwTab record,Untargeted lipidomics of WT and Cyp2c44(-/-) mice liver.,Mus musculus,Non-human
+ST003114,Lung,lung,Full mwTab record,"Lipidomics analyses in model membranes, isolated mitochondria and cellular systems to study how the local lipid environment affects BAX and BAK function during apoptosis.",Homo sapiens,Human
+ST003125,Lung,lung,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Fetal liver,Mus musculus,Non-human
+ST003129,Lung,lung,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal liver,Mus musculus,Non-human
+ST003130,Lung,lung,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal blood,Mus musculus,Non-human
+ST003182,Lung,lung,Full mwTab record,METTL3-mediated chromatin contacts promote stress granule phase separation through metabolic reprogramming during senescence,Homo sapiens,Human
+ST003184,Lung,lung,Full mwTab record,A multimodal drug-diet-immunotherapy combination restrains melanoma progression and metastasis - tumor lipidomics,Mus musculus,Non-human
+ST003185,Lung,lung,Full mwTab record,A multimodal drug-diet-immunotherapy combination restrains melanoma progression and metastasis - plasma lipidomics,Mus musculus,Non-human
+ST003188,Lung,lung,Full mwTab record; Sample source,A metabolic atlas of mouse aging,Mus musculus,Non-human
+ST003193,Lung,lung,Full mwTab record; Sample source,Metabolomics study on frozen tissue derived from the tumor and adjacent non-malignant liver tissue (NML) of patient afflicted with fibrolamellar carinoma (FLC),Homo sapiens,Human
+ST003197,Lung,lung,Full mwTab record; Sample source,UQ/RQ panel on wildtype mouse tissue,Mus musculus,Non-human
+ST003221,Lung,lung,Full mwTab record,"Untargeted NMR-lipidomic study in R7, R7sgRON, R7shDEK cells",Mus musculus,Non-human
+ST003241,Lung,lung,Full mwTab record; Sample source,Lipidomic analysis of lung from Gclc WT and whole-body Gclc KO mice.,Mus musculus,Non-human
+ST003286,Lung,lung,Full mwTab record,"Interaction between NSCLC cells, CD8+ T cells and immune checkpoint inhibitors potentiates coagulation and promotes metabolic remodeling- new cues on CAT-VTE",Homo sapiens,Human
+ST003287,Lung,lung,Full mwTab record,Metabolic profiling and synergistic therapeutic strategies unveil the cytotoxic potential of selenium-chrysin (SeChry) in NSCLC cells,Homo sapiens,Human
+ST003290,Lung,lung,Full mwTab record; Sample source,High expression of oleoyl-ACP-hydrolase underpins life-threatening respiratory viral diseases,Mus musculus,Non-human
+ST003298,Lung,lung,Full mwTab record,Annual changes on metabolomics profile in latex,Hevea brasiliensis,Non-human
+ST003304,Lung,lung,Full mwTab record,PyINETA: Open-source platform for INADEQUATE-JRES integration in NMR metabolomics,Mus musculus,Non-human
+ST003322,Lung,lung,Full mwTab record,EBC metabolomics in non-small cell lung cancer patients and control individuals,Homo sapiens,Human
+ST003338,Lung,lung,Full mwTab record; Sample source,GRATEFUL (Graft Temperature Evaluation during Lung transplantation) - metabolomics,Homo sapiens,Human
+ST003370,Lung,lung,Full mwTab record,"An untargeted metabolomic analysis of acute AFB1 treatment in liver, breast, and lung cells",Homo sapiens,Human
+ST003388,Lung,lung,Full mwTab record,"RMC-113 (dual-lipid kinase inhibitor, PIKfyve, PIP4K2C) alters the phosphoinositide regioisomer signature by advanced lipidomics analysis",Homo sapiens,Human
+ST003454,Lung,lung,Full mwTab record,Branched chain alpha-ketoacids impact pulmonary artery smooth muscle cell metabolism,Homo sapiens,Human
+ST003455,Lung,lung,Full mwTab record,Metabolic alterations in pulmonary artery smooth muscle cells of idiopathic pulmonary arterial hypertension (IPAH) patients.,Homo sapiens,Human
+ST003472,Lung,lung,Full mwTab record,"An Optimized Plasmalogen Dietary Supplement Remodels the Cardiac Lipidome and Proteome, Providing Greater Protection in a Male Mouse Model of Dilated Cardiomyopathy Over Females",Mus musculus,Non-human
+ST003494,Lung,lung,Full mwTab record,Repeated urinary VOC and PAH metabolites during pregnancy in the context of the Ghana Randomized Air Pollution and Health Study (GRAPHS),Homo sapiens,Human
+ST003578,Lung,lung,Full mwTab record,NRF2 supports non-small cell lung cancer growth independently of CBP/p300-enhanced glutathione synthesis,Homo sapiens,Human
+ST003580,Lung,lung,Full mwTab record,Metabolomic profiling of normal and fibrotic mouse lungs,Mus musculus,Non-human
+ST003581,Lung,lung,Full mwTab record,Rapid and non-invasive early detection of lung cancer by integration of machine learning and salivary metabolic fingerprints using MS LOC platform: A large-scale multicenter study,Homo sapiens,Human
+ST003599,Lung,lung,Full mwTab record,Multi-omic profiling of squamous cell lung cancer identifies metabolites and related genes associated with squamous cell carcinoma,Homo sapiens,Human
+ST003623,Lung,lung,Full mwTab record,NRF2 supports non-small cell lung cancer growth independently of CBP/p300-enhanced glutathione synthesis: Global metabolomics analysis on A549 cells at different NRF2 status (Part 1 of 3),Homo sapiens,Human
+ST003624,Lung,lung,Full mwTab record,NRF2 supports non-small cell lung cancer growth independently of CBP/p300-enhanced glutathione synthesis: Absolute Quantification of NADP+ and NADPH in A549 cells (Part 2 of 3),Homo sapiens,Human
+ST003625,Lung,lung,Full mwTab record,"NRF2 supports non-small cell lung cancer growth independently of CBP/p300-enhanced glutathione synthesis: Using 1,2-13C-glucose to measure PPP Flux in A549 cells (Part 3 of 3)",Homo sapiens,Human
+ST003666,Lung,lung,Full mwTab record,TGFB1-mediated intercellular signaling fuels cooperative cellular invasion,Homo sapiens,Human
+ST003672,Lung,lung,Full mwTab record,Advanced Lipidomics Using UHPLC-ESI-QTOF-MS/MS Reveals Novel Lipids in Hibernating Syrian Hamsters,Mesocricetus auratus,Non-human
+ST003675,Lung,lung,Full mwTab record,Polar Metabolite Profiles Distinguish Between Early and Severe Sub-maintenance Nutritional States of Wild Bighorn Sheep,Ovis canadensis canadensis,Non-human
+ST003686,Lung,lung,Full mwTab record,Characterization of the transpulmonary metabolome at the intersection of pulmonary vascular disease and exercise,Homo sapiens,Human
+ST003705,Lung,bronchi; lung,Full mwTab record,Lipid Metabolite Profiling of nontuberculous mycobacterial pulmonary disease,Homo sapiens,Human
+ST003713,Lung,bronchi,Full mwTab record,Photoaffinity ligand of Cystic Fibrosis corrector VX-445 identifies SCCPDH as an off-target,Homo sapiens,Human
+ST003723,Lung,lung,Full mwTab record,"Metabolomic analysis of skeletal muscle from fed, starved and tumor-bearing mice.",Mus musculus,Non-human
+ST003740,Lung,lung,Full mwTab record,Distinct metabolic signatures in non-small cell lung cancer subtype: metabolomics and lipidomics for accurate differentiation of adenocarcinoma and squamous cell carcinoma,Homo sapiens,Human
+ST003752,Lung,lung,Full mwTab record,"Metabolomic Profiling of Lung, Colon, Pancreas, and Breast Patient Derived Xenograft Tumors from Different Tissues",Homo sapiens,Human
+ST003795,Lung,lung,Full mwTab record,lysine-specific demethylase 7A (KDM7A) regulates fibrotic macrophage polarization to suppress lung fibrosis progression - Metabolome Analysis of RAW264.7 Cells,Mus musculus,Non-human
+ST003847,Lung,lung,Full mwTab record,Differential acquisition of extracellular lipid correlates with pancreatic cancer subtype and metastatic tropism,Homo sapiens,Human
+ST003883,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Tissues,Mus musculus,Non-human
+ST003884,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Em tumor derived cell lines (TDCLs),Mus musculus,Non-human
+ST003885,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC tumor derived lines (TDCLs),Mus musculus,Non-human
+ST003886,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC TDCLs,Mus musculus,Non-human
+ST003887,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC conditioned medium,Mus musculus,Non-human
+ST003888,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Tissues_Muscle,Mus musculus,Non-human
+ST003889,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Tissues_Lung,Mus musculus,Non-human
+ST003890,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Tissues_Liver,Mus musculus,Non-human
+ST003891,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - Effect of Polg mutation in NSCLC Tissues_Plasma,Mus musculus,Non-human
+ST003893,Lung,lung,Full mwTab record,Respiration defects limit serine synthesis required for lung cancer growth and survival - NSCLC rewires glycolytic metabolism to synthesize more serine from glucose (Tumors),Mus musculus,Non-human
+ST003895,Lung,lung,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Lung,lung,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST003914,Lung,lung,Full mwTab record,G1P promotes pentose phosphate pathway in CD8+ memory T cells via glycogen-G6PD phase separation and compartmentalization,Mus musculus,Non-human
+ST003926,Lung,lung,Full mwTab record,Somatic CRISPR tumorigenesis and multi-omic analysis reveal a pentose phosphate pathway disruption vulnerability in Malignant Peripheral Nerve Sheath Tumors (MPNSTs),Mus musculus,Non-human
+ST003937,Lung,lung,Full mwTab record,"Post-transfusion recovery, quality and metabolism of short and long-term stored platelets during controlled inflammation",Homo sapiens,Human
+ST003950,Lung,lung,Full mwTab record,Plasma Phospholipids Analysis in Thai EGFR-mutated Non-Small Cell Lung Cancer Patients,Homo sapiens,Human
+ST003967,Lung,lung,Full mwTab record,Metabolomics data of MCF7 ER Y537S breast cancer cells +/- treatment with enzalutamide,Homo sapiens,Human
+ST003969,Lung,lung,Full mwTab record,Effect of Desiccation of Mycobacterium tuberculosis metabolism,Mycobacterium tuberculosis (H37Rv),Non-human
+ST003982,Lung,lung,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Liver, Plasma, Skeletal muscle",Mus musculus,Non-human
+ST003983,Lung,lung,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Lung, Heart, Spleen, Kidney, RBC",Mus musculus,Non-human
+ST003989,Lung,lung,Full mwTab record,Plasma Amino Acids Analysis in Thai EGFR-mutated Non-Small Cell Lung Cancer Patients,Homo sapiens,Human
+ST004031,Lung,lung,Full mwTab record,Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk,Mus musculus,Non-human
+ST004033,Lung,bronchi; lung,Full mwTab record,A pilot metabolomics study across the continuum of interstitial lung disease fibrosis severity,Homo sapiens,Human
+ST004099,Lung,lung,Full mwTab record,A genome-scale metabolic model for deciphering the host metabolic perturbations during Mycobacterium tuberculosis infection,Homo sapiens,Human
+ST004109,Lung,lung,Full mwTab record,Early adipose tissue wasting in a preclinical model of human lung cancer cachexia - Serum metabolomics from WT and KRAS knockout mice,Mus musculus,Non-human
+ST004144,Lung,lung,Full mwTab record,Metabolic rewiring in isogenic SW48 colorectal cancer cells with different oncogenic KRAS G12 point mutations,Homo sapiens,Human
+ST004160,Lung,lung,Full mwTab record,Cytosolic Acetyl-Coenzyme A is a signaling metabolite to control mitophagy,Homo sapiens,Human
+ST004177,Lung,lung,Full mwTab record,Plasma Organic acids Analysis in Thai EGFR-mutated Non-Small Cell Lung Cancer Patients,Homo sapiens,Human
+ST004182,Lung,lung,Full mwTab record,Metabolomics of ASCL1-high and ASCL1-low SCLC cells in mouse models,Mus musculus,Non-human
+ST004184,Lung,lung,Full mwTab record,Plasma Sugar and Sugar Alcohols Analysis in Thai EGFR-mutated Non-Small Cell Lung Cancer Patients,Homo sapiens,Human
+ST004195,Lung,bronchi,Full mwTab record,Untargeted metabolomics profiling of HBEpCs infected with wild-type or deISGylation-deficient mutant SARS-CoV-2,Homo sapiens,Human
+ST004203,Lung,lung,Full mwTab record,Cell state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer,Mus musculus,Non-human
+ST004220,Lung,lung,Full mwTab record,Untargeted Metabolomics of NCI-H1299 Cells Transfected with siRNA Targeting MAT2A For 72h,Homo sapiens,Human
+ST004221,Lung,lung,Full mwTab record,Targeted Detection of Cystathionine in NCI-H1299 Cells Transfected with siRNA Targeting MAT2A or Treated with MAT2A Inhibitor AG270 For 48h,Homo sapiens,Human
+ST004225,Lung,lung,Full mwTab record,"Targeted Detection of Cholesterol, Lanosterol, 7-Dehydrocholesterol and Squalene in NCI-H1299 Cells Transfected with siRNA Targeting MAT2A or Treated with MAT2A inhibitor AG270 for 48h",Homo sapiens,Human
+ST004229,Lung,lung,Full mwTab record,Aromatic Microbial Metabolite Hippuric Acid Potentiates Pro-Inflammatory Responses in Macrophages through TLR-MyD88 Signaling and Lipid Remodeling - Lipidomics analysis on bone marrow derived macrophages pre-treated with hippuric acid and stimulated with M1-like (LPS+IFNγ),Mus musculus,Non-human
+ST004253,Lung,lung,Full mwTab record,Targeted Detection of S-Adenosylmethionine and S-Adenosylhomocysteine in NCI-H1299 Cells Transfected with siRNA Targeting MAT2A or Treated with MAT2A Inhibitor AG270 For 48h,Homo sapiens,Human
+ST004278,Lung,lung,Full mwTab record,Investigating the immediate metabolic effects of acute alpha-ketoglutarate supplementation in mice,Mus musculus,Non-human
+ST004333,Lung,lung,Full mwTab record,Oxidative pentose phosphate pathway is required for T cell activation and anti-tumor immunity - G6PD-knockout,Mus musculus,Non-human
+ST004334,Lung,lung,Full mwTab record,Oxidative pentose phosphate pathway is required for T cell activation and anti-tumor immunity - PGD-knockout,Mus musculus,Non-human
+ST004375,Lung,lung,Full mwTab record,Dihydroorotate dehydrogenase (DHODH) promotes radioresistance in Lung Cancer,Homo sapiens,Human
+ST004427,Lung,lung,Full mwTab record,Brief Pulses of High-Level Fluid Shear Stress Enhance Metastatic Potential and Rapidly Alter the Metabolism of Cancer Cells,Homo sapiens,Human
+ST004438,Lung,lung,Full mwTab record,Quantitative LC-MS analysis of NAD pathway metabolites in mouse plasma,Mus musculus,Non-human
+ST004439,Lung,lung,Full mwTab record,Quantitative LC-MS analysis of NAR in mouse plasma,Mus musculus,Non-human
+ST004447,Lung,lung,Full mwTab record,Determine the impact of serum modulation to lipid homeostasis in a non-small cell lung cancer cell line,Homo sapiens,Human
+ST004448,Lung,lung,Full mwTab record,Determine the effect to lipid homeostasis of adding back functional LKB1 to an A549 cell line,Homo sapiens,Human
+ST004449,Lung,lung,Full mwTab record,Compare lipid homeostasis in two distinct non-small cell lung cancer cell lines,Homo sapiens,Human
+ST004450,Lung,lung,Full mwTab record,Determine the impact of an SMPD1 inhibitor on lipid homeostasis,Homo sapiens,Human
+ST004457,Lung,lung,Full mwTab record,Compare lipid metabolism in lung tumors from mice harboring Kras G12D/+ and either STK1-/- (KL) or Tp53 -/- mutations (KP).,Mus musculus,Non-human
+ST004458,Lung,lung,Full mwTab record,Determine the effect of a moderate dose of fumonisin B1 to the lipidome of non-small cell lung cancer cells,Homo sapiens,Human
+ST004459,Lung,lung,Full mwTab record,Untargeted Metabolomics Reveals Tissue-Specific Metabolic Reprogramming and Adaptation Strategies in Astragalus membranaceus var. mongholicus Seedlings under Drought Stress,Astragalus membranaceus var. mongholicus,Non-human
+ST004460,Lung,lung,Full mwTab record,Determine the impact of a moderate concentrations of fumonisin B1 to sphingolipid abundances and CERS flux,Homo sapiens,Human
+ST004552,Lung,lung,Full mwTab record,Analysis Of Polar Metabolites By IC and HILIC-HRMS,Mus musculus,Non-human
+ST004560,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Heart),Mus musculus,Non-human
+ST004561,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Brain),Mus musculus,Non-human
+ST004562,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Intestine),Mus musculus,Non-human
+ST004564,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Liver),Mus musculus,Non-human
+ST004565,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Kidney),Mus musculus,Non-human
+ST004566,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Lung),Mus musculus,Non-human
+ST004567,Lung,lung,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Serum),Mus musculus,Non-human
+ST004604,Lung,lung,Full mwTab record,Untargeted lipidomics analysis of A549 cells under methionine-replete and methionine-depleted conditions,Homo sapiens,Human
+ST004612,Lung,lung,Full mwTab record,Untargeted lipidomics analysis of H1299 cells under methionine-replete and methionine-depleted conditions,Homo sapiens,Human
+ST004615,Lung,bronchi; lung,Full mwTab record,Multi-omics analyses reveal key immunological and metabolic determinants of mortality in HIV-associated Pneumocystis pneumonia,Homo sapiens,Human
+ST004618,Lung,lung,Full mwTab record,Dynamic changes in methionine metabolism induced by cystine deficiency.,Homo sapiens,Human
+ST004653,Lung,lung,Full mwTab record,Extracellular Itaconate Establishes an Epigenetic Environmental Axis of Tiered Lung Inflammatory Responses,Mus musculus,Non-human
+ST004657,Lung,lung,Full mwTab record,Modulation of lipid mediator biosynthesis by 5-epi-strongylin A in bleomycin-induced pulmonary fibrosis in mice,Mus musculus,Non-human
+ST004668,Lung,lung,Full mwTab record,Nedd4L-mediated BMPR2 stabilization in lung fibroblasts protects against pulmonary fibrosis,Mus musculus,Non-human
+ST004767,Lung,lung,Full mwTab record,Human multi-omics maps progression from pancreatitis to pancreatic ductal adenocarcinoma and identifies a diagnostic panel,Homo sapiens,Human
+ST004792,Lung,lung,Full mwTab record,Metabolic Changes Induced by Berberine Pretreatment and Subsequent FMT in Antibiotic–PRRSV Damaged Piglets,Sus scrofa,Non-human
+ST004803,Lung,lung,Full mwTab record,Identification of phenazines produced by the Pseudomonas aeruginosa Phz pathway that antagonize Klebsiella pneumoniae,"Pseudomonas aeruginosa, Escherichia coli",Non-human
+ST004818,Lung,lung,Full mwTab record,Whole Blood Metabolomics Reveals Coordinated Redox-One-Carbon Axis Disruption in NSCLC: A Pilot Study in an Indian Cohort,Homo sapiens,Human
+ST004931,Lung,lung,Full mwTab record,Untargeted LC-MS Salivary Metabolomics Reveals HIV/AIDS-Associated Metabolic Alterations Linked to Oral Fungal Dysbiosis,Homo sapiens,Human
+ST004946,Lung,lung,Full mwTab record,Untargeted LC-MS metabolomics of serum and intestinal luminal contents from db/db and wild-type mice,Mus musculus,Non-human
+ST004975,Lung,lung,Full mwTab record,A high-resolution circulating metabolic atlas of lung adenocarcinoma progression supports early and accurate diagnosis,Homo sapiens,Human
+ST005089,Lung,lung,Full mwTab record,Lipidomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005093,Lung,lung,Full mwTab record,Metabolomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005097,Lung,lung,Full mwTab record,Dietary α‑Ketoglutarate Modulates Lung Adenocarcinoma Growth and Epigenetic Remodeling in a Sex-Dependent Fashion,Mus musculus,Non-human
+ST005114,Lung,lung,Full mwTab record,Lipidomes of 59 human cancer cell lines across 11 cancer types plus 3 immortalised reference lines,Homo sapiens,Human
+ST005148,Lung,lung,Full mwTab record,Targeted Quantitative Analysis of Succinic Acid in Rat Lung Tissue by LC-MS/MS,Rattus norvegicus,Non-human
+ST005217,Lung,lung,Full mwTab record,Understanding the role of rv2323c and canB genes of Mtb,Mycobacterium tuberculosis,Non-human
+ST005224,Lung,lung,Full mwTab record,Reversed-phase LC–MS detection of phenolic glycolipids in lungs of guinea pigs infected with Mycobacterium tuberculosis HN878 demonstrates in vivo accumulation at neuron-activating concentrations,Cavia porcellus,Non-human
+ST005251,Lung,lung,Full mwTab record,"Metabolites before and after apoptotic cell engulfment by resident and recruited alveolar macrophages, three days after LPS-driven acute lung injury",Mus musculus,Non-human
+ST005256,Lung,lung,Full mwTab record,Fine-Tuning Eat-me Signal by Phosphatidylserine Unsaturation Safeguards Murine Erythroid Differentiation,"Mus musculus, Homo sapiens",Human
+ST005279,Lung,lung,Full mwTab record,Serine Supplementation Reinvigorates Antitumor Immunity by Counteracting SLC1A4-Mediated Serine Depletion and Overcomes Resistance to PD-1 Blockade,Mus musculus,Non-human
+ST005430,Lung,lung,Full mwTab record,"Targeted lipidomics profiling of the serum fatty acids of wildtype and Fads2-KO mice, or in wildtype mice fed the Menhaden diet",Mus musculus,Non-human

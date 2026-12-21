@@ -1,0 +1,403 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000004,Kidney,kidney,Full mwTab record,Lipidomics studies on NIDDK / NIST human plasma samples,Homo sapiens,Human
+ST000050,Kidney,kidney,Full mwTab record,Preterm Neonatal Urinary Renal Developmental and acute kidney injury Metabolomic Profiling,Homo sapiens,Human
+ST000121,Kidney,kidney,Full mwTab record,Impact of anesthesia and euthanasia on metabolomics of mammalian tissues: studies in a C57BL/6J mouse model,Mus musculus,Non-human
+ST000314,Kidney,kidney,Full mwTab record,"NSAID treatment alters the metabolomics profile of liver, kidney, lung, and heart in an experimental mouse model of heat stroke",Mus musculus,Non-human
+ST000340,Kidney,kidney,Full mwTab record; Sample source,Metformin effects on liver and kidney tissue,Mus musculus,Non-human
+ST000342,Kidney,kidney,Full mwTab record; Sample source,Renal metabolic pathways indicating ischemic or inflammatory changes,Homo sapiens,Human
+ST000376,Kidney,kidney,Full mwTab record; Sample source,Kidney choline acetyltransferase (ChAT)-3,Mus musculus,Non-human
+ST000377,Kidney,kidney,Full mwTab record,Kidney choline acetyltransferase (ChAT)-(part II),Rattus norvegicus,Non-human
+ST000401,Kidney,kidney,Full mwTab record,Inhibition of diamine oxidase promotes uptake of putrescine from rat small intestine,Rattus norvegicus,Non-human
+ST000419,Kidney,kidney,Full mwTab record,Impact Of High Sugar Diet On L-Arginine Metabolism In The Lung (part I),Mus musculus,Non-human
+ST000465,Kidney,kidney,Full mwTab record; Sample source,Uniquely Tumor-Selective Englerin A Profoundly Alters Lipid Metabolism in Renal Cell Carcinoma inducing ER-Stress and an Acute Inflammatory Response,Homo sapiens,Human
+ST000500,Kidney,kidney,Full mwTab record; Sample source,Metabolomics Analysis of Kidney from C57BL/6 Mouse Exposed to Ionizing Radiation,Mus musculus,Non-human
+ST000530,Kidney,kidney,Full mwTab record,Effects of herb DG and KK01 on Type 2 Diabetes Mellitus (T2DM) through Lipidomics,Mus musculus,Non-human
+ST000540,Kidney,kidney; podocyte; podocytes,Full mwTab record; Sample source,Kidney tissue metabolomic profiling of diabetic nephropathy in the steptozotocin induced type-1 diabetes mouse model.,Mus musculus,Non-human
+ST000558,Kidney,kidney; podocyte; podocytes,Full mwTab record,Plasma metabolomic profiling of diabetic nephropathy in the steptozotocin induced type-1 diabetes mouse model,Mus musculus,Non-human
+ST000559,Kidney,kidney; podocyte; podocytes,Full mwTab record,Urine metabolomic profiling of diabetic nephropathy in the steptozotocin induced type-1 diabetes mouse model.,Mus musculus,Non-human
+ST000560,Kidney,glomeruli; kidney,Full mwTab record,Metabolomics of immunoglobulin-producing cells in IgA nephropathy,Homo sapiens,Human
+ST000565,Kidney,kidney,Full mwTab record,Association of hemodialysis patient plasma trace metals with response to erythropoiesis stimulating agents,Homo sapiens,Human
+ST000584,Kidney,kidney,Full mwTab record; Sample source,"Fasting wildtype, tfeb -/- knockout, and lmna -/- knockout metabolite profiling of adult zebrafish",Danio rerio,Non-human
+ST000597,Kidney,kidney,Full mwTab record,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome,Mus musculus,Non-human
+ST000598,Kidney,kidney,Full mwTab record,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome (part II),Mus musculus,Non-human
+ST000600,Kidney,kidney,Full mwTab record,NEFA Profile Response to Triphenyl Phosphate Exposure,Rattus norvegicus,Non-human
+ST000604,Kidney,kidney,Full mwTab record,Impact Of High Sugar Diet On L-Arginine Metabolism In The Lung (part II),Mus musculus,Non-human
+ST000628,Kidney,kidney,Full mwTab record,TCA Cycle Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from 20 Participants of the DASH2 Clinical Trial (part I),Homo sapiens,Human
+ST000629,Kidney,kidney,Full mwTab record,Amino Acd Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from 20 Participants of the DASH2 Clinical Trial (part II),Homo sapiens,Human
+ST000630,Kidney,kidney,Full mwTab record,Neuromodulator Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from 20 Participants of the DASH2 Clinical Trial (part III),Homo sapiens,Human
+ST000631,Kidney,kidney,Full mwTab record,TCA Cycle Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine (part IV),Rattus norvegicus,Non-human
+ST000632,Kidney,kidney,Full mwTab record,Amino Acid Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine (part V),Rattus norvegicus,Non-human
+ST000633,Kidney,kidney,Full mwTab record,Neuromodulator Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine (part VI),Rattus norvegicus,Non-human
+ST000634,Kidney,kidney,Full mwTab record,TCA Cycle Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from DASH2 Clinical Trial (part VII),Homo sapiens,Human
+ST000635,Kidney,kidney,Full mwTab record,Amino Acid Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from DASH2 Clinical Trial (part VIII),Homo sapiens,Human
+ST000636,Kidney,kidney,Full mwTab record,Neuromodulator Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from DASH2 Clinical Trial (part IX),Homo sapiens,Human
+ST000637,Kidney,kidney,Full mwTab record; Sample source,TCA Cycle Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine and Kidney Tissue (part X),Rattus norvegicus,Non-human
+ST000638,Kidney,kidney,Full mwTab record; Sample source,Amino Acid Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine and Kidney Tissue (part XI),Rattus norvegicus,Non-human
+ST000639,Kidney,kidney,Full mwTab record; Sample source,Neuromodulator Metabolites of Dietary Salt Effects on Blood Pressure in Rat Urine and Kidney Tissue (part XII),Rattus norvegicus,Non-human
+ST000667,Kidney,kidney,Full mwTab record,Diabetic Microvascular Plasma/Tissue Lipidomics- Comparison,Mus musculus,Non-human
+ST000672,Kidney,kidney,Full mwTab record,Diabetic Microvascular Plasma/Tissue Lipidomics- Comparison (part II),Mus musculus,Non-human
+ST000691,Kidney,kidney,Full mwTab record,Metabolomics of diabetic nephropathy,Homo sapiens,Human
+ST000782,Kidney,kidney,Full mwTab record; Sample source,Nuclear magnetic resonance-based metabolomics approach to evaluate the prevention effect of Camellia nitidissima Chi on colitis-associated carcinogenesis,Mus musculus,Non-human
+ST000785,Kidney,kidney,Full mwTab record,Pharmacometabolomics of L-Carnitine Treatment Response Phenotypes in Patients with Septic Shock,Homo sapiens,Human
+ST000816,Kidney,kidney,Full mwTab record,Lipidomics of Chronic Kidney Disease progression,Homo sapiens,Human
+ST000834,Kidney,kidney,Full mwTab record; Sample source,Purine and TCA measurements in salt sensitive (SS) hypertension,Rattus norvegicus,Non-human
+ST000878,Kidney,distal tubule; kidney,Full mwTab record; Sample source,Fatty Acid Oxidation is Impaired in An Orthologous Mouse Model of Autosomal Dominant Polycystic Kidney Disease,Mus musculus,Non-human
+ST000939,Kidney,kidney,Full mwTab record,Predicting and Defining Steroid Resistance in Pediatric Nephrotic Syndrome using Plasma Metabolomics,Homo sapiens,Human
+ST001052,Kidney,kidney,Full mwTab record,Lipidomics for wildlife disease etiology and biomarker discovery: a case study of pansteatitis outbreak in South Africa (part-I),Oreochromis mossambicus,Non-human
+ST001059,Kidney,kidney,Full mwTab record,Lipidomics for wildlife disease etiology and biomarker discovery: a case study of pansteatitis outbreak in South Africa (part-II),Oreochromis mossambicus,Non-human
+ST001135,Kidney,kidney,Full mwTab record,Different dose exposure of OPC-163493 on HepG2 cells (part-I),Homo sapiens,Human
+ST001136,Kidney,kidney,Full mwTab record,Metabolme analysis of OPC-163493 on the Liver of ZDF rats (part-II),Rattus norvegicus,Non-human
+ST001142,Kidney,kidney,Full mwTab record,Cancer Cell Line Encyclopedia Metabolomics,Homo sapiens,Human
+ST001153,Kidney,kidney,Full mwTab record,Erythrocyte adenosine A2B receptor-mediated AMPK activation: Counteracting CKD by promoting oxygen delivery,Mus musculus,Non-human
+ST001218,Kidney,kidney,Full mwTab record; Sample source,Wild type versus TRACK Mice on regular chow and Vitamin A deprived diet,Mus musculus,Non-human
+ST001235,Kidney,kidney,Full mwTab record,Metabolic responses to PD1 immune-checkpoint blockade and association with therapeutic benefits - Part I,Homo sapiens,Human
+ST001236,Kidney,kidney,Full mwTab record,Metabolic responses to PD1 immune-checkpoint blockade and association with therapeutic benefits - Part II,Homo sapiens,Human
+ST001237,Kidney,kidney,Full mwTab record,Metabolic responses to PD1 immune-checkpoint blockade and association with therapeutic benefits - Part III,Homo sapiens,Human
+ST001292,Kidney,kidney,Full mwTab record; Sample source,Metabolomics of blood plasma and kidney tissue from control (db/m) and diabetic (db/db) mice.,Mus musculus,Non-human
+ST001303,Kidney,kidney,Full mwTab record; Sample source,TGF-Beta 3 heterozygous mice,Mus musculus,Non-human
+ST001353,Kidney,kidney,Full mwTab record,Untargeted metabolomics in skeletal muscle of mice with chronic kidney disease,Mus musculus,Non-human
+ST001361,Kidney,kidney,Full mwTab record,Serum tryptophan metabolomics in CKD,Mus musculus,Non-human
+ST001390,Kidney,kidney,Full mwTab record,Natural history of the systemic responses to a renal inoculation of uropathogenic E. coli in swine,Sus scrofa,Non-human
+ST001411,Kidney,kidney,Full mwTab record,Plasma metabolites of lipid metabolism associate with diabetic polyneuropathy in a cohort with screen-tested type 2 diabetes: ADDITION-Denmark,Homo sapiens,Human
+ST001499,Kidney,kidney,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Heart,Mus musculus,Non-human
+ST001500,Kidney,kidney,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Liver,Mus musculus,Non-human
+ST001502,Kidney,kidney,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Lung,Mus musculus,Non-human
+ST001503,Kidney,kidney,Full mwTab record; Sample source,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Kidney,Mus musculus,Non-human
+ST001504,Kidney,kidney,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Spleen,Mus musculus,Non-human
+ST001505,Kidney,kidney,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Plasma,Mus musculus,Non-human
+ST001618,Kidney,kidney,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - MS (part-I),Homo sapiens,Human
+ST001619,Kidney,kidney,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - NMR (part-II),Homo sapiens,Human
+ST001624,Kidney,kidney,Full mwTab record; Sample source,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Kidney (part-I),Mus musculus,Non-human
+ST001625,Kidney,kidney,Full mwTab record; Sample source,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Kidney (part-II),Mus musculus,Non-human
+ST001626,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Heart (part-III),Mus musculus,Non-human
+ST001627,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Heart (part-IV),Mus musculus,Non-human
+ST001628,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Liver (part-V),Mus musculus,Non-human
+ST001629,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Liver (part-VI),Mus musculus,Non-human
+ST001630,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Quadricep (part-VII),Mus musculus,Non-human
+ST001631,Kidney,kidney,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Quadricep (part-VIII),Mus musculus,Non-human
+ST001685,Kidney,kidney,Full mwTab record,Exposure to per- and polyfluoroalkyl substances associates with altered lipid profile of breast milk (Part 2),Homo sapiens,Human
+ST001686,Kidney,kidney,Full mwTab record,Exposure to per- and polyfluoroalkyl substances associates with altered lipid profile of breast milk (Part 3),Homo sapiens,Human
+ST001689,Kidney,kidney,Full mwTab record,Exposure to per- and polyfluoroalkyl substances associates with altered lipid profile of breast milk (Part 1),Homo sapiens,Human
+ST001705,Kidney,kidney,Full mwTab record,Machine learning-enabled renal cell carcinoma status prediction using multi-platform urine-based metabolomics (part-I),Homo sapiens,Human
+ST001706,Kidney,kidney,Full mwTab record,Machine learning-enabled renal cell carcinoma status prediction using multi-platform urine-based metabolomics NMR (part-II),Homo sapiens,Human
+ST001709,Kidney,kidney,Full mwTab record,SARS-CoV-2 infection rewires host cell metabolism and is potentially susceptible to mTORC1 inhibition,Homo sapiens,Human
+ST001747,Kidney,kidney,Full mwTab record,"Lung metabolomics after ischemic acute kidney injury reveals increased oxidative stress, altered energy production, and ATP depletion",Mus musculus,Non-human
+ST001759,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for mouse liver,Mus musculus,Non-human
+ST001760,Kidney,kidney,Full mwTab record; Sample source,Application of the redox metabolite detection method for mouse kidney,Mus musculus,Non-human
+ST001761,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for mouse biofluids,Mus musculus,Non-human
+ST001762,Kidney,kidney,Full mwTab record; Sample source,Application of the redox metabolite detection method for mouse kidney (part II),Mus musculus,Non-human
+ST001763,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for mouse liver (part II),Mus musculus,Non-human
+ST001764,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for profiling redox state following pharmacologic perturbation with methotrexate,Homo sapiens,Human
+ST001765,Kidney,kidney,Full mwTab record,Optimization of redox metabolite detection in mammalian cells (part I),Homo sapiens,Human
+ST001766,Kidney,kidney,Full mwTab record; Sample source,Application of the redox metabolite detection method for mammalian tissues (part I),Mus musculus,Non-human
+ST001767,Kidney,kidney,Full mwTab record; Sample source,Application of the redox metabolite detection method for mammalian tissues (part II),Mus musculus,Non-human
+ST001768,Kidney,kidney,Full mwTab record; Sample source,Application of the redox metabolite detection method for mammalian tissues (part III),Mus musculus,Non-human
+ST001769,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for profiling redox state following pharmacologic perturbations of redox balance in cells (part I),Homo sapiens,Human
+ST001770,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for profiling redox state following pharmacologic perturbations of redox balance in cells (part II),Homo sapiens,Human
+ST001771,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for profiling redox state following pharmacologic perturbations of redox balance in cells (part III),Homo sapiens,Human
+ST001772,Kidney,kidney,Full mwTab record,Optimization of redox metabolite detection in mammalian cells (part II),Homo sapiens,Human
+ST001773,Kidney,kidney,Full mwTab record,Application of the redox metabolite detection method for mouse biofluids (part II),Mus musculus,Non-human
+ST001816,Kidney,kidney,Full mwTab record; Sample source,Quantification of PIPs species in mouse tissues.,Mus musculus,Non-human
+ST001824,Kidney,kidney,Full mwTab record,Metabolomic and lipidomic profiles of CKD in obese patients in serum and urine (part 1 of 3),Homo sapiens,Human
+ST001825,Kidney,kidney,Full mwTab record,Metabolomic and lipidomic profiles of CKD in obese patients in serum and urine (part 2 of 3),Homo sapiens,Human
+ST001826,Kidney,kidney,Full mwTab record,Metabolomic and lipidomic profiles of CKD in obese patients in serum and urine (part 3 of 3),Homo sapiens,Human
+ST001849,Kidney,kidney,Full mwTab record,Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity (part I),Homo sapiens,Human
+ST001850,Kidney,kidney; podocyte; podocytes,Full mwTab record,Unbiased LC-MS-based metabolomics analysis for both whole cell and mitochondria metabolites to gain an insight into the role of Tug1/PGC1 axis on metabolite profiles in podocytes,Mus musculus,Non-human
+ST001855,Kidney,kidney,Full mwTab record; Sample source,The metabolomic resetting effect of FG4592 in AKI to CKD transition (Part 1),Mus musculus,Non-human
+ST001856,Kidney,kidney,Full mwTab record; Sample source,The metabolomic resetting effect of FG4592 in AKI to CKD transition (Part 2),Mus musculus,Non-human
+ST001857,Kidney,kidney,Full mwTab record,Peak Learning of Mass Spectrometry Imaging Data Using Artificial Neural Networks (Prostate tissue),Homo sapiens;Mus musculus,Human
+ST001865,Kidney,kidney,Full mwTab record,Systemic metabolite changes due to Hypoxia,Mus musculus,Non-human
+ST001866,Kidney,kidney,Full mwTab record,Systemic metabolite changes due to PHD inhibition,Mus musculus,Non-human
+ST001894,Kidney,kidney,Full mwTab record; Sample source,Involvement of Mieap in cardiolipin metabolism (part II),Mus musculus,Non-human
+ST001943,Kidney,kidney,Full mwTab record,Urinary signature of chronic kidney disease in patients with severe obesity by CE-MS,Homo sapiens,Human
+ST002031,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Whole blood)",Mus musculus,Non-human
+ST002032,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Blood plasma)",Mus musculus,Non-human
+ST002033,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Prestool)",Mus musculus,Non-human
+ST002034,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Poststool)",Mus musculus,Non-human
+ST002035,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Heart)",Mus musculus,Non-human
+ST002036,Kidney,kidney,Full mwTab record; Sample source,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Kidney)",Mus musculus,Non-human
+ST002037,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Liver)",Mus musculus,Non-human
+ST002038,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Duodenum)",Mus musculus,Non-human
+ST002039,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Brain)",Mus musculus,Non-human
+ST002040,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Colon)",Mus musculus,Non-human
+ST002041,Kidney,kidney,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Spleen)",Mus musculus,Non-human
+ST002145,Kidney,podocyte; podocytes,Full mwTab record,The Carbohydrate Sensing Transcription Factor ChREBP Links Mitochondrial Lipidomes to Mitochondrial Dynamics and Progression of Diabetic Nephropathy,Mus musculus,Non-human
+ST002205,Kidney,kidney,Full mwTab record,Effect of Hira loss in the metabolic landscape of Fh1-deficient cells,Mus musculus,Non-human
+ST002218,Kidney,kidney,Full mwTab record,Effect of Hira loss in the metabolic landscape of Fh1-deficient cells Part 2,Mus musculus,Non-human
+ST002219,Kidney,kidney,Full mwTab record; Sample source,Spatially resolved characterization of tissue metabolic compartments in fasted and high-fat diet livers,Mus musculus,Non-human
+ST002223,Kidney,kidney,Full mwTab record; Sample source,Metabolic profiling of mouse tissues and tissue interstitial fluids,Mus musculus,Non-human
+ST002241,Kidney,kidney,Full mwTab record,ACSS2 Regulates HIF-2α Degradation through the E3-Ubiquitin Ligase MUL1 in Clear Cell Renal Cell Carcinoma,Mus musculus,Non-human
+ST002269,Kidney,kidney,Full mwTab record,Targeted plasma metabolomics in pediatric NAFLD patients,Homo sapiens,Human
+ST002286,Kidney,kidney,Full mwTab record,"PolyI:C Metabolome changes in liver, CSF, serum, and embryonic CSF and liver",Mus musculus,Non-human
+ST002298,Kidney,kidney,Full mwTab record; Sample source,NAD(P) deficiency plays an important role in the restraint-stress-induced depression in the rat model,Rattus norvegicus,Non-human
+ST002382,Kidney,kidney,Full mwTab record; Sample source,Deep multi-omic profiling reveals extensive mitochondrial remodeling driven by glycemia in early diabetic kidney disease,Rattus norvegicus,Non-human
+ST002390,Kidney,kidney,Full mwTab record; Sample source,The metabolomic resetting effect of DMXAA in cisplatin-induced injured mouse kidney,Mus musculus,Non-human
+ST002398,Kidney,kidney,Full mwTab record,Lipidomics of Tango2 Deficient and Wildtype Zebrafish Muscle Tissue,Danio rerio,Non-human
+ST002403,Kidney,kidney,Full mwTab record,Deep multi-omic profiling reveals extensive mitochondrial remodeling driven by glycemia in early diabetic kidney disease (Mitochondria),Rattus norvegicus,Non-human
+ST002413,Kidney,kidney,Full mwTab record,IFN-inducible phospholipid levels govern endosomal antiviral immunity,Homo sapiens,Human
+ST002417,Kidney,kidney,Full mwTab record,Serum metabolomics and lipidomics profiling in iliac arteriovenous fistula creation in clinical patients: part 1,Homo sapiens,Human
+ST002418,Kidney,kidney,Full mwTab record,Serum metabolomics and lipidomics profiling in iliac arteriovenous fistula creation in clinical patients: part 2,Homo sapiens,Human
+ST002427,Kidney,kidney,Full mwTab record,Dansylated Human Plasma at Known Light-Heavy Mixing Ratios,Homo sapiens,Human
+ST002457,Kidney,kidney; nephron; proximal tubule,Full mwTab record; Sample source,Mouse kidney metabolomics (Whole kidney),Mus musculus,Non-human
+ST002458,Kidney,kidney; nephron; proximal tubule,Full mwTab record,Mouse kidney metabolomics (Proximal tubular cells),Mus musculus,Non-human
+ST002532,Kidney,kidney,Full mwTab record; Sample source,Nontargeted metabolomics analysis on kidney tissue treated with cisplatin,Mus musculus,Non-human
+ST002553,Kidney,kidney,Full mwTab record,Exploring the Impact of Oral Arabic Gum Consumption on Sphingolipid Metabolism and human metabolites in Chronic Kidney Disease: A Mass Spectrometry Analysis,Homo sapiens,Human
+ST002579,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Targeted Amines",Rattus norvegicus,Non-human
+ST002580,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002581,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002582,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002583,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002588,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Amines",Rattus norvegicus,Non-human
+ST002589,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002590,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002591,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002592,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Amines",Rattus norvegicus,Non-human
+ST002593,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002594,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002595,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Nucleotides",Rattus norvegicus,Non-human
+ST002596,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002597,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002598,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Amines",Rattus norvegicus,Non-human
+ST002599,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002600,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002601,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Nucleotides",Rattus norvegicus,Non-human
+ST002602,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002603,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002604,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Targeted Amines",Rattus norvegicus,Non-human
+ST002605,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002606,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002607,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002608,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Amines",Rattus norvegicus,Non-human
+ST002609,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002610,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002611,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002612,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Amines",Rattus norvegicus,Non-human
+ST002613,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002614,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002615,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Nucleotides",Rattus norvegicus,Non-human
+ST002616,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002617,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002618,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Targeted Amines",Rattus norvegicus,Non-human
+ST002619,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002620,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002621,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002622,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Amines",Rattus norvegicus,Non-human
+ST002623,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002624,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002625,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Nucleotides",Rattus norvegicus,Non-human
+ST002626,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002627,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002628,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002629,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002630,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002631,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002632,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002633,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Plasma - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002634,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002635,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002636,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002637,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002638,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002639,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002640,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Cortex - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002641,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hypothalamus - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002642,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002643,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002644,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002645,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002646,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002647,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002648,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Vastus Lateralis - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002649,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002650,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002651,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002652,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002653,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002654,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002655,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002656,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002657,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002658,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Kidney - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002659,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Adrenal - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002660,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Gastrocnemius - Targeted Acyl-CoA",Rattus norvegicus,Non-human
+ST002661,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Acyl-CoA",Rattus norvegicus,Non-human
+ST002662,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Targeted Acyl-CoA",Rattus norvegicus,Non-human
+ST002663,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Targeted Acyl-CoA",Rattus norvegicus,Non-human
+ST002664,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Colon - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002665,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Spleen - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002666,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Testes - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002667,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Ovaries - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002668,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002669,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002670,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002671,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002672,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002673,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002674,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Small Intestine - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002675,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002676,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002677,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002678,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002679,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002680,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Liver - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002682,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002683,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002684,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002685,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002686,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002687,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Brown Adipose - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002688,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002689,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002690,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002691,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002693,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002694,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:White Adipose - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002695,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Rat Vena Cava Powder - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002709,Kidney,kidney,Full mwTab record,FH variant pathogenicity promotes purine salvage pathway dependence in kidney cancer,"NCCFH1, UOK262, UTFHC1",Non-human
+ST002710,Kidney,kidney,Full mwTab record,Uncoupled glycerol-3-phosphate shuttle in kidney cancer reveals that cytosolic GPD is essential to support lipid synthesis,Mus musculus,Non-human
+ST002729,Kidney,proximal tubule; proximal tubules,Full mwTab record,"Improved Endurance Capacity of Diabetic Mice during SGLT2 Inhibition: Potential Role of AICARP, an Endogenous AMPK Activator.",Mus musculus,Non-human
+ST002758,Kidney,kidney,Full mwTab record,Metabolic responses of normal rat kidneys to a high salt intake (Plasma),Rattus norvegicus,Non-human
+ST002759,Kidney,kidney,Full mwTab record; Sample source,Metabolic responses of normal rat kidneys to a high salt intake (Kidney cortex),Rattus norvegicus,Non-human
+ST002760,Kidney,kidney,Full mwTab record; Sample source,Metabolic responses of normal rat kidneys to a high salt intake (Kidney outer medulla),Rattus norvegicus,Non-human
+ST002761,Kidney,kidney,Full mwTab record,Metabolic responses of normal rat kidneys to a high salt intake (Urine),Rattus norvegicus,Non-human
+ST002783,Kidney,kidney,Full mwTab record; Sample source,Metabolic changes of the pig kidney during isolated normothermic perfusion with autologous whole blood - perfusate,Sus scrofa,Non-human
+ST002784,Kidney,kidney,Full mwTab record; Sample source,Metabolic changes of the pig kidney during isolated normothermic perfusion with red blood cell based perfusate - perfusate,Sus scrofa,Non-human
+ST002785,Kidney,kidney,Full mwTab record; Sample source,Metabolic changes of the human kidney during isolated normothermic perfusion with red blood cell based perfusate - perfusate,Homo sapiens,Human
+ST002786,Kidney,kidney,Full mwTab record,Metabolic changes of the pig kidney during isolated normothermic perfusion with autologous whole blood - urine,Sus scrofa,Non-human
+ST002809,Kidney,kidney,Full mwTab record,Role of cilia in mitochondrial function,Mouse/canine,Non-human
+ST002818,Kidney,kidney,Full mwTab record,Evaluation of Novel Candidate Filtration Markers from a Global Metabolomics Discovery for Glomerular Filtration Rate Estimation (ALTOLD),Homo sapiens,Human
+ST002819,Kidney,kidney,Full mwTab record,Evaluation of Novel Candidate Filtration Markers from a Global Metabolomics Discovery for Glomerular Filtration Rate Estimation (MDRD),Homo sapiens,Human
+ST002820,Kidney,kidney,Full mwTab record,Evaluation of Novel Candidate Filtration Markers from a Global Metabolomics Discovery for Glomerular Filtration Rate Estimation (AASKG1),Homo sapiens,Human
+ST002874,Kidney,kidney,Full mwTab record,Quantification of metabolites in kynurenine pathway,Homo sapiens,Human
+ST002915,Kidney,kidney,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Rat Kidney Powder - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002916,Kidney,kidney,Full mwTab record,"MoTrPAC: Endurance exercise training study in young adult rats, Rat Heart Powder - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST003031,Kidney,kidney,Full mwTab record,Early time-restricted eating improves markers of cardiometabolic health but has no impact on nutrient absorption in healthy adults,Homo sapiens,Human
+ST003042,Kidney,kidney,Full mwTab record; Sample source,The metabolomic resetting effect of DY131 in cisplatin-induced AKI,Mus musculus,Non-human
+ST003043,Kidney,kidney; proximal tubule; proximal tubules,Full mwTab record; Sample source,Retinoic acid receptor alpha activity in proximal tubules prevents kidney injury and fibrosis,Mus musculus,Non-human
+ST003076,Kidney,kidney,Full mwTab record; Sample source,Data-dependent and -independent acquisition lipidomics analysis reveals the tissue-dependent effect of metformin on lipid metabolism,Mus musculus,Non-human
+ST003077,Kidney,kidney,Full mwTab record; Sample source,Data-dependent and -independent acquisition lipidomics analysis reveals the tissue-dependent effect of metformin on lipid metabolism (Adipose tissue measurements),Mus musculus,Non-human
+ST003092,Kidney,kidney,Full mwTab record; Sample source,Prediction of metabolites associated with somatic mutations in cancers by using genome-scale metabolic models and mutation data,Homo sapiens,Human
+ST003111,Kidney,kidney,Full mwTab record; Sample source,"Inhibition of Asparagine Synthetase Effectively Retards Polycystic Kidney Disease Progression, investigated with targeted metabolomics in Tam-Cre;Pkd1ΔC/flox mouse model kidneys.",Mus musculus,Non-human
+ST003113,Kidney,kidney,Full mwTab record,"Inhibition of Asparagine Synthetase Effectively Retards Polycystic Kidney Disease Progression, investigated with targeted tracing metabolomics analysis in MEF cells using 15N2-glutamine.",Mus musculus,Non-human
+ST003114,Kidney,kidney,Full mwTab record,"Lipidomics analyses in model membranes, isolated mitochondria and cellular systems to study how the local lipid environment affects BAX and BAK function during apoptosis.",Homo sapiens,Human
+ST003143,Kidney,kidney,Full mwTab record; Sample source,Mitochondrial complex I promotes kidney cancer metastasis,Homo sapiens,Human
+ST003160,Kidney,kidney,Full mwTab record,New class of heterospirocyclic compounds present strong and rapid activity against artemisinin- and multidrug-resistant P. falciparum parasites,Plasmodium falciparum,Non-human
+ST003188,Kidney,kidney,Full mwTab record; Sample source,A metabolic atlas of mouse aging,Mus musculus,Non-human
+ST003197,Kidney,kidney,Full mwTab record; Sample source,UQ/RQ panel on wildtype mouse tissue,Mus musculus,Non-human
+ST003198,Kidney,kidney,Full mwTab record; Sample source,UQ/RQ panel on human tissue,Homo sapiens,Human
+ST003242,Kidney,kidney,Full mwTab record; Sample source,Lipidomic analysis of kidney from Gclc WT and whole-body Gclc KO mice.,Mus musculus,Non-human
+ST003255,Kidney,kidney,Full mwTab record,Metabolomics study to identify cause-specific biomarkers for Chronic Kidney Disease occurrence and progression in the Korean population,Homo sapiens,Human
+ST003285,Kidney,proximal tubule,Full mwTab record,Human dermal interstitial fluid metabolomics LC-MS/MS,Homo sapiens,Human
+ST003356,Kidney,kidney; proximal tubule,Full mwTab record,Noninvasive multiomic measurement of cell type repertoires in human urine,Homo sapiens,Human
+ST003380,Kidney,kidney,Full mwTab record; Sample source,Deletion of Kcnj16 altered transcriptomic and metabolomic profiles of Dahl salt-sensitive rats,Rattus norvegicus,Non-human
+ST003387,Kidney,kidney,Full mwTab record,Annotation of Metabolites in Stable Isotope Tracing Untargeted Metabolomics via Khipu-web,Homo sapiens,Human
+ST003413,Kidney,kidney,Full mwTab record,LampreyDB: a spatial metabolomics dataset for lampreys,Lethenteron camtschaticum,Non-human
+ST003458,Kidney,kidney,Full mwTab record,Metabolomics of mice kidney to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part4 mice kidney metabolite),Mus musculus,Non-human
+ST003464,Kidney,kidney,Full mwTab record,Lipidomics of mice heart to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part9 mice heart lipid),Mus musculus,Non-human
+ST003465,Kidney,kidney,Full mwTab record,Lipidomics of mice kidney to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part10 mice kidney lipid),Mus musculus,Non-human
+ST003466,Kidney,kidney,Full mwTab record,Lipidomics of mice liver to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part11 mice liver lipid),Mus musculus,Non-human
+ST003467,Kidney,kidney,Full mwTab record,Lipidomics of mice serum to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part12 mice serum lipid),Mus musculus,Non-human
+ST003468,Kidney,kidney,Full mwTab record,Lipidomics of mice spleen to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part13 mice spleen lipid),Mus musculus,Non-human
+ST003469,Kidney,kidney,Full mwTab record,Lipidomics of mice white adipose tissue to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part14 mice white adipose tissue lipid),Mus musculus,Non-human
+ST003518,Kidney,kidney,Full mwTab record,Wheat-based protein slows cyst growth in Pkd1 knockout mice,Mus musculus,Non-human
+ST003532,Kidney,kidney,Full mwTab record,"Micropeptide hSPAR, a glutamine regulator, suppresses tumor growth via TRIM21-P27KIP1-mTOR pathway - HEK293T human embryonic kidney cells",Homo sapiens,Human
+ST003549,Kidney,kidney,Full mwTab record,"Metabolomics analysis of kidney, brain, liver, and plasma from Aldh7a1-/- and Aldh7a1+/+ mice.",Mus musculus,Non-human
+ST003557,Kidney,kidney,Full mwTab record,"Metabolomics analysis of kidney, brain, liver, and plasma from Aldh7a1-/- mice administered PBS or N-methyl-arginine (80 mg/kg) via a single intraperitoneal injection.",Mus musculus,Non-human
+ST003602,Kidney,kidney,Full mwTab record,Metabolic effects of cellular necrosis caused by exfoliative toxin C (ExhC) from Mammaliccocus sciuri,Mesocricetus Auratus,Non-human
+ST003631,Kidney,kidney,Full mwTab record,Early mitochondrial dysfunction aligns with risk for kidney disease in diabetes,Homo sapiens,Human
+ST003647,Kidney,kidney,Full mwTab record,Targeted mass spec-based metabolomic and clinical analyte analyses of liver and plasma samples from rats with and without hepatic knockdown of ChREBP expression.,Rattus norvegicus,Non-human
+ST003649,Kidney,kidney,Full mwTab record,Untargeted metabolomics of Human embryonic kidney cells (HEK293) infected by Human adenovirus serotype 5 during early and late infection.,Homo sapiens,Human
+ST003652,Kidney,kidney,Full mwTab record,Multiplatform Metabolomic Profiling of the Unilateral Ureteral Obstruction Murine Model of CKD,Mus musculus,Non-human
+ST003660,Kidney,kidney,Full mwTab record,Kingdom-specific lipid unsaturation calibrates sequence evolution in membrane arm subunits of eukaryotic respiratory complexes,Homo sapiens,Human
+ST003698,Kidney,kidney,Full mwTab record,"Impact of High Fat diet-induced metabolic dysfunction-associated steatotic liver disease (MASLD) on Heart, Kidney and Skeletal Muscle Metabolomes in Wild-type Mice",Mus musculus,Non-human
+ST003713,Kidney,kidney,Full mwTab record,Photoaffinity ligand of Cystic Fibrosis corrector VX-445 identifies SCCPDH as an off-target,Homo sapiens,Human
+ST003719,Kidney,kidney,Full mwTab record,Differential network analysis integrates pathway mapping to characterize dynamic metabolic changes in the progression of diabetic complications,Rattus norvegicus,Non-human
+ST003733,Kidney,kidney,Full mwTab record,Proteomics and metabolomics analysis of Mongolian acupuncture therapy for type 2 diabetes mellitus with atherosclerosis,Rattus norvegicus,Non-human
+ST003738,Kidney,kidney,Full mwTab record,Impact of Trans-Fatty acids on renal health in mice with partial Tgfβ3 deletion: a Metabolomic and Lipidomic analysis,Mus musculus,Non-human
+ST003751,Kidney,kidney; podocyte,Full mwTab record,Comprehensive Lipidomic Analysis Identifies Critical Lipid and Metabolic Pathway Shifts in Alport Syndrome,Homo sapiens,Human
+ST003781,Kidney,kidney,Full mwTab record,Metabolomics Study in Turbot on Susceptibility to Bacterial Infections,Scophthalmus maximus,Non-human
+ST003845,Kidney,kidney,Full mwTab record,"Shift in the urinary metabolome associated with 2,3,7,8-tetrachlorodibenzo-p-dioxin activation of the hepatic aryl hydrocarbon receptor",Mus musculus,Non-human
+ST003850,Kidney,kidney,Full mwTab record,Microprotein SMIM26 drives Oxidative Metabolism via Serine-responsive Mitochondrial Translation,Homo sapiens,Human
+ST003870,Kidney,kidney,Full mwTab record,Lipidomic Analysis of Cancer Ferroptosis,Homo sapiens,Human
+ST003895,Kidney,kidney; proximal tubule,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Kidney,kidney; proximal tubule,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST003898,Kidney,kidney,Full mwTab record,Glycosaminoglycan-mediated lipoprotein uptake protects cancer cells from ferroptosis,Homo sapiens,Human
+ST003903,Kidney,collecting duct; kidney,Full mwTab record,Hypertonic stress promotes intracellular lipid accumulation via glutamine anaplerosis,Mus musculus,Non-human
+ST003920,Kidney,kidney,Full mwTab record,Mitochondrial control of fuel switching through de novo carnitine synthesis,Mus musculus,Non-human
+ST003924,Kidney,kidney,Full mwTab record,"NMR-based Urinary Biomarkers in Pediatric Primary Mitochondrial Disorders and Chronic Kidney Disease: Shared Mitochondrial Dysfunction, Diverging Biosignatures",Homo sapiens,Human
+ST003982,Kidney,kidney,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Liver, Plasma, Skeletal muscle",Mus musculus,Non-human
+ST003983,Kidney,kidney,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Lung, Heart, Spleen, Kidney, RBC",Mus musculus,Non-human
+ST004002,Kidney,kidney,Full mwTab record,"A deep, quantitative lipid atlas of extracellular vesicles across multiple cell lines",Mus musculus,Non-human
+ST004031,Kidney,kidney,Full mwTab record,Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk,Mus musculus,Non-human
+ST004038,Kidney,kidney,Full mwTab record,"Targeted Stable Isotope Labeling (SIL) LCMS/MS Methods for Uniformly Labeled Glucose and Glutamine through Glycolysis, TCA Cycle, Hexosamine Biosynthetic Pathway, and Glutaminolysis",Homo sapiens,Human
+ST004078,Kidney,proximal tubule,Full mwTab record,Analysis of metabolic substances in the muscle tissue of dairy cows,Bos taurus,Non-human
+ST004125,Kidney,kidney,Full mwTab record,"Metabolite profiling in the glycerol kinase (GK), GPD1 and GAPDH genes into the reconstituted ChREBPα-MLX HEK293T system alongside green fluorescent protein (GFP).",Homo sapiens,Human
+ST004135,Kidney,kidney,Full mwTab record,The SLC1A1/EAAT3 Dicarboxylic Amino Acid Transporter is an Epigenetically Dysregulated Nutrient Carrier that Sustains Oncogenic Metabolic Programs,Homo sapiens,Human
+ST004137,Kidney,kidney,Full mwTab record,Untargeted urine metabolomic profiling provides insights into the impact of Strongyloides stercoralis infection on progression of early-stage chronic kidney disease (Agilent 6545XT LC/QTOF),Homo sapiens,Human
+ST004163,Kidney,kidney,Full mwTab record,Targeted Lipid Profiling of HEK and iPSC derived iMG Cell Models with GBA1 Loss-of-Function,Homo sapiens,Human
+ST004169,Kidney,kidney,Full mwTab record,Alanine catabolism as a targetable vulnerability for MYC-driven liver cancer,Mus musculus,Non-human
+ST004178,Kidney,kidney,Full mwTab record,Tomato-Soy Juice Reduces Inflammation and Modulates Urinary Metabolome in Adults with Obesity,Homo sapiens,Human
+ST004207,Kidney,kidney,Full mwTab record,Tumour sampling conditions perturb the metabolic landscape of clear cell renal cell carcinoma,Homo Sapiens; Mus musculus,Human
+ST004255,Kidney,kidney,Full mwTab record,Untargeted GC-MS metabolomics of deep eutectic solvent exposure in mouse,Mus musculus,Non-human
+ST004278,Kidney,kidney,Full mwTab record,Investigating the immediate metabolic effects of acute alpha-ketoglutarate supplementation in mice,Mus musculus,Non-human
+ST004325,Kidney,kidney,Full mwTab record,Dynamics of urine metabolomics and tubular inflammatory cytokines in Type 1 diabetes across disease durations,Homo sapiens,Human
+ST004438,Kidney,kidney,Full mwTab record,Quantitative LC-MS analysis of NAD pathway metabolites in mouse plasma,Mus musculus,Non-human
+ST004439,Kidney,kidney,Full mwTab record,Quantitative LC-MS analysis of NAR in mouse plasma,Mus musculus,Non-human
+ST004442,Kidney,kidney,Full mwTab record,Identification of Metabolomic Signatures of Diabetic Kidney Disease in Plasma Using Untargeted Gas Chromatography-Mass Spectrometry,Homo sapiens,Human
+ST004445,Kidney,kidney,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation,Mus musculus,Non-human
+ST004483,Kidney,kidney,Full mwTab record,Identification of Metabolomic Signatures of Diabetic Kidney Disease in Urine Using Untargeted Gas Chromatography-Mass Spectrometry,Homo sapiens,Human
+ST004519,Kidney,kidney,Full mwTab record,Chronic Kidney Disease Induces Distinct Alterations of Macrophage Lipid Metabolism in a Mouse Model of Atherosclerosis,Mus musculus,Non-human
+ST004520,Kidney,kidney,Full mwTab record,Optimized Untargeted Metabolomics Workflow for Human Urinary Extracellular Vesicles,Homo sapiens,Human
+ST004552,Kidney,kidney,Full mwTab record,Analysis Of Polar Metabolites By IC and HILIC-HRMS,Mus musculus,Non-human
+ST004560,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Heart),Mus musculus,Non-human
+ST004561,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Brain),Mus musculus,Non-human
+ST004562,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Intestine),Mus musculus,Non-human
+ST004564,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Liver),Mus musculus,Non-human
+ST004565,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Kidney),Mus musculus,Non-human
+ST004566,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Lung),Mus musculus,Non-human
+ST004567,Kidney,kidney,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Serum),Mus musculus,Non-human
+ST004592,Kidney,kidney,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Kidney,Mus musculus,Non-human
+ST004593,Kidney,kidney,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Liver,Mus musculus,Non-human
+ST004594,Kidney,kidney,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Plasma,Mus musculus,Non-human
+ST004595,Kidney,kidney,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Spleen,Mus musculus,Non-human
+ST004715,Kidney,kidney,Full mwTab record,Untargeted serum metabolomics comparison between metabolically healthy and metabolically unhealthy obesity in children,Homo sapiens,Human
+ST004785,Kidney,kidney,Full mwTab record,Effects of high fat feeding on subcellular diacylglycerol and ceramide content within the renal cortex,Mus musculus,Non-human
+ST004792,Kidney,proximal tubule,Full mwTab record,Metabolic Changes Induced by Berberine Pretreatment and Subsequent FMT in Antibiotic–PRRSV Damaged Piglets,Sus scrofa,Non-human
+ST004804,Kidney,kidney,Full mwTab record,Steady-state metabolomics comparing metabolic profiles of total B cells isolated from C57BL/6J or Fc𝛾RIIB-/- mice,Mus musculus,Non-human
+ST004805,Kidney,kidney,Full mwTab record,Metabolite tracing of 15N-amide labeled glutamine comparing labeling in total B cells isolated from C57BL/6J or Fc𝛾RIIB-/- mice after 2 hours ex vivo,Mus musculus,Non-human
+ST004806,Kidney,kidney,Full mwTab record,Metabolite tracing of 15N-amide labeled glutamine comparing labeling after 2 or 6 hours of CD40/TLR7 stimulation in total B cells isolated from Fc𝛾RIIB-/- mice,Mus musculus,Non-human
+ST004807,Kidney,kidney,Full mwTab record,"Metabolite tracing of 15N-amide labeled glutamine comparing labeling after 2 hours ex vivo, or 2 or 6 hours of CD40/TLR7 stimulation in total B cells isolated from Fc𝛾RIIB-/- mice",Mus musculus,Non-human
+ST004808,Kidney,kidney,Full mwTab record,Steady-state metabolomics comparing metabolic profiles of IgD- B cells isolated from control Fc𝛾RIIB-/- or 6-azauridine-treated Fc𝛾RIIB-/- mice,Mus musculus,Non-human
+ST004809,Kidney,kidney,Full mwTab record,Steady-state metabolomics comparing metabolic profiles of IgD- B cells isolated from control Fc𝛾RIIB-/-/CD23Cre+ or Fc𝛾RIIB-/-/UMPSBKO mice,Mus musculus,Non-human
+ST004810,Kidney,kidney,Full mwTab record,Metabolite tracing of 15N-amide labeled glutamine comparing labeling in total B cells isolated from Fc𝛾RIIB-/- mice after 6 hours of CD40/TLR7 stimulation in the presence or absence of S6K inhibitor (S6Ki),Mus musculus,Non-human
+ST004811,Kidney,kidney,Full mwTab record,Steady-state metabolomics comparing metabolic profiles of B cells from Fc𝛾RIIB-/- mice after 2 hours anti-CD40/TLR7 stimulation in the presence or absence of rapamycin,Mus musculus,Non-human
+ST004814,Kidney,kidney,Full mwTab record,Pre-transplant Serum Immunometabolomic Profiles Associated with Kidney Transplant Survival,Homo sapiens,Human
+ST004837,Kidney,kidney,Full mwTab record,Qihuang Jianpi Zishen decoction ameliorates lupus nephritis by reshaping an Akkermansia–HK3–lactate immunometabolic axis: a multi-omics study in MRL/lpr mice,Mus musculus,Non-human
+ST004854,Kidney,kidney,Full mwTab record,Metabolomic analysis of HEK293 cells under simulated microgravity conditions,Homo sapiens,Human
+ST004866,Kidney,kidney,Full mwTab record,Uptake of homocarintine and valorobetaine in HEK293 cells overexpressing OCTN2,Homo sapiens,Human
+ST004867,Kidney,kidney,Full mwTab record,Inhibition of d3-carnitine uptake in OCTN2-HEK cells,Homo sapiens,Human
+ST004868,Kidney,kidney,Full mwTab record,"Uptake efficiency of butyrobetaine, valerobetaine, and homocarnitine in OCTN2-HEK cells",Homo sapiens,Human
+ST004869,Kidney,kidney,Full mwTab record,"Inhibition of valerobetaine, homocarnitine, and carnitine uptake by meldonium",Homo sapiens,Human
+ST004882,Kidney,kidney,Full mwTab record,"Plasma metabolomics characterization of murine pre-renal azotemia as compared to vehicle treated mice, unmanipulated control mice, and mice with resolved pre-renal azotemia",Mus musculus,Non-human
+ST004883,Kidney,kidney,Full mwTab record,Plasma metabolomics characterization of ischemic acute kidney injury as compared to sham surgery mice,Mus musculus,Non-human
+ST004885,Kidney,kidney,Full mwTab record,Identification of Plasma Metabolites Prognostic of Acute Kidney Injury after Cardiac Surgery with Cardiopulmonary Bypass,Homo sapiens,Human
+ST004946,Kidney,proximal tubule,Full mwTab record,Untargeted LC-MS metabolomics of serum and intestinal luminal contents from db/db and wild-type mice,Mus musculus,Non-human
+ST004992,Kidney,kidney,Full mwTab record,"Cecum data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST004994,Kidney,kidney,Full mwTab record,"Plasma data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST005015,Kidney,kidney,Full mwTab record,β-cell FMO3-produced TMAO prevents NF-κB-mediated senescence and inflammation in ageing and diabetic conditions,Mus musculus,Non-human
+ST005022,Kidney,kidney,Full mwTab record,"Urine data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST005045,Kidney,kidney,Full mwTab record,"LC-MS concentration curves from serially diluted pure, synthetic rhodoquinone-9 and rhodoquinone-10 analytical standards samples (Part 1)",NA,Unknown
+ST005046,Kidney,kidney,Full mwTab record,Using pure analytical synthetic rhodoquinone-9 standard to absolutely quantify rhodoquinone-9 extracted from mouse kidney mitochondria via standard spiking-in and standard curve.,Mus musculus,Non-human
+ST005059,Kidney,kidney,Full mwTab record,"Test stability of pure, synthetic rhodoquinone-10 analytical standard samples under ambient light, ultraviolet light, and in methanol solution.",NA,Unknown
+ST005091,Kidney,kidney,Full mwTab record,Ketogenic diets induce pro-inflammatory macrophage accumulation through long-chain saturated fatty acids driving cGAS-STING signaling,Mus musculus,Non-human
+ST005103,Kidney,kidney,Full mwTab record,Kidney metabolomic profiling in offspring of mice of advanced maternal age,Mus musculus,Non-human
+ST005114,Kidney,kidney,Full mwTab record,Lipidomes of 59 human cancer cell lines across 11 cancer types plus 3 immortalised reference lines,Homo sapiens,Human
+ST005123,Kidney,kidney,Full mwTab record,Data-dependent and -independent acquisition lipidomics analysis of mouse embryonic stem cells (mESCs) with or without deletion of Pex19.,Mus musculus,Non-human
+ST005132,Kidney,glomeruli; kidney; podocyte; podocytes,Full mwTab record,Elevation of ALDH1A1 Ameliorates Adriamycin-induced Podocyte Injury by Modulating Lipid Metabolic Reprogramming,Mus musculus,Non-human
+ST005197,Kidney,kidney; nephron; proximal tubule,Full mwTab record,Effect of PAX2 and PAX8 depletion on the baseline central carbon metabolite profile of the kidney cortex,Mus musculus,Non-human
+ST005199,Kidney,kidney; nephron; proximal tubule,Full mwTab record,Effects of PAX2 and PAX8 depletion or PAX8 depletion alone on the baseline central carbon metabolite profile of the outer stripe of outer medulla (OSOM),Mus musculus,Non-human
+ST005256,Kidney,kidney,Full mwTab record,Fine-Tuning Eat-me Signal by Phosphatidylserine Unsaturation Safeguards Murine Erythroid Differentiation,"Mus musculus, Homo sapiens",Human
+ST005286,Kidney,kidney,Full mwTab record,Comparison of turbot metabolome under control and VHSV-infected conditions (asymptomatic and moribund fish 10 days post-infection),Turbot (Scophthalmus maximus),Non-human
+ST005287,Kidney,kidney,Full mwTab record,Molecular Remodeling and Glomerular Preservation Following Semaglutide and Retatrutide in Adolescent Mice,Mus musculus,Non-human
+ST005352,Kidney,kidney,Full mwTab record,Multi-organ multi-omics reveals ferroptosis and metabolic reprogramming in pro-inflammatory diet-induced cardiovascular-kidney-metabolic syndrome,Mus musculus,Non-human
+ST005390,Kidney,kidney,Full mwTab record,Serum metabolome response to 12 months of aerobic exercise in IgA nephropathy: a randomized controlled trial,Homo sapiens,Human

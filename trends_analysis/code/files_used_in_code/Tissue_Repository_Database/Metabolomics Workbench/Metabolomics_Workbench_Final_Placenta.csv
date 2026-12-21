@@ -1,0 +1,46 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000120,Placenta,placenta,Full mwTab record; Sample source,Disruption of Zinc homeostasis can impair maternal glucocorticoid metabolism: consequences on the developing fetus,Rattus norvegicus,Non-human
+ST000122,Placenta,placenta,Full mwTab record,Perinatal DDT causes dysfunctional lipid metabolism underlying metabolic syndrome,Homo sapiens,Human
+ST000405,Placenta,placenta,Full mwTab record,Metabolomic Profiling in Early Pregnancy using Pre-Diagnostic Sera from Women Who Developed Placental Abruption,Homo sapiens,Human
+ST000415,Placenta,placenta,Full mwTab record; Sample source,Toxicokinetics and Metabolomic Disrupting of the Flame Retardant Mixture Firemaster 550,Rattus norvegicus,Non-human
+ST000686,Placenta,placenta,Full mwTab record,Lipodomics and Gestational bisphenol A (BPA) exposure,Ovis aries,Non-human
+ST000748,Placenta,placenta,Full mwTab record,Placental cells (BeWo) phthalate exposure metabolomics,Homo sapiens,Human
+ST000751,Placenta,placenta,Full mwTab record; Sample source,Mouse placentas-DEHP exposure,Mus musculus,Non-human
+ST000855,Placenta,placenta,Full mwTab record,Urine metabolic profiles of pregnant women in relation to environmental exposures,Homo sapiens,Human
+ST001038,Placenta,placenta,Full mwTab record; Sample source,Global Metabolomics of the Placenta Reveals Distinct Metabolic Profiles between Maternal and Fetal Placental Tissues Following Delivery in Non-Labored Women,Homo sapiens,Human
+ST001106,Placenta,placenta,Full mwTab record,Lipidomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation (part-1),Ovis aries,Non-human
+ST001107,Placenta,placenta,Full mwTab record,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation (part -II),Ovis aries,Non-human
+ST001108,Placenta,placenta,Full mwTab record,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation - Fetal (part -III),Ovis aries,Non-human
+ST001109,Placenta,placenta,Full mwTab record,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation - Maternal (part -IV),Ovis aries,Non-human
+ST001310,Placenta,placenta; trophoblast,Full mwTab record; Sample source,C57 midgestation placental metabolomics analysis,Mus musculus,Non-human
+ST001335,Placenta,placenta,Full mwTab record,"Air Pollution, Placenta Function, and Birth Outcomes in Los Angeles in the Placental Assessment in Response to ENvironmenTal pollution study (PARENTs) cohort",Homo sapiens,Human
+ST001398,Placenta,cytotrophoblast; extravillous trophoblast; placenta; trophoblast; trophoblasts,Full mwTab record,Mechanism of Trichloroethylene (TCE) toxicity in the placenta,Homo sapiens,Human
+ST001448,Placenta,placenta,Full mwTab record; Sample source,Maternal Hypercortisolemia alters placental metabolism: NMR metabolomics,Ovis aries,Non-human
+ST001692,Placenta,placenta,Full mwTab record,Perfluoroalkyl substances and lipid composition in human milk,Homo sapiens,Human
+ST002134,Placenta,placenta,Full mwTab record,Alignment and Analysis of a Disparately Acquired Multi-Batch Metabolomics Study of Maternal Pregnancy Samples (Part 1),Homo sapiens,Human
+ST002135,Placenta,placenta,Full mwTab record,Alignment and Analysis of a Disparately Acquired Multi-Batch Metabolomics Study of Maternal Pregnancy Samples. (Part 2),Homo sapiens,Human
+ST002151,Placenta,placenta,Full mwTab record; Sample source,"Integrative Exposomic, Transcriptomic, Epigenomic Analyses of Human Placental Samples Links Understudied Chemicals to Preeclampsia",Homo sapiens,Human
+ST002441,Placenta,placenta,Full mwTab record,Impacts of interactions between environmental chemical exposures and diet on gut microbiota and microbiota-derived metabolites in mothers and children (MARCH Cohort),Homo sapiens,Human
+ST002797,Placenta,placenta,Full mwTab record,Fetal metabolic adaptations to cardiovascular stress in twin-twin transfusion syndrome,Homo sapiens,Human
+ST002814,Placenta,placenta,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy,Mus musculus,Non-human
+ST002878,Placenta,placenta,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy. Dynamic Labelling experiment.,Mus musculus,Non-human
+ST002937,Placenta,placenta,Full mwTab record,Deep Metabolic Phenotyping of Newborn Cord Blood Reveals Maternal-Fetal Interactions and Disease Risk,Homo sapiens,Human
+ST003115,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of HMGCS2 Knockout iPSCs(Cell Pellet),Homo sapiens,Human
+ST003116,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of HMGCS2 Knockout iPSCs(Supernatant/Media),Homo sapiens,Human
+ST003125,Placenta,decidua; placenta,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Fetal liver,Mus musculus,Non-human
+ST003129,Placenta,decidua; placenta,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal liver,Mus musculus,Non-human
+ST003130,Placenta,decidua; placenta,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal blood,Mus musculus,Non-human
+ST003211,Placenta,placenta,Full mwTab record,Fetal growth delay caused by loss of non-canonical imprinting is resolved late in pregnancy and culminates in offspring overgrowth,Mus musculus,Non-human
+ST003213,Placenta,placenta; trophoblast,Full mwTab record; Sample source,The central role of creatine and polyamines in fetal growth restriction,Homo sapiens,Human
+ST003324,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of STS Knockout iPSCs(Cell Pellet),Homo sapiens,Human
+ST003325,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of STS Knockout iPSCs(Supernatant),Homo sapiens,Human
+ST003616,Placenta,placenta,Full mwTab record,Non-Targeted Analysis of the Chemical Exposome During Pregnancy Using High-Resolution Mass Spectrometry,Homo sapiens,Human
+ST003728,Placenta,placenta,Full mwTab record,Identification and quantification of a m7G modification in T. kodakarensis ribosomal RNA,Thermococcus kodakarensis,Non-human
+ST003855,Placenta,placenta,Full mwTab record,Mammary gland metabolism and its relevance to the fetoplacental expression of cytokine signaling in Caveolin-1 null mice,Mus musculus,Non-human
+ST003940,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of CYP19A1/SLC22A11/CYP11A1/HSD17B1/ABCG2 Knockout iPSCs,Homo sapiens,Human
+ST003952,Placenta,trophoblast,Full mwTab record,Comprehensive Untargeted LC-MS Metabolomics Analysis of STS/HSD3B1 Knockout iPSCs (supernatant),Homo sapiens,Human
+ST004185,Placenta,placenta,Full mwTab record,Maternal and fetal Tryptophan-Kynurenine metabolite changes in Preeclampsia and Gestational Diabetes,Homo sapiens,Human
+ST004226,Placenta,placenta,Full mwTab record,Mouse placenta metabolomics across healthy pregnancy: embryonic days e13.5-e18.5,Mus musculus,Non-human
+ST004282,Placenta,placenta,Full mwTab record,Multiomics analysis of Peptide-Functionalized Zin Oxide Nanoparticles for the selective Targeting of Breast Cancer Expressing Placenta-Specific Protein 1,Homo sapiens,Human
+ST004654,Placenta,placenta,Full mwTab record,Metabolite changes in equine amniotic fluid associated with experimentally induced ascending placentitis,Equus caballus,Non-human
+ST004891,Placenta,placenta,Full mwTab record,Metabolomic profiling of simulated oral bacterial consortia identifies limited bacterial production of GDM-associated salivary metabolites and glutamine enrichment in Streptococcus-dominated communities,"Streptococcus salivarius, Gemella morbillorum, Prevotella intermedia, Porphyromonas gingivalis, Neisseria flava, Rothia dentocariosa",Non-human

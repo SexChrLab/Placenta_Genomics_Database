@@ -1,0 +1,615 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000120,Brain,brain,Full mwTab record; Sample source,Disruption of Zinc homeostasis can impair maternal glucocorticoid metabolism: consequences on the developing fetus,Rattus norvegicus,Non-human
+ST000122,Brain,brain,Full mwTab record,Perinatal DDT causes dysfunctional lipid metabolism underlying metabolic syndrome,Homo sapiens,Human
+ST000155,Brain,brain,Full mwTab record; Sample source,ND/HSD sated/fasted fly brains,Drosophila melanogaster,Non-human
+ST000160,Brain,brain,Full mwTab record; Sample source,Basic Metabolism Studies (wt and TPA null),Mus musculus,Non-human
+ST000235,Brain,brain; hippocampus,Full mwTab record; Sample source,Sprague Dawley rats Nicotine alters brain oxidative metabolism,Rattus norvegicus,Non-human
+ST000248,Brain,brain,Full mwTab record,Metabolic heterogeneity in Glioblastoma,Homo sapiens,Human
+ST000252,Brain,brain; hippocampus,Full mwTab record; Sample source,Impact of recurrent hypoglycemia on brain metabolite profile,Rattus norvegicus,Non-human
+ST000257,Brain,NA,Sample source,NIH WCMC Pilot & Feasibility Project:  Metabolite changes associated with weight loss,Mus musculus,Non-human
+ST000260,Brain,brain; cerebellum,Full mwTab record; Sample source,Analysis of DJ-1 Knockout Mouse Brains,Mus musculus,Non-human
+ST000276,Brain,brain,Full mwTab record,IDH1 and Glioma knockdown idh1,Homo sapiens,Human
+ST000287,Brain,brain,Full mwTab record,Energetics in dystrophic muscle,Mus musculus,Non-human
+ST000296,Brain,brain,Full mwTab record,Chronic mild stress and Lactobacillus experiments on mice,Mus musculus,Non-human
+ST000312,Brain,brain,Full mwTab record,IDH1R132H activity in glioma cell lines and tumnor tissue (2HG),Mus musculus,Non-human
+ST000347,Brain,brain,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (cardiac tissue).,Rattus norvegicus,Non-human
+ST000348,Brain,brain,Full mwTab record; Sample source,Metabolomic analysis on samples from rats expressing human amylin (brain tissue).,Rattus norvegicus,Non-human
+ST000349,Brain,brain,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (hepatic tissue).,Rattus norvegicus,Non-human
+ST000350,Brain,brain,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (plasma).,Rattus norvegicus,Non-human
+ST000352,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolic profiling reveals biochemical pathways and potential biomarkers associated with the pathogenesis of Krabbe disease,Mus musculus,Non-human
+ST000357,Brain,brain; hippocampus; microglia,Full mwTab record; Sample source,Broad Spectrum MS analysis of mouse hypothalmus from Anxiety Prone HSV-Latently Infected Obese Mice,Mus musculus,Non-human
+ST000358,Brain,brain; hippocampus; microglia,Full mwTab record; Sample source,Broad Spectrum MS analysis of mouse hippocampus from Anxiety Prone HSV-Latently Infected Obese Mice,Mus musculus,Non-human
+ST000359,Brain,brain; hippocampus; microglia,Full mwTab record; Sample source,Broad Spectrum MS analysis of mouse microglia cells from Anxiety Prone HSV-Latently Infected Obese Mice,Mus musculus,Non-human
+ST000361,Brain,brain; microglia,Full mwTab record,Characterization and Plasticity of the Metabolome in Peripheral Cells in Bipolar I Disorder,Homo sapiens,Human
+ST000363,Brain,brain; hippocampus; microglia,Full mwTab record,Broad Spectrum MS analysis of mouse peripheral blood mononuclear cells (PBMC) from Anxiety Prone HSV-Latently Infected Obese Mice,Mus musculus,Non-human
+ST000372,Brain,brain,Full mwTab record; Sample source,Measure change in metabolites based on diet and feeding status (part I),Drosophila melanogaster,Non-human
+ST000373,Brain,brain,Full mwTab record; Sample source,Measure change in metabolites based on diet and feeding status (part II),Drosophila melanogaster,Non-human
+ST000397,Brain,brain,Full mwTab record,Long-term neural and physiological phenotyping of a single human,Homo sapiens,Human
+ST000401,Brain,brain,Full mwTab record,Inhibition of diamine oxidase promotes uptake of putrescine from rat small intestine,Rattus norvegicus,Non-human
+ST000408,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomic analysis of oxytocin effects on social deficits in mice (part I),Mus musculus,Non-human
+ST000409,Brain,brain,Full mwTab record,Metabolomic analysis of oxytocin effects on social deficits in mice (part II),Mus musculus,Non-human
+ST000410,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomic analysis of oxytocin effects on social deficits in mice (part III),Mus musculus,Non-human
+ST000412,Brain,brain,Full mwTab record,Metabolic profiling during ex vivo machine perfusion of the human liver (part I),Homo sapiens,Human
+ST000433,Brain,brain,Full mwTab record,Plasma sphingolipid changes with autopsy-confirmed Lewy body or Alzheimer's pathology,Homo sapiens,Human
+ST000462,Brain,brain; hippocampus,Full mwTab record; Sample source,CNS and peripheral metabolomics of calorie restriction in a mouse model of Alzheimer’s disease (part I),Mus musculus,Non-human
+ST000463,Brain,brain; hippocampus,Full mwTab record; Sample source,CNS and peripheral metabolomics of calorie restriction in a mouse model of Alzheimer’s disease (part II),Mus musculus,Non-human
+ST000476,Brain,brain,Full mwTab record,Metabolomic analysis of oxytocin effects on social deficits in mice (part IV),Mus musculus,Non-human
+ST000488,Brain,brain,Full mwTab record,"Sleep apnea and cardiovascular metabiltes carnitine, tma, tmao, betain, choline in plasma",Homo sapiens,Human
+ST000489,Brain,brain,Full mwTab record,Sleep apnea and cardiovascular samples plasma acyl carnitine panel,Homo sapiens,Human
+ST000490,Brain,brain,Full mwTab record,Sleep apnea and cardiovascular samples nueromodulators panel,Homo sapiens,Human
+ST000491,Brain,brain,Full mwTab record,Sleep apnea and cardiovascular samples amino acid metabolites,Homo sapiens,Human
+ST000492,Brain,brain,Full mwTab record,Sleep apnea and cardiovascular samples ceramide concentrations,Homo sapiens,Human
+ST000493,Brain,brain,Full mwTab record,"Sleep apnea and cardiovascular samples SCFA, short chain fatty acids panel",Homo sapiens,Human
+ST000498,Brain,NA,Sample source,Cocaine administration and withdrawal (part I),Rattus norvegicus,Non-human
+ST000499,Brain,neuron; neurons,Full mwTab record; Sample source,NAD+ in neurodegeneration,Homo sapiens,Human
+ST000530,Brain,brain,Full mwTab record,Effects of herb DG and KK01 on Type 2 Diabetes Mellitus (T2DM) through Lipidomics,Mus musculus,Non-human
+ST000552,Brain,brain,Full mwTab record,Metabolite signatures in trauma patients with venous thromboembolism (VTE),Homo sapiens,Human
+ST000555,Brain,NA,Sample source,Cocaine administration and withdrawal (part II),Rattus norvegicus,Non-human
+ST000584,Brain,brain,Full mwTab record; Sample source,"Fasting wildtype, tfeb -/- knockout, and lmna -/- knockout metabolite profiling of adult zebrafish",Danio rerio,Non-human
+ST000597,Brain,NA,Sample source,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome,Mus musculus,Non-human
+ST000598,Brain,NA,Sample source,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome (part II),Mus musculus,Non-human
+ST000624,Brain,brain,Full mwTab record,Human trabecular meshowrk phospholipid profiles of control and glaucomatous eyes,Homo sapiens,Human
+ST000645,Brain,neuron,Full mwTab record,Effects of Exercise on Dystrophic Mouse Muscle Amino Acids (part I),Mus musculus,Non-human
+ST000646,Brain,neuron,Full mwTab record,Effects of Exercise on Dystrophic Mouse Muscle TCA Cycle (part II),Mus musculus,Non-human
+ST000647,Brain,neuron,Full mwTab record,Effects of Exercise on Dystrophic Mouse Muscle Non-Esterified Fatty Acids (part III),Mus musculus,Non-human
+ST000648,Brain,neuron,Full mwTab record,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle Amino Acids (part IV),Mus musculus,Non-human
+ST000649,Brain,neuron,Full mwTab record,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle Non-Esterified Fatty Acids (part V),Mus musculus,Non-human
+ST000650,Brain,neuron,Full mwTab record,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle TCA Cycle (part VI),Mus musculus,Non-human
+ST000651,Brain,neuron,Full mwTab record,Effects of NO Donor Therapy on the Dystrophic Mouse Heart Metabolome (part VII),Mus musculus,Non-human
+ST000652,Brain,neuron,Full mwTab record,Effects of NO Donor Therapy on the Dystrophic Mouse Quadricep Metabolome (part VIII),Mus musculus,Non-human
+ST000653,Brain,neuron,Full mwTab record,Effects of Exercise on Dystrophic Mouse Heart Meabolome (part IX),Mus musculus,Non-human
+ST000654,Brain,neuron,Full mwTab record,Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X),Mus musculus,Non-human
+ST000688,Brain,brain,Full mwTab record,Biomarkers for different types of Multiple Scelerosis (MS) (BMS vs SPMS lipidomics),Homo sapiens,Human
+ST000696,Brain,brain,Full mwTab record,Brain-Immune system-Gut Interaction in Chronic Mild Stress (CMS +/- Lacto),Mus musculus,Non-human
+ST000721,Brain,brain,Full mwTab record,Metabolomic Profiles of Recovery from Traumatic Brain Injury,Homo sapiens,Human
+ST000742,Brain,brain,Full mwTab record; Sample source,Metabolite-phenotype link in X-linked Adrenoleukodystrophy (part II),Homo sapiens,Human
+ST000767,Brain,brain; cerebral cortex; neuron; neurons,Full mwTab record,Metabolite analysis of regional neural stem/progenitor cells,Mus musculus,Non-human
+ST000768,Brain,neuron; neurons,Full mwTab record,Metabolites of human neurons and stem cells (siNeuron metabolomics),Homo sapiens,Human
+ST000792,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Large Untargeted Profiling of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000793,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted FFA Composition of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000794,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted NEFA Panel of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000795,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted Cholesterol Profiling of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000796,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted Sphingolipids Panel of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000797,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted Galactosyl Sphingolipids Concentrations of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000798,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted Sphinomyelin Panel of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000799,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted TCA Panel of Myelin to Enhance Recovery of Function after SCI,Mus musculus,Non-human
+ST000814,Brain,hippocampus,Full mwTab record,Hormones & Cognition/Aging/Placebo,Homo sapiens,Human
+ST000820,Brain,brain,Full mwTab record,2 hydroxyglutarate prodution in neurospheres from IDH1 mouse glioma model #2,Mus musculus,Non-human
+ST000821,Brain,astrocyte; astrocytes,Full mwTab record; Sample source,Metabolomic profiling of IDH1 mutation,Homo sapiens,Human
+ST000822,Brain,astrocyte; astrocytes,Full mwTab record; Sample source,Metabolomic profiling of IDH1 mutation (part II),Homo sapiens,Human
+ST000848,Brain,neuron,Full mwTab record,Targeting Myelin NEFA of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000849,Brain,neuron,Full mwTab record,Targeting Myelin FFA Compostion of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000850,Brain,neuron,Full mwTab record,Targeting Myelin Cholesterol of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000851,Brain,neuron,Full mwTab record,Targeting Myelin Sphingolipids of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000852,Brain,neuron,Full mwTab record,Targeting Myelin Galactosyl Sphingolipids of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000853,Brain,neuron,Full mwTab record,Targeting Myelin Sphinomyelin concentrations of Kallikrein 6 Signals through PAR1 and PAR2 to Enchance Recovery of Function after SCI,Mus musculus,Non-human
+ST000854,Brain,neuron,Full mwTab record,Targeted FFA Composition in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000856,Brain,neuron,Full mwTab record,Targeted NEFA in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000857,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Targeted Cholesterol Profiling of Myelin to Enhance Recovery of Function after SCI. Second Set of Samples,Mus musculus,Non-human
+ST000858,Brain,neuron,Full mwTab record,Targeted Sphingolipids in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000859,Brain,neuron,Full mwTab record,Targeted Galactosyl Sphingolipid Concentration in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000860,Brain,neuron,Full mwTab record,Targeted Sphingomyelin Concentrations in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000861,Brain,neuron,Full mwTab record,Targeting Myelin NEFA in PAR1 and PAR2 Mice after SCI,Mus musculus,Non-human
+ST000862,Brain,neuron,Full mwTab record,Targeting Myelin FFA Compostion in PAR1 and PAR2 Mice after SCI,Mus musculus,Non-human
+ST000863,Brain,neuron,Full mwTab record,Targeting Myelin Cholesterol in PAR1 and PAR2 Mice after SCI,Mus musculus,Non-human
+ST000864,Brain,neuron,Full mwTab record,Targeting Myelin Ceramides in PAR1 and PAR2 Mice after SCI,Mus musculus,Non-human
+ST000866,Brain,brain; central nervous system; oligodendroglia,Full mwTab record,Large Untargeted Profiling in PAR1 and PAR2 Mice after SCI,Mus musculus,Non-human
+ST000869,Brain,neuron,Full mwTab record,Large Untargeted Profiling in Kallikrein 6 Mice after SCI,Mus musculus,Non-human
+ST000872,Brain,brain,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease",Ovis aries,Non-human
+ST000873,Brain,brain,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease (part II)",Ovis aries,Non-human
+ST000877,Brain,brain,Full mwTab record,"Micronutrient deficiencies, environmental exposures and severe malaria: Risk factors for adverse neurodevelopmental outcomes in Ugandan children",Homo sapiens,Human
+ST000881,Brain,neuron,Full mwTab record,Targeted metabolomics data of leprosy patients with type 1 reaction,Homo sapiens,Human
+ST000882,Brain,neuron,Full mwTab record,Untargeted metabolomics data of leprosy patients with type 1 reaction,Homo sapiens,Human
+ST000885,Brain,brain,Full mwTab record,Gut Microbiota Modulate Brain Insulin Sensitivity and Neurobehavior,Mus musculus,Non-human
+ST000898,Brain,brain,Full mwTab record,TAp73 is a marker of glutamine addiction in medulloblastoma,Homo sapiens,Human
+ST000903,Brain,hippocampus,Full mwTab record,Pharmacometabolomic analysis of rat hippocampus and plasma in response to chronic stress and albiflorin treament,Rattus norvegicus,Non-human
+ST000910,Brain,central nervous system,Full mwTab record,Insights into the pathogenesis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) through metabolomic profiling of cerebrospinal fluid (part I),Homo sapiens,Human
+ST000911,Brain,central nervous system,Full mwTab record,Insights into the pathogenesis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) through metabolomic profiling of cerebrospinal fluid (part II),Homo sapiens,Human
+ST000912,Brain,central nervous system,Full mwTab record,Insights into the pathogenesis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) through metabolomic profiling of cerebrospinal fluid (part III),Homo sapiens,Human
+ST000913,Brain,central nervous system,Full mwTab record,Insights into the pathogenesis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) through metabolomic profiling of cerebrospinal fluid (part IV),Homo sapiens,Human
+ST000920,Brain,brain,Full mwTab record,Discovery of Lipidome Alterations Following Traumatic Brain Injury via High-Resolution Metabolomics,Rattus norvegicus,Non-human
+ST001020,Brain,brain,Full mwTab record,Characterization of metabolomics profile changes during development of post-traumatic epilepsy in Rat Plasma (part-I),Rattus norvegicus,Non-human
+ST001021,Brain,brain,Full mwTab record,Characterization of metabolomics profile changes during development of post-traumatic epilepsy in Rat Cerebrospinal Fluid (part-II),Rattus norvegicus,Non-human
+ST001022,Brain,brain; hippocampus,Full mwTab record; Sample source,Characterization of metabolomics profile changes during development of post-traumatic epilepsy in Rat Brain Tissue (part-III),Rattus norvegicus,Non-human
+ST001024,Brain,brain,Full mwTab record,"TCA cycle metabolomics of H3K27M cells grown in regular glutamine media, glutamine free media, and glutamine free media with alpha-ketoglutarate (Part-II)",Homo sapiens,Human
+ST001025,Brain,brain,Full mwTab record,"TCA Isotopmer metabolomics of H3K27M Cells grown in regular media, glutamine enriched regular media, and glucose encriched regular media (Part-III)",Homo sapiens,Human
+ST001026,Brain,brain,Full mwTab record,TCA cycle metabolomics of H3K27M Cell Nucleus Fraction and Cell Mitonchonrdial Fraction (Part-IV),Homo sapiens,Human
+ST001035,Brain,astrocyte; astrocytes; brain; central nervous system; neuron; neurons,Full mwTab record; Sample source,TCA Isotopomers in Neuromyelitis Optica Patients (part - I),Homo sapiens,Human
+ST001036,Brain,astrocyte; astrocytes; brain; central nervous system; neuron; neurons,Full mwTab record; Sample source,TCA Concentrations in Neuromyelitis Optica Patients (part - II),Homo sapiens,Human
+ST001063,Brain,cerebral cortex,Full mwTab record; Sample source,Lipidomics analysis for aged mice epididymal adipose tissue (part-I),Mus musculus,Non-human
+ST001064,Brain,brain,Full mwTab record,Nude mice orthotopicly implanted with human glioma cell lines,Mus musculus,Non-human
+ST001065,Brain,brain; cerebral cortex,Full mwTab record; Sample source,Lipidomics analysis for aged mice brain cortex (part-II),Mus musculus,Non-human
+ST001066,Brain,cerebral cortex,Full mwTab record; Sample source,Lipidomics analysis for aged mice liver (part-III),Mus musculus,Non-human
+ST001067,Brain,cerebral cortex,Full mwTab record; Sample source,Lipidomics analysis for aged mice femoral muscle (part - IV),Mus musculus,Non-human
+ST001115,Brain,brain; neuron,Full mwTab record; Sample source,Growth cone-enriched lipidome of embryonic to early postnatal mouse brain,Mus musculus,Non-human
+ST001117,Brain,brain,Full mwTab record; Sample source,A Metabolomic study of hibernating Syrian hamster brain: in search of neuroprotective agents,Mesocricetus auratus,Non-human
+ST001118,Brain,brain,Full mwTab record,Metabolomics profiles of patients with Wilson disease reveal a distinct metabolic signature,Homo sapiens,Human
+ST001125,Brain,brain,Full mwTab record,WT and ΔSPT cultures of B. thetaiotaomicron and B. ovatus grown BHI liquid media (part I),Bacteroides thetaiotaomicron VPI-5482;Bacteroides ovatus ATCC 8483,Non-human
+ST001272,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Growth cone memebrane and growth cone particulate lipidomics,Mus musculus,Non-human
+ST001281,Brain,brain; neuron; neurons,Full mwTab record,Transgenic Parkinson's Mice Following Immunotherapy,Mus musculus,Non-human
+ST001290,Brain,brain; cerebellum,Full mwTab record; Sample source,Lipidome Signatures of Metastasis in a Transgenic Mouse Model of Sonic Hedgehog Medulloblastoma.,Mus musculus,Non-human
+ST001291,Brain,brain,Full mwTab record; Sample source,Metabolomic study of disease progression in scrapie prion infected (RML) mice,Mus musculus,Non-human
+ST001310,Brain,brain,Full mwTab record,C57 midgestation placental metabolomics analysis,Mus musculus,Non-human
+ST001327,Brain,neuron; neurons,Full mwTab record; Sample source,Mitochondrial Lipid Profiles in Traumatic Optic Neuropathy,Mus musculus,Non-human
+ST001333,Brain,brain,Full mwTab record; Sample source,Huntington’s Disease Genotype Suppresses Global Manganese-Responsive Processes,Mus musculus,Non-human
+ST001362,Brain,brain,Full mwTab record,California mouse fecal metabolite analysis,Peromyscus Californicus,Non-human
+ST001366,Brain,hippocampus,Full mwTab record; Sample source,Malnutrition and Liver Metabolomics,Mus musculus,Non-human
+ST001381,Brain,brain,Full mwTab record,Lipid profile Dataset of optogenetics induced optic nerve regeneration,Mus musculus,Non-human
+ST001402,Brain,brain,Full mwTab record,Ontogeny related changes in the pediatric liver metabolome,Homo sapiens,Human
+ST001403,Brain,brain,Full mwTab record,Ontogeny related changes in the pediatric liver metabolome (part-II),Homo sapiens,Human
+ST001404,Brain,brain,Full mwTab record,Ontogeny related changes in the pediatric liver metabolome (part-III),Homo sapiens,Human
+ST001411,Brain,neuron,Full mwTab record,Plasma metabolites of lipid metabolism associate with diabetic polyneuropathy in a cohort with screen-tested type 2 diabetes: ADDITION-Denmark,Homo sapiens,Human
+ST001413,Brain,brain,Full mwTab record; Sample source,Metabolomic and Transcriptomic Signatures of Prenatal Excessive Methionine in Mice,Mus musculus,Non-human
+ST001426,Brain,brain,Full mwTab record,Dependence of the Staphylococcal Volatilome Composition on Microbial Nutrition,Staphylococcus epidermidis,Non-human
+ST001477,Brain,central nervous system,Full mwTab record,Lipidomics dataset of PTEN deletion-induced nerve regeneration mouse model,Mus musculus,Non-human
+ST001479,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - I),Mus musculus,Non-human
+ST001481,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - II),Mus musculus,Non-human
+ST001483,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - III),Mus musculus,Non-human
+ST001484,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - IV),Mus musculus,Non-human
+ST001485,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - V),Mus musculus,Non-human
+ST001486,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - VI),Mus musculus,Non-human
+ST001487,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - VII),Mus musculus,Non-human
+ST001488,Brain,brain; cerebellum,Full mwTab record; Sample source,Metabolomics of Ndufs4 KO brain regions (part - VIII),Mus musculus,Non-human
+ST001492,Brain,brain; central nervous system; neuron; neurons,Full mwTab record; Sample source,Global metabolomics of IFNy cued neurogenic NSCs seeded on hydrogel,Rattus norvegicus,Non-human
+ST001618,Brain,central nervous system,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - MS (part-I),Homo sapiens,Human
+ST001619,Brain,central nervous system,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - NMR (part-II),Homo sapiens,Human
+ST001637,Brain,brain; cerebellum; cerebral cortex; hippocampus,Full mwTab record; Sample source,A Metabolome Atlas of the Aging Mouse Brain,Mus musculus,Non-human
+ST001699,Brain,brain,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Muscle) part-I,Mus musculus,Non-human
+ST001700,Brain,brain,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Serum) part-II,Mus musculus,Non-human
+ST001701,Brain,brain,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Liver) part-III,Mus musculus,Non-human
+ST001702,Brain,brain,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Heart) part-IV,Mus musculus,Non-human
+ST001703,Brain,brain,Full mwTab record; Sample source,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Brain) part-V,Mus musculus,Non-human
+ST001725,Brain,brain,Full mwTab record,Lipidomics dataset of Danio rerio optic nerve regeneration model,Danio rerio,Non-human
+ST001744,Brain,astrocyte; astrocytes,Full mwTab record,X13CMS: Global Tracking of Isotopic Labels in Untargeted Metabolomics,Rattus norvegicus,Non-human
+ST001745,Brain,brain; hippocampus,Full mwTab record; Sample source,Metabolomic profiling of the rat hippocampus across developmental ages and after learning,Rattus norvegicus,Non-human
+ST001749,Brain,brain,Full mwTab record,REACH Metabolomics Study,Homo sapiens,Human
+ST001756,Brain,brain,Full mwTab record,Metabolomics of mouse feces comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001757,Brain,brain,Full mwTab record,Metabolomics of mouse blood sera comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001758,Brain,brain,Full mwTab record; Sample source,Metabolomics of mouse cerebral cortical brain tissues comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001810,Brain,brain; microglia; neuron; neurons,Full mwTab record; Sample source,Metabolomics-driven identification of biochemical mechanisms underlying the neuroprotective effects of pleiotrophin in a mouse model of Parkinson’s disease,Mus musculus,Non-human
+ST001814,Brain,brain,Full mwTab record,Searching for prognostic biomarkers of Parkinson´s Disease development in the Spanish EPIC cohort through a multiplatform metabolomics approach,Homo sapiens,Human
+ST001816,Brain,brain,Full mwTab record; Sample source,Quantification of PIPs species in mouse tissues.,Mus musculus,Non-human
+ST001819,Brain,astrocyte; astrocytes; brain; neuron; neurons,Full mwTab record; Sample source,"EC and PVC from 14-15 month-old APOE3/3, APOE3/4 and APOE4/4 mice",Mus musculus,Non-human
+ST001820,Brain,astrocyte; astrocytes; brain; neuron; neurons,Full mwTab record; Sample source,WT neurons treated with APOE3/3 and APOE4/4 ACM,Mus musculus,Non-human
+ST001838,Brain,brain; central nervous system,Full mwTab record,Reversing Epigenetic Gene Silencing to Overcome Immune Evasion in CNS Malignancies,Mus musculus,Non-human
+ST001857,Brain,brain,Full mwTab record,Peak Learning of Mass Spectrometry Imaging Data Using Artificial Neural Networks (Prostate tissue),Homo sapiens;Mus musculus,Human
+ST001888,Brain,brain; cerebellum; cerebral cortex; hippocampus,Full mwTab record; Sample source,A Metabolome Atlas of the Aging Mouse Brain (Study part II),Mus musculus,Non-human
+ST001904,Brain,brain,Full mwTab record,Lipidomics analysis of outer membrane vesicles and elucidation of the ceramide phosphoinositol biosynthetic pathway in Bacteroides thetaiotaomicron,Bacteroides thetaiotaomicron,Non-human
+ST001940,Brain,brain,Full mwTab record,Cognitive Behavioral Therapy for Irritable Bowel Syndrome Induces Bidirectional Alterations in the Brain-Gut-Microbiome Axis Associated with Gastrointestinal Symptom Improvement,Homo sapiens,Human
+ST001950,Brain,brain,Full mwTab record,Lipidome Alterations Following Mild Traumatic Brain Injury.,Rattus norvegicus,Non-human
+ST001957,Brain,brain; neuron; neurons,Full mwTab record,Untargeted Mass Spectrometry Metabolomic Profiles of iPSC-derived Dopaminergic Neurons from Clinically Discordant Brothers with Identical PRKN Deletions,Homo sapiens,Human
+ST001974,Brain,hippocampus,Full mwTab record,Anti-oxidative metabolism measurement in mammalian cells and tissues by quantitative LC/MS method (I),Mus musculus,Non-human
+ST001975,Brain,hippocampus,Full mwTab record,Anti-oxidative metabolism measurement in mammalian cells and tissues by quantitative LC/MS method (II),Mus musculus,Non-human
+ST001977,Brain,central nervous system,Full mwTab record,Anti-oxidative metabolism measurement in mammalian cells and tissues by quantitative LC/MS method (IV),Homo sapiens,Human
+ST001978,Brain,central nervous system,Full mwTab record,Anti-oxidation metabolism measurement in mammalian cells and tissues by quantitative LC/MS method (V),Homo sapiens,Human
+ST002031,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Whole blood)",Mus musculus,Non-human
+ST002032,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Blood plasma)",Mus musculus,Non-human
+ST002033,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Prestool)",Mus musculus,Non-human
+ST002034,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Poststool)",Mus musculus,Non-human
+ST002035,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Heart)",Mus musculus,Non-human
+ST002036,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Kidney)",Mus musculus,Non-human
+ST002037,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Liver)",Mus musculus,Non-human
+ST002038,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Duodenum)",Mus musculus,Non-human
+ST002039,Brain,brain,Full mwTab record; Sample source,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Brain)",Mus musculus,Non-human
+ST002040,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Colon)",Mus musculus,Non-human
+ST002041,Brain,brain,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Spleen)",Mus musculus,Non-human
+ST002042,Brain,brain,Full mwTab record,Long-term metabolic profiling in transient middle cerebral artery occlusion (tMCAO) mouse model,Mus musculus,Non-human
+ST002045,Brain,brain,Full mwTab record; Sample source,massNet: integrated processing and classification of spatially resolved mass spectrometry data using deep learning for rapid tumor delineation,Mus musculus,Non-human
+ST002047,Brain,neuron; oligodendrocyte; oligodendrocytes,Full mwTab record,Lyso-lipid induced oligodendrocytes maturation underlie restoration of optic nerve function,Rattus norvegicus,Non-human
+ST002048,Brain,neuron,Full mwTab record,Effects of Zika virus infection on the metabolome of pregnant women: a longitudinal study,Homo sapiens,Human
+ST002064,Brain,brain,Full mwTab record; Sample source,Metabolic impact of anticancer drugs Pd2Spermine and Cisplatin on the polar extracts of brain from healthy mice (part 1),Mus musculus,Non-human
+ST002065,Brain,brain,Full mwTab record; Sample source,Metabolic impact of anticancer drugs Pd2Spermine and Cisplatin on the nonpolar extracts of brain from healthy mice (part 2),Mus musculus,Non-human
+ST002153,Brain,brain; microglia,Full mwTab record,Data from plasma metabolome analysis of APP-KI and Wild type mice treated with B. breve MCC1274,Mus musculus,Non-human
+ST002203,Brain,astrocyte; brain; microglia,Full mwTab record; Sample source,Single Cell Spatial Analysis Reveals the Topology of Immunomodulatory Purinergic Signaling in Glioblastoma,Homo sapiens,Human
+ST002207,Brain,brain,Full mwTab record,Metabolomic analysis to assess response to immunotherapy for malignant brain tumors: Part 1,Mus musculus,Non-human
+ST002208,Brain,brain,Full mwTab record,Metabolomic analysis to assess response to immunotherapy for malignant brain tumors: Part 2,Mus musculus,Non-human
+ST002209,Brain,brain,Full mwTab record,Metabolomic analysis to assess response to immunotherapy for malignant brain tumors: Part 3,Mus musculus,Non-human
+ST002213,Brain,neuron; neurons,Full mwTab record,Metabolic changes in Alzheimer patient-derived induced neurons versus non-demented controls,Homo sapiens,Human
+ST002214,Brain,neuron; neurons,Full mwTab record,The effects of PKM2 modulation and hypoxia on the metabolic landscape of Alzheimer patient-derived induced neurons,Homo sapiens,Human
+ST002219,Brain,brain,Full mwTab record; Sample source,Spatially resolved characterization of tissue metabolic compartments in fasted and high-fat diet livers,Mus musculus,Non-human
+ST002231,Brain,brain,Full mwTab record,Metabolomics Analysis of HOG-EV and HOG-R132H Cells with and without BAY 2402234 Treatment,Homo sapiens,Human
+ST002237,Brain,brain; cerebral cortex; neuron; neurons,Full mwTab record; Sample source,Metabolomic analysis of brain cortex from neuronal specific Depdc5 knockout in fed and fasting state,Mus musculus,Non-human
+ST002257,Brain,brain,Full mwTab record; Sample source,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 1),Mus musculus,Non-human
+ST002258,Brain,brain,Full mwTab record; Sample source,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 2),Mus musculus,Non-human
+ST002259,Brain,brain,Full mwTab record; Sample source,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 3),Mus musculus,Non-human
+ST002260,Brain,brain,Full mwTab record; Sample source,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 4),Mus musculus,Non-human
+ST002274,Brain,neuron; neurons,Full mwTab record,1-deoxysphingolipid synthesis compromises anchorage-independent growth and plasma membrane endocytosis in cancer cells,Homo sapiens,Human
+ST002275,Brain,brain,Full mwTab record,Insights from hippocampal neurogenesis and brain tumor development in a mouse model of experimental colitis induced by dextran sodium sulfate,Mus musculus,Non-human
+ST002284,Brain,brain,Full mwTab record,Genetically defined human GBM organoids reveal principles of GBM development and actionable targets,Homo sapiens,Human
+ST002289,Brain,brain,Full mwTab record,Map of microbially induced metabolic changes across diverse body sites in mice - Bacterial culture data,Several mouse commensals,Non-human
+ST002290,Brain,brain,Full mwTab record; Sample source,Metabolic impact of anticancer drugs Pd2Spermine and Cisplatin on the polar metabolome of brain from cell-derived xenograft mouse model of Triple-Negative Breast Cancer (part 1),Mus musculus,Non-human
+ST002293,Brain,brain,Full mwTab record,Metabolic impact of anticancer drugs Pd2Spermine and Cisplatin on the lipophilic metabolome of brain from cell-derived xenograft mouse model of Triple-Negative Breast Cancer (part 2),Mus musculus,Non-human
+ST002298,Brain,brain,Full mwTab record; Sample source,NAD(P) deficiency plays an important role in the restraint-stress-induced depression in the rat model,Rattus norvegicus,Non-human
+ST002327,Brain,brain,Full mwTab record,Effect of PARK7 gene KO on midbrain organoids,Homo sapiens,Human
+ST002329,Brain,brain,Full mwTab record,"Serum metabonomics of rats in sham, HIE, CO and ASO groups were compared.",Rattus norvegicus,Non-human
+ST002333,Brain,brain,Full mwTab record; Sample source,"Brain metabonomics of rats in sham, HIE, CO and ASO groups were compared.",Rattus norvegicus,Non-human
+ST002334,Brain,brain; neuron; neurons,Full mwTab record,Phospholipase D3 impact on the endolysosomal lipidome,Homo sapiens,Human
+ST002335,Brain,neuron,Full mwTab record,Pathogenic Auxilin mutations affect lipids that are critical to Synaptojanin function,Drosophila melanogaster,Non-human
+ST002338,Brain,brain,Full mwTab record,Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach,Homo sapiens,Human
+ST002350,Brain,brain,Full mwTab record,Identify putative volatile biomarkers of Valley fever using a murine lung infection model,Mus musculus,Non-human
+ST002357,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Comparative lipidomics study of brain samples from deep-diving pinnipeds and terrestrial (non-diving) relatives,Cystophora cristata/Pagophilus groenlandicus/Mustela putorius furo/Mus musculus,Non-human
+ST002358,Brain,brain; hippocampus; neuron; neurons,Full mwTab record; Sample source,Effect of hypoxia and reoxygenation on the juvenile hooded seal brain lipidome,Cystophora cristata,Non-human
+ST002359,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Effect of hypoxia and reoxygenation on the adult hooded seal brain lipidome,Cystophora cristata,Non-human
+ST002361,Brain,brain; neuron; neurons,Full mwTab record,UCP2-dependent redox-sensing in POMC neurons regulates feeding,Mus musculus,Non-human
+ST002389,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Alterations in SHH signal transduction introduce a state of hypometabolism in sporadic Parkinson's disease,Homo sapiens,Human
+ST002401,Brain,astrocyte; astrocytes; central nervous system,Full mwTab record,Human primary astrocytes finger- and footprinting metabolomics indicate biochemical alterations under ayahuasca treatment,Homo sapiens,Human
+ST002414,Brain,neuron,Full mwTab record,Mass spectrometry dataset of LC-MS Lipidomics Analysis of Xenopus Laevis Optic Nerve,Xenopus laevis,Non-human
+ST002415,Brain,brain; central nervous system; cerebellum; neuron; neurons,Full mwTab record; Sample source,Proteomics and metabolomics of multiple sclerosis,Mus musculus,Non-human
+ST002416,Brain,brain; central nervous system; cerebellum; neuron; neurons,Full mwTab record; Sample source,Proteomics and metabolomics of multiple sclerosis (Part 2),Mus musculus,Non-human
+ST002417,Brain,brain,Full mwTab record,Serum metabolomics and lipidomics profiling in iliac arteriovenous fistula creation in clinical patients: part 1,Homo sapiens,Human
+ST002418,Brain,brain,Full mwTab record,Serum metabolomics and lipidomics profiling in iliac arteriovenous fistula creation in clinical patients: part 2,Homo sapiens,Human
+ST002423,Brain,brain,Full mwTab record,Integrated gut microbiome and lipidomic analyses in animal models of Wilson disease reveal a role of intestine ATP7B in copper-related metabolic dysregulation (Part 1),Mus musculus,Non-human
+ST002424,Brain,brain,Full mwTab record,Integrated gut microbiome and lipidomic analyses in animal models of Wilson disease reveal a role of intestine ATP7B in copper-related metabolic dysregulation (Part 2),Mus musculus,Non-human
+ST002425,Brain,brain,Full mwTab record,Integrated gut microbiome and lipidomic analyses in animal models of Wilson disease reveal a role of intestine ATP7B in copper-related metabolic dysregulation (Part 3),Mus musculus,Non-human
+ST002451,Brain,brain; microglia,Full mwTab record; Sample source,"APOE modulates microglial immunometabolism in response to age, amyloid pathology, and inflammatory challenge (Part 2 of 3)",Mus musculus,Non-human
+ST002452,Brain,brain,Full mwTab record; Sample source,Lipidomic analysis of human brain from frontotemporal dementia cases of with GRN and C9orf72 mutations,Homo sapiens,Human
+ST002453,Brain,brain; cerebellum; hippocampus; microglia,Full mwTab record; Sample source,"APOE modulates microglial immunometabolism in response to age, amyloid pathology, and inflammatory challenge (Part 3 of 3)",Mus musculus,Non-human
+ST002467,Brain,brain,Full mwTab record; Sample source,Nano-hijacked myeloid cells potentiate antitumor immunity and radiotherapy for glioblastoma,Mus musculus,Non-human
+ST002478,Brain,brain,Full mwTab record,The effect of prions on cellular metabolism: The metabolic impact of the [RNQ+] prion and the native role of Rnq1p,Saccharomyces cerevisiae,Non-human
+ST002483,Brain,brain,Full mwTab record; Sample source,Brain metabonomics of rats in CO and ASO groups from 4500m were compared.,Rattus norvegicus,Non-human
+ST002524,Brain,brain; hippocampus; neuron,Full mwTab record; Sample source,In situ microwave fixation provides an instantaneous snapshot of the brain metabolome - Part 1,Mus musculus,Non-human
+ST002525,Brain,brain; hippocampus; neuron,Full mwTab record; Sample source,In situ microwave fixation provides an instantaneous snapshot of the brain metabolome - Part 2,Mus musculus,Non-human
+ST002534,Brain,brain,Full mwTab record; Sample source,Using Mass Spectrometry Imaging to Map Fluxes Quantitatively in the Tumor Ecosystem,Mus musculus,Non-human
+ST002535,Brain,brain,Full mwTab record,Relationships between the gut microbiome and cognitive impairment in residents of long-term aged care.,Homo sapiens,Human
+ST002544,Brain,brain,Full mwTab record,Metabolomic study on the chronic Toxoplasma gondii infection in mice.,Mus musculus,Non-human
+ST002545,Brain,brain,Full mwTab record,Lipidomic profile of Toxoplasma gondii-infected mice (Positive mode MS),Mus musculus,Non-human
+ST002549,Brain,brain,Full mwTab record,Lipidomic analysis of serum from mice with Toxoplasma gondii infection,Mus musculus,Non-human
+ST002551,Brain,brain; neuron; neurons,Full mwTab record,Metabolomics dataset of CNTF induced axon regeneration in mice post optic nerve crush,Mus musculus,Non-human
+ST002588,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Amines",Rattus norvegicus,Non-human
+ST002589,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002590,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002591,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002634,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002635,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002636,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002637,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002638,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002639,Brain,hippocampus,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Hippocampus - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002699,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Spatially resolved metabolomics and isotope tracing reveal dynamic metabolic responses of dentate granule neurons with acute stimulation,Mus musculus,Non-human
+ST002701,Brain,brain,Full mwTab record,Mouse serum metabolomics,Mus musculus,Non-human
+ST002705,Brain,NA,Sample source,Lipidomic Analysis of subventricular zone in adult mice.,Mus musculus,Non-human
+ST002708,Brain,brain,Full mwTab record; Sample source,Levels of central carbon metabolites in choroid plexus as part of natural diurnal variation,Mus musculus,Non-human
+ST002714,Brain,brain; central nervous system; hippocampus; microglia; neuron; neurons,Full mwTab record; Sample source,Loss of microglial MCT4 leads to defective synaptic pruning and anxiety-like behavior in mice,Mus musculus,Non-human
+ST002739,Brain,brain; oligodendrocyte; oligodendrocytes,Full mwTab record; Sample source,Metabolic effect of Lamin A/C in oligodendrocyte on brain function,Mus musculus,Non-human
+ST002746,Brain,brain,Full mwTab record,Fibroblast growth factor-21 treatment induces skeletal muscle atrophy and increases plasma amino acids in female mice: a potential role for glucocorticoids.,Mus musculus,Non-human
+ST002768,Brain,brain; microglia; neuron; neurons,Full mwTab record,Dysregulation of neural activity and microglia function following exposure to the global environmental contaminant perfluorooctane sulfonate (PFOS),Danio rerio,Non-human
+ST002774,Brain,neuron; neurons,Full mwTab record,Metabolomics studies on L4-5 Dorsal Root Ganglia of Ctrl and cKO mice,Mus musculus,Non-human
+ST002785,Brain,brain,Full mwTab record,Metabolic changes of the human kidney during isolated normothermic perfusion with red blood cell based perfusate - perfusate,Homo sapiens,Human
+ST002800,Brain,brain,Full mwTab record,Hepatic oxylipin profiles in mouse models of Wilson disease: new insights into early hepatic manifestations.,Mus musculus,Non-human
+ST002806,Brain,brain; cerebellum,Full mwTab record,"Comprehensive Metabolic Profiling of MYC-Amplified Medulloblastoma Tumors Reveals Key Dependencies on Amino Acid, Tricarboxylic Acid and Hexosamine Pathways",Homo sapiens,Human
+ST002812,Brain,brain,Full mwTab record; Sample source,Metabolomic profiling of PMM2-CDG brain organoids - Part 1,Homo sapiens,Human
+ST002814,Brain,brain,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy,Mus musculus,Non-human
+ST002816,Brain,brain,Full mwTab record; Sample source,Metabolomic profiling of PMM2-CDG brain organoids - Part 2,Homo sapiens,Human
+ST002825,Brain,brain; cerebellum,Full mwTab record; Sample source,Brain Metabolomics in Fragile X-Associated Tremor/Ataxia Syndrome (FXTAS),Homo sapiens,Human
+ST002828,Brain,brain,Full mwTab record,Role of the Afferent Lymph as an Immunological Conduit to Analyze Tissue Antigenic and Inflammatory Load - metabolomics,Mus musculus,Non-human
+ST002832,Brain,brain,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- HILIC,Bacteroides thetaiotaomicron,Non-human
+ST002833,Brain,brain,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- 2022-C18,Bacteroides thetaiotaomicron,Non-human
+ST002834,Brain,brain,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- 2021-C18,Bacteroides thetaiotaomicron,Non-human
+ST002836,Brain,hippocampus; microglia,Full mwTab record,Bacterial tryptophan metabolites increased by prebiotic galactooligosaccharide reduce microglial reactivity and are associated with lower anxiety-like behavior (Intestine),Mus musculus,Non-human
+ST002837,Brain,hippocampus; microglia,Full mwTab record,Bacterial tryptophan metabolites increased by prebiotic galactooligosaccharide reduce microglial reactivity and are associated with lower anxiety-like behavior (Blood),Mus musculus,Non-human
+ST002857,Brain,brain,Full mwTab record,Intracerebroventricular Transplantation of Foetal Allogeneic Neural Stem Cells in Patients with Secondary Progressive Multiple Sclerosis (hNSC-SPMS): a phase I dose-escalation clinical trial - Metabolomics Analysis of Human CSF and Serum,Homo sapiens,Human
+ST002858,Brain,brain,Full mwTab record,Intracerebroventricular Transplantation of Foetal Allogeneic Neural Stem Cells in Patients with Secondary Progressive Multiple Sclerosis (hNSC-SPMS): a phase I dose-escalation clinical trial - Metabolomics Analysis of Human Serum,Homo sapiens,Human
+ST002878,Brain,brain,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy. Dynamic Labelling experiment.,Mus musculus,Non-human
+ST002928,Brain,brain; hippocampus; oligodendrocyte,Full mwTab record; Sample source,"The major TMEM106B dementia risk allele affects TMEM106B protein levels, fibril formation, and myelin lipid homeostasis in the ageing human hippocampus",Homo sapiens,Human
+ST002931,Brain,brain; hippocampus,Full mwTab record; Sample source,"Analyzing Metabolic Alterations in the Gut, Blood, and Brain of Mice Induced by Running Exercise Through Gas Chromatography Mass Spectrometry.",Mus musculus,Non-human
+ST002932,Brain,brain; hippocampus,Full mwTab record; Sample source,"Analyzing Metabolic Alterations in the Gut, Hippocampus and Brainstem of Mice Induced by Running Exercise Through Liquid Chromatography Mass Spectrometry",Mus musculus,Non-human
+ST002935,Brain,brain,Full mwTab record; Sample source,Title: Myeloid cell-derived creatine in the hypoxic niche promotes glioblastoma growth,Homo sapiens,Human
+ST002950,Brain,brain; neuron,Full mwTab record,Investigate the impact of feeding time on the hexosamine biosynthetic pathway (HBP) in the mouse liver and heart using targeted metabolomics: biogenic amines,Mus musculus,Non-human
+ST002952,Brain,brain; neuron,Full mwTab record,Investigate the impact of feeding time on the hexosamine biosynthetic pathway (HBP) in the mouse liver and heart using targeted metabolomics: primary metabolism,Mus musculus,Non-human
+ST002958,Brain,brain,Full mwTab record; Sample source,Lipidomic analysis of demyelination and remyelination in the Plp1-iCKO-Myrf mouse model of demyelination,Mus musculus,Non-human
+ST002968,Brain,brain,Full mwTab record; Sample source,Untargeted metabolomic studies of the PSD95-nNOS uncoupling agent against post-stroke depression in rats,Rattus norvegicus,Non-human
+ST002979,Brain,microglia; neuron; neurons,Full mwTab record; Sample source,Untargeted lipidomics profiling of TSC microglia,Homo sapiens,Human
+ST002985,Brain,brain,Full mwTab record,Polar metabolomics of in vitro digestions of commercial cow's milk formula.,Homo sapiens,Human
+ST003000,Brain,brain,Full mwTab record,Effects of Microbiome Depletion on Radiation Biodosimetry Metabolomics,Mus musculus,Non-human
+ST003003,Brain,brain,Full mwTab record,Gut microbiota and metabolites in estrus cycle and their changes in a menopausal transition rat model with typical neuroendocrine aging,Rattus norvegicus,Non-human
+ST003019,Brain,brain,Full mwTab record; Sample source,Metabolomic profiling of PMM2-CDG brain organoids by GC/MS,Homo sapiens,Human
+ST003046,Brain,brain,Full mwTab record,Multi-Omics Plasma Signatures of Severe Injury with Influence of REBOA Intervention in a Swine Model.,Sus scrofa,Non-human
+ST003052,Brain,brain,Full mwTab record; Sample source,Synaptic vesicle lipidomics captures signatures of aging and synucleinopathy,Mus musculus,Non-human
+ST003065,Brain,brain,Full mwTab record; Sample source,Investigative needle core biopsies for multi-omics in Glioblastoma,Homo sapiens,Human
+ST003072,Brain,brain; central nervous system,Full mwTab record,Investigation of polar metabolites by targeted LC-MS analysis from mouse adult or embryonic CSF and from adult serum.,Mus musculus,Non-human
+ST003073,Brain,brain; central nervous system,Full mwTab record,"Investigation of 3,5,3’-L-triiodothyronine (T3) and 3,5,3’5’-L-tetraiodothyronine (T4) by targeted LC-MS analysis from mouse adult or embryonic CSF and from adult serum.",Mus musculus,Non-human
+ST003074,Brain,brain; central nervous system,Full mwTab record,"Spectral information for 3,5,3’-L-triiodothyronine (T3) and 3,5,3’5’-L-tetraiodothyronine (T4) from synthetic standards",NA,Unknown
+ST003079,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 1),Mus musculus,Non-human
+ST003080,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 2),Mus musculus,Non-human
+ST003081,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 3),Mus musculus,Non-human
+ST003082,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 4),Mus musculus,Non-human
+ST003083,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 5),Mus musculus,Non-human
+ST003084,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 6),Mus musculus,Non-human
+ST003085,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 7),Mus musculus,Non-human
+ST003086,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 8),Mus musculus,Non-human
+ST003087,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 9),Mus musculus,Non-human
+ST003088,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 10),Mus musculus,Non-human
+ST003089,Brain,brain,Full mwTab record,Metabolome changes in embryonic CSF (Part 11),Mus musculus,Non-human
+ST003093,Brain,brain,Full mwTab record; Sample source,Integrative Analysis of Cytokine and Lipidomics Datasets Following Mild Traumatic Brain Injury in the Rat,Rattus norvegicus,Non-human
+ST003105,Brain,neuron; neurons,Full mwTab record,Activation of GFRAL+ Neurons Induces Hypothermia and Glucoregulatory Responses Associated with Nausea and Torpor,Mus musculus,Non-human
+ST003112,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Glucose Hypometabolism Prompts RAN Translation and Exacerbates C9orf72-related ALS/FTD Phenotypes,Mus musculus,Non-human
+ST003118,Brain,brain; neuron; neurons,Full mwTab record; Sample source,Glucose Hypometabolism Prompts RAN Translation and Exacerbates C9orf72-related ALS/FTD Phenotypes - Study 2,Mus musculus,Non-human
+ST003121,Brain,brain,Full mwTab record; Sample source,Metabolomic profiling of ALG13-CDG brain organoids,Homo sapiens,Human
+ST003125,Brain,brain,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Fetal liver,Mus musculus,Non-human
+ST003129,Brain,brain,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal liver,Mus musculus,Non-human
+ST003130,Brain,brain,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal blood,Mus musculus,Non-human
+ST003131,Brain,brain,Full mwTab record,Untargeted Metabolomics on mouse caecal contents,Mus musculus,Non-human
+ST003132,Brain,brain,Full mwTab record,Untargeted Metabolomics on Mouse colonic mucosa,Mus musculus,Non-human
+ST003162,Brain,neuron; neurons,Full mwTab record,Loss of dihydroceramide desaturase drives neurodegeneration by disrupting endoplasmic reticulum and lipid droplet homeostasis in glial cells,Drosophila melanogaster,Non-human
+ST003165,Brain,brain; hippocampus,Full mwTab record; Sample source,Spatial Lipidomics Maps Brain Alterations Associated with Mild Traumatic Brain Injury.,Rattus norvegicus,Non-human
+ST003176,Brain,brain,Full mwTab record; Sample source,Chronic manganese exposure disrupts glutamatergic signaling and alters behavior in APP/PSEN1 mice.,Mus musculus,Non-human
+ST003178,Brain,brain,Full mwTab record,Post-Infectious MECFS at the NIH,Homo sapiens,Human
+ST003188,Brain,brain,Full mwTab record; Sample source,A metabolic atlas of mouse aging,Mus musculus,Non-human
+ST003194,Brain,brain,Full mwTab record; Sample source,Multi-Omics Analysis Revealed Significant Metabolic Changes in Brain Cancer Cells Treated with Paclitaxel and/or Topotecan,Homo sapiens,Human
+ST003197,Brain,brain,Full mwTab record; Sample source,UQ/RQ panel on wildtype mouse tissue,Mus musculus,Non-human
+ST003198,Brain,brain,Full mwTab record; Sample source,UQ/RQ panel on human tissue,Homo sapiens,Human
+ST003199,Brain,brain,Full mwTab record,Metabolite profiling in the liver from fasted eIF4ES209A (S209A) mice compared to fasted wild type (WT) mice,Mus musculus,Non-human
+ST003215,Brain,brain,Full mwTab record; Sample source,Protein restriction slows the development and progression of Alzheimer's disease in mice,Mus musculus,Non-human
+ST003216,Brain,brain; hippocampus,Full mwTab record; Sample source,Balancing brain metabolic states during sickness and recovery sleep,Mus musculus,Non-human
+ST003225,Brain,neuron,Full mwTab record,Lipidomic analysis of Axon Regeneration in Xenopus laevis Chiasm,Xenopus laevis,Non-human
+ST003226,Brain,neuron,Full mwTab record,Lipidomic analysis of Axon Regeneration in Xenopus laevis Retina,Xenopus laevis,Non-human
+ST003249,Brain,hippocampus; microglia,Full mwTab record; Sample source,Mitochondrial respiration impairment in microglia dampens response to demyelinating injury but is not sufficient to induce an aging phenotype,Mus musculus,Non-human
+ST003250,Brain,neuron,Full mwTab record,Lipidomic analysis of Axon Regeneration in Xenopus laevis Tectum,Xenopus laevis,Non-human
+ST003262,Brain,brain,Full mwTab record; Sample source,A Covalent Creatine Kinase Inhibitor Ablates Glioblastoma Migration and Sensitizes Tumors to Oxidative Stress.,Homo sapiens,Human
+ST003278,Brain,neuron,Full mwTab record,Metabolomic analysis of Axon Regeneration in Xenopus laevis Retina,Xenopus laevis,Non-human
+ST003279,Brain,neuron,Full mwTab record,Metabolomic analysis of Axon Regeneration in Xenopus laevis Tectum,Xenopus laevis,Non-human
+ST003280,Brain,neuron,Full mwTab record,Metabolomic analysis of Axon Regeneration in Xenopus laevis Optic Nerve,Xenopus laevis,Non-human
+ST003294,Brain,brain,Full mwTab record; Sample source,"Exploring the Effects of Toxic Road Runoff Contaminants (6PPD-quinone, 9,10-anthraquinone) on Juvenile Salmonids with a Multi-OMICs Approach (Brain)","Oncorhynchus tshawytscha, Oncorhynchus mykiss, Oncorhynchus kisutch",Non-human
+ST003296,Brain,brain,Full mwTab record,"Exploring the Effects of Toxic Road Runoff Contaminants (6PPD-quinone, 9,10-anthraquinone) on Juvenile Salmonids with a Multi-OMICs Approach (Liver)","Oncorhynchus tshawytscha, Oncorhynchus mykiss, Oncorhynchus kisutch",Non-human
+ST003300,Brain,brain; central nervous system; neuron; neurons,Full mwTab record,Hypothalamic SLC7A14 accounts for aging-reduced lipolysis in white adipose tissue,Mus musculus,Non-human
+ST003302,Brain,brain,Full mwTab record; Sample source,Untargeted Dialysate Metabolomics Identification and Detection of Novel Neurochemicals via Benzoyl Chloride Derivatization,Rattus norvegicus,Non-human
+ST003303,Brain,brain; neuron,Full mwTab record,Metabolic Alterations in Aneurysmal Subarachnoid Hemorrhage,Homo sapiens,Human
+ST003304,Brain,brain,Full mwTab record,PyINETA: Open-source platform for INADEQUATE-JRES integration in NMR metabolomics,Mus musculus,Non-human
+ST003311,Brain,brain; hippocampus,Full mwTab record; Sample source,Complementary Omics Analyses of The Brain Of A Kainic Acid Epilepsy Model Reveal Alterations In Purine And Energy Metabolism With Metabolic Implications for miRNA Cargos Within Milk-Exosomes,Mus musculus,Non-human
+ST003326,Brain,brain,Full mwTab record,Lipidome profiling in non-alcoholic steatohepatitis identifies phosphatidylserine synthase 1 as a regulator of hepatic lipoprotein metabolism,Mus musculus,Non-human
+ST003328,Brain,brain,Full mwTab record,Increased Cholesterol Synthesis Drives Neurotoxicity in Patient Stem Cell-Derived Model of Multiple Sclerosis - cellular lipidomics,Homo sapiens,Human
+ST003330,Brain,brain,Full mwTab record,Increased Cholesterol Synthesis Drives Neurotoxicity in Patient Stem Cell-Derived Model of Multiple Sclerosis - media lipidomics,Homo sapiens,Human
+ST003331,Brain,brain,Full mwTab record,Increased Cholesterol Synthesis Drives Neurotoxicity in Patient Stem Cell-Derived Model of Multiple Sclerosis - cellular metabolomics,Homo sapiens,Human
+ST003332,Brain,brain,Full mwTab record,Increased Cholesterol Synthesis Drives Neurotoxicity in Patient Stem Cell-Derived Model of Multiple Sclerosis - media metabolomics,Homo sapiens,Human
+ST003352,Brain,microglia; neuron,Full mwTab record,Untargeted lipidomics profiling of LPL-overexpression and LPL-knockdown microglia,Homo sapiens,Human
+ST003385,Brain,brain,Full mwTab record; Sample source,Knocking Out the Zebrafish CYP1B1 Gene Alters Metabolomic Profiles and Neurobehavioral Functions - Part 1,Danio rerio,Non-human
+ST003386,Brain,brain,Full mwTab record,Knocking Out the Zebrafish CYP1B1 Gene Alters Metabolomic Profiles and Neurobehavioral Functions - Part 2,Danio rerio,Non-human
+ST003413,Brain,brain,Full mwTab record,LampreyDB: a spatial metabolomics dataset for lampreys,Lethenteron camtschaticum,Non-human
+ST003414,Brain,brain,Full mwTab record,Metabolic analysis of Anterior Cingulate Cortex in two Autism Spectrum Disorder mouse models,Mus musculus,Non-human
+ST003436,Brain,brain,Full mwTab record,Pharmacokinetics of Fasnall in NSG mice,Mus musculus,Non-human
+ST003438,Brain,brain; neuron; neurons,Full mwTab record,Unbiased genetic screening and metabolomics identifies glial adenosine metabolism as a therapeutic target in Parkinson’s disease,Drosophila melanogaster,Non-human
+ST003470,Brain,brain; hippocampus,Full mwTab record,Gut Microbiota Regulates Stress Responsivity via the Circadian System - Mice Amygdala,Mus musculus,Non-human
+ST003471,Brain,brain; hippocampus,Full mwTab record,Gut Microbiota Regulates Stress Responsivity via the Circadian System - Mice Hippocampus,Mus musculus,Non-human
+ST003473,Brain,neuron,Full mwTab record,1H NMR metabolomics applied to assess the direct and transgenerational effects of simvastatin on the metabolism of the amphipod Gammarus locusta,Gammarus locusta,Non-human
+ST003482,Brain,brain,Full mwTab record,Tissue niche influences immune and metabolic profiles to Staphylococcus aureus biofilm infection (Intracellular data),Mus musculus,Non-human
+ST003483,Brain,brain,Full mwTab record,Tissue niche influences immune and metabolic profiles to Staphylococcus aureus biofilm infection (Extracellular data),Mus musculus,Non-human
+ST003496,Brain,neuron; neurons,Full mwTab record,Dose-dependent CHCHD10 dysregulation dictates motor neuron disease severity and alters creatine metabolism - murine serum and muscle,Mus musculus,Non-human
+ST003497,Brain,neuron; neurons,Full mwTab record,Dose-dependent CHCHD10 dysregulation dictates motor neuron disease severity and alters creatine metabolism - human skin fibroblasts,Homo sapiens,Human
+ST003498,Brain,neuron; neurons,Full mwTab record,Dose-dependent CHCHD10 dysregulation dictates motor neuron disease severity and alters creatine metabolism - human iPSC cell lines,Homo sapiens,Human
+ST003501,Brain,brain; microglia,Full mwTab record,"TREM2 expression level is critical for microglial state, metabolic capacity and efficacy of TREM2 agonism",Mus musculus,Non-human
+ST003512,Brain,neuron; neurons,Full mwTab record,Exogenous L-serine supply protects against retinopathy of prematurity in a murine model,Mus musculus,Non-human
+ST003515,Brain,astrocyte; astrocytes; brain; cerebral cortex; hippocampus; microglia; neuron,Full mwTab record,Untargeted Metabolomics of 3xTg-AD Neurotoxic Astrocytes,Mus musculus,Non-human
+ST003523,Brain,neuron; neurons,Full mwTab record,Hypermetabolism induced pantothenate depletion in MT-ATP6 neuropathy,Homo sapiens,Human
+ST003548,Brain,brain,Full mwTab record,Metabolomics of Aldh7a1-/- mice treated with lysine alpha-oxidase from Trichoderma viride,Mus musculus,Non-human
+ST003549,Brain,brain,Full mwTab record,"Metabolomics analysis of kidney, brain, liver, and plasma from Aldh7a1-/- and Aldh7a1+/+ mice.",Mus musculus,Non-human
+ST003550,Brain,astrocyte; astrocytes,Full mwTab record,Stable-isotope lysine tracing in primary mouse astrocytes and HEK293 cells.,Mouse and Human,Human
+ST003552,Brain,brain,Full mwTab record,Investigation of age-dependent changes in the gut of honeybee workers using targeted metabolomics for SCFA determination,Apis mellifera,Non-human
+ST003553,Brain,brain,Full mwTab record,Investigation of age-dependent changes in the gut of honeybee workers using targeted metabolomics for amino acid and biogenic amine determination,Apis mellifera,Non-human
+ST003554,Brain,brain,Full mwTab record,Investigation of age-dependent changes in the brain of honeybee workers using targeted metabolomics for amino acid and biogenic amine determination,Apis mellifera,Non-human
+ST003557,Brain,brain,Full mwTab record,"Metabolomics analysis of kidney, brain, liver, and plasma from Aldh7a1-/- mice administered PBS or N-methyl-arginine (80 mg/kg) via a single intraperitoneal injection.",Mus musculus,Non-human
+ST003585,Brain,brain; central nervous system,Full mwTab record,Glutaminase 1 (GLS1)-based therapy targets glutamine reliance in glioblastoma (GBM)- cell line assays supernants,Homo sapiens,Human
+ST003586,Brain,neuron,Full mwTab record,Metabolomics of the murine liver,Mus musculus,Non-human
+ST003589,Brain,brain; neuron; neurons,Full mwTab record,Metabolomics of Drosophila melanogaster under manganese (Mn) exposure (head),Drosophila melanogaster,Non-human
+ST003590,Brain,brain; neuron; neurons,Full mwTab record,Metabolomics of Drosophila melanogaster under manganese (Mn) exposure (body),Drosophila melanogaster,Non-human
+ST003601,Brain,brain,Full mwTab record,Rapid modulation of gut microbiota composition by hypothalamic circuits in mice,Mus musculus,Non-human
+ST003629,Brain,neuron,Full mwTab record,Impact of human PSMC5 gene mutations on neuronal development: Lipid profiling of PSMC5 mutant T cells,Homo sapiens,Human
+ST003657,Brain,astrocyte; brain,Full mwTab record,Lactate-coated polyurea-siRNA dendriplex: a gene therapy-directed and metabolism-based strategy to impair glioblastoma (GBM),Homo sapiens,Human
+ST003672,Brain,brain; oligodendrocyte,Full mwTab record,Advanced Lipidomics Using UHPLC-ESI-QTOF-MS/MS Reveals Novel Lipids in Hibernating Syrian Hamsters,Mesocricetus auratus,Non-human
+ST003691,Brain,brain,Full mwTab record,"Beneficial effects of Glucose-1,6-bisphosphate modulation on mutant phosphomannomutase-2",Homo sapiens,Human
+ST003731,Brain,brain; central nervous system; neuron; neurons,Full mwTab record,Gut neurotransmitter targeting metabolome in sleep-deprived mice,Mus musculus,Non-human
+ST003737,Brain,brain; microglia,Full mwTab record,PILRA regulates microglial neuroinflammation and lipid metabolism as a candidate therapeutic target for Alzheimer’s disease,Homo sapiens,Human
+ST003739,Brain,brain; central nervous system; neuron; neurons,Full mwTab record,Serum neurotransmitter targeted metabolome in sleep-deprived (SD) mice,Mus musculus,Non-human
+ST003746,Brain,brain; central nervous system; neuron; neurons,Full mwTab record,Serum hormone-targeted metabolome of sleep-deprived mice,Mus musculus,Non-human
+ST003747,Brain,brain; neuron; neurons,Full mwTab record,Phosphatidylinositol remodeling by lysophospholipid acyltransferase 11 ensures embryonic radial glial cell integrity - part 1,Mus musculus,Non-human
+ST003748,Brain,brain; neuron; neurons,Full mwTab record,Phosphatidylinositol remodeling by lysophospholipid acyltransferase 11 ensures embryonic radial glial cell integrity - part 2,Mus musculus,Non-human
+ST003749,Brain,brain; neuron; neurons,Full mwTab record,Phosphatidylinositol remodeling by lysophospholipid acyltransferase 11 ensures embryonic radial glial cell integrity - part 3,Mus musculus,Non-human
+ST003767,Brain,brain; hippocampus; microglia,Full mwTab record,N-acetylneuraminic Acid may play Links Secondary Neurodegeneration and Cognitive Impairment in Cortical Photothrombotic Stroke Mouse Model,Mus musculus,Non-human
+ST003769,Brain,brain; central nervous system,Full mwTab record,Characterization of brain‐derived extracellular vesicle lipids in Alzheimer's disease,Homo sapiens,Human
+ST003776,Brain,brain,Full mwTab record,Investigation of Hepatic Lipid Alterations Following Micro- and Nanoplastic-Ingestion,Mus musculus,Non-human
+ST003799,Brain,brain,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 2.,Dorea longicatena,Non-human
+ST003805,Brain,brain; cerebellum; hippocampus; neuron; neurons,Full mwTab record,"Epigenetic changes, neuronal dysregulation and behavioral abnormalities in Zmym2+/- mutant mice, a genetic animal model of schizophrenia and neurodevelopmental disorders",Mus musculus,Non-human
+ST003819,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of SLC31A1 knockout cells compared to intergenic sgRNA containing cells,Homo sapiens,Human
+ST003820,Brain,central nervous system,Full mwTab record,"Polar metabolite profiling of SLC31A1 knockout cells with or without rescue with over-expression of SLC31A1, and control intergenic cells",Homo sapiens,Human
+ST003821,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of BCS-treated SEM cells with or without rescue with copper (ii) chloride,Homo sapiens,Human
+ST003822,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of SLC31A1 knockout or control cells with or without rescue with over-expression of AOX,Homo sapiens,Human
+ST003823,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of BCS-treated SEM cells with or without genetic overexpression of AOX.,Homo sapiens,Human
+ST003824,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of BCS-treated SEM cells with or without pyruvate and uridine supplementation,Homo sapiens,Human
+ST003825,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of SLC31A1 knockout or control cells with or without pyruvate and uridine treatment,Homo sapiens,Human
+ST003826,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of TTM-treated SEM cells,Homo sapiens,Human
+ST003827,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of mouse cerebrospinal fluid (CSF) from control mice and mice with leukemia in the central nervous system (CNS),Mus musculus,Non-human
+ST003831,Brain,central nervous system,Full mwTab record,Folate profiling of human CSF from pediatric ALL patients,Homo sapiens,Human
+ST003832,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of BCS-treated SEM cells with or without rescue with copper (ii) chloride and 15N-amide-glutamine tracing,Homo sapiens,Human
+ST003837,Brain,neuron; neurons,Full mwTab record,Unsupervised Multi-Omics Analysis Reveals Diagnostic Opportunities and Unseen Interactions in Equine Pituitary Pars Intermedia Dysfunction,Equus caballus,Non-human
+ST003838,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of human CSF from pediatric ALL patients,Homo sapiens,Human
+ST003855,Brain,brain,Full mwTab record,Mammary gland metabolism and its relevance to the fetoplacental expression of cytokine signaling in Caveolin-1 null mice,Mus musculus,Non-human
+ST003867,Brain,astrocyte; astrocytes; neuron; neurons,Full mwTab record,Fatty-acid oxidation is a metabolic hallmark of human proliferative retinopathy,Homo sapiens,Human
+ST003868,Brain,brain; central nervous system,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003871,Brain,brain; central nervous system,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds - Study 2,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003873,Brain,brain; central nervous system,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds - Study 3,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003875,Brain,brain; central nervous system; neuron,Full mwTab record,Glia-derived secretory fatty acid binding protein Obp44a regulates lipid storage and efflux in the developing Drosophila brain,Drosophila melanogaster,Non-human
+ST003880,Brain,brain,Full mwTab record,Untargeted metabolome analysis of control and disease intervertebral disc tissue,Homo sapiens,Human
+ST003895,Brain,brain; central nervous system,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Brain,brain; central nervous system,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST003899,Brain,brain,Full mwTab record,Lipidome profiling of fly head tissues from wild-type and tty mutant flies (cohort 1),Drosophila melanogaster,Non-human
+ST003900,Brain,brain,Full mwTab record,Lipidome profiling of fly head tissues from wild-type and tty mutant flies (cohort 2),Drosophila melanogaster,Non-human
+ST003910,Brain,brain,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 3.,"Bifidobacterium longum, Clostridium sporogenes, Clostridium innocuum, Escherichia coli BL21(DE3), Streptococcus infantis, Streptococcus parasanguinis",Non-human
+ST003911,Brain,brain,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 4,"Eggerthella lenta, Fusobacterium nucleatum",Non-human
+ST003914,Brain,brain,Full mwTab record,G1P promotes pentose phosphate pathway in CD8+ memory T cells via glycogen-G6PD phase separation and compartmentalization,Mus musculus,Non-human
+ST003941,Brain,brain,Full mwTab record,Lipidomic analysis of Bacteroides thetaiotaomicron WT vs SPT KO (sphingolipid-deficient) outer membrane vesicles (OMVs) and whole cells.,Bacteroides thetaiotaomicron,Non-human
+ST003972,Brain,brain,Full mwTab record,Lipid cargo profiling of human brain-derived extracellular vesicles by APOE genotype in Alzheimer’s Disease,Homo sapiens,Human
+ST003998,Brain,neuron,Full mwTab record,Untargeted Metabolomics and In silico Screening of Sisymbrium officinale: Identification of Flavonoid Glycosides as Potential Anti-Inflammatory Agents,Sisymbrium officinale,Non-human
+ST004009,Brain,brain,Full mwTab record,Brain metabolic profile remains stable despite adipocyte ATGL deficiency during sepsis,Mus musculus,Non-human
+ST004031,Brain,brain,Full mwTab record,Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk,Mus musculus,Non-human
+ST004039,Brain,brain; neuron,Full mwTab record,Soma to neuron communication links stress adaptation to stress avoidance behavior,Caenorhabditis elegans,Non-human
+ST004051,Brain,brain,Full mwTab record,Synergistic action of specialized metabolites from divergent biosynthesis in human oral microbiome,Streptococcus mutans,Non-human
+ST004057,Brain,astrocyte; brain; microglia,Full mwTab record,Microglial and Non-Microglial Regulation of Lipid Metabolism in Alzheimer's Revealed by Genetic and Pharmacological Depletion,Homo sapiens; Mus musculus,Human
+ST004058,Brain,brain,Full mwTab record,Targeted Lipid and Metabolite Profiling in ATP13A2 knockout (KO) in HAP1 cells,Homo sapiens,Human
+ST004059,Brain,brain; hippocampus,Full mwTab record,Targeted Lipid and Metabolite Profiling in Brains of ATP13A2 Knockout Mice,Mus musculus,Non-human
+ST004070,Brain,brain; ependymal cell; ependymal cells; microglia,Full mwTab record,Metabolic perturbation in ependymal cells leads to local and distant neurodegeneration and cognitive decline - Study 1 of 3 (12-month Glut1KO against Ctrl),Mus musculus,Non-human
+ST004071,Brain,brain; ependymal cell; ependymal cells; microglia,Full mwTab record,Metabolic perturbation in ependymal cells leads to local and distant neurodegeneration and cognitive decline - Study 2 of 3 (12-month Glut1KO against Ctrl),Mus musculus,Non-human
+ST004072,Brain,brain; ependymal cell; ependymal cells; microglia,Full mwTab record,Metabolic perturbation in ependymal cells leads to local and distant neurodegeneration and cognitive decline - Study 3 of 3 (1-month Glut1KO against Ctrl),Mus musculus,Non-human
+ST004074,Brain,brain,Full mwTab record,Metabolite Pools in Adult Zebrafish Treated with Antimicrobials or Control,Danio rerio,Non-human
+ST004087,Brain,brain,Full mwTab record,Bioaccumulation and degradation of drugs in stool-derived communities,NA,Unknown
+ST004100,Brain,brain,Full mwTab record,Combined bacterial infection and radiation injury in the murine model: Consequences on metabolomics based biodosimetry (Serum analysis),Mus musculus,Non-human
+ST004101,Brain,brain,Full mwTab record,Combined bacterial infection and radiation injury in the murine model: Consequences on metabolomics based biodosimetry (Urine analysis),Mus musculus,Non-human
+ST004106,Brain,astrocyte; astrocytes; brain; hippocampus; neuron,Full mwTab record,Mitochondrial complex III-derived reactive oxygen species amplify immunometabolic changes in astrocytes and promote dementia pathology,Mus musculus,Non-human
+ST004112,Brain,brain,Full mwTab record,Nutrient competition predicts gut microbiome restructuring under drug perturbations,Bacteroides thetaiotaomicron,Non-human
+ST004116,Brain,brain,Full mwTab record,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 5),Mus musculus,Non-human
+ST004117,Brain,brain,Full mwTab record,Lipidomic profiling reveals age-dependent changes in complex plasma membrane lipids that regulate neural stem cell aging (Part 6),Mus musculus,Non-human
+ST004125,Brain,brain,Full mwTab record,"Metabolite profiling in the glycerol kinase (GK), GPD1 and GAPDH genes into the reconstituted ChREBPα-MLX HEK293T system alongside green fluorescent protein (GFP).",Homo sapiens,Human
+ST004126,Brain,brain,Full mwTab record,"Glyc3P, hexose phosphates, and pentose phosphates measurements in citrin deficiency.",Mus musculus,Non-human
+ST004131,Brain,microglia,Full mwTab record,Super-resolution imaging of peroxisomes in live cells and comparative lipidomics reveal metabolic dysfunction in adrenoleukodystrophy,Homo sapiens; Mus musculus,Human
+ST004162,Brain,brain,Full mwTab record,Targeted Lipid Profiling of Mouse Brains with GBA1 E326K Loss-of-Function,Mus musculus,Non-human
+ST004163,Brain,microglia,Full mwTab record,Targeted Lipid Profiling of HEK and iPSC derived iMG Cell Models with GBA1 Loss-of-Function,Homo sapiens,Human
+ST004164,Brain,astrocyte; astrocytes; brain,Full mwTab record,Equilibrative Nucleoside Transporter 2 Modulates Inosine Catabolism to Influence Astrocyte Metabolism and Reactivity,Mus musculus,Non-human
+ST004168,Brain,brain,Full mwTab record,Integrative brain omics approach highlights sn-1 lysophosphatidylethanolamine in Alzheimer's dementia,Homo sapiens,Human
+ST004198,Brain,brain,Full mwTab record,Deep Serum Multiomics Analysis Defines the Molecular Landscape and a Diagnostic Signature of Acute Ischemic Stroke,Homo sapiens,Human
+ST004205,Brain,brain; central nervous system; microglia; neuron,Full mwTab record,"Lipidomic/Metabolomic Characterization of GPR34 KO, WT, TREM2 KO, and GPR34/TREM2 dKO iPSC1-derived microglia",Homo sapiens,Human
+ST004206,Brain,brain; central nervous system; microglia,Full mwTab record,"Lipidomic Profiling of Sorted Microglia in GPR34-KO/APP-KI Mice Across 4, 8, 16, and 24 Months",Mus musculus,Non-human
+ST004223,Brain,astrocyte; brain; microglia,Full mwTab record,Sulfatide deficiency-induced astrogliosis and myelin lipid dyshomeostasis are independent of Trem2-mediated microglial activation,Mus musculus,Non-human
+ST004230,Brain,brain; microglia,Full mwTab record,Effect of ATV:4D9 on Microglial Metabolism and FDG levels in mKate-TREM2/APP mouse model,Mus musculus,Non-human
+ST004235,Brain,brain,Full mwTab record,PQ Inhalation Study Metabolomics,Mus musculus,Non-human
+ST004254,Brain,brain; neuron; neurons,Full mwTab record,Stroke recovery in torpor-like hypothermic and hypometabolic states,Mus musculus,Non-human
+ST004264,Brain,brain,Full mwTab record,Dynamic metabolic and molecular changes during seasonal shrinking in Sorex araneus,Sorex araneus,Non-human
+ST004267,Brain,brain,Full mwTab record,Histone deacetylase SIRT6 regulates tryptophan catabolism and prevents metabolite imbalance associated with neurodegeneration - Human cell lines,Homo sapiens,Human
+ST004268,Brain,brain,Full mwTab record,Histone deacetylase SIRT6 regulates tryptophan catabolism and prevents metabolite imbalance associated with neurodegeneration - Drosophila,Drosophila melanogaster,Non-human
+ST004279,Brain,brain,Full mwTab record,Metabolic aging in human pancreas,Homo sapiens,Human
+ST004281,Brain,brain,Full mwTab record,2DLC-MS-based lipidomics of alcohol-associated liver disease mouse liver and brain,Mus musculus,Non-human
+ST004287,Brain,brain; cerebellum; microglia,Full mwTab record,Lipidomic profiling of PILRAKO xMG in xenotransplant model after mouse microglia(mMg) depletion,Homo sapiens,Human
+ST004300,Brain,brain,Full mwTab record,Two-dimensional liquid chromatography-mass spectrometry (2DLC-MS) platform to conduct an in-depth lipidomic analysis of liver and brain tissues from fat-1 transgenic mice exposed to ethanol.,Mus musculus,Non-human
+ST004310,Brain,neuron; neurons,Full mwTab record,Neuronal expression of bromodomain proteins alter neuronal health and peripheral protein homeostasis to promote longevity,Caenorhabditis elegans,Non-human
+ST004317,Brain,brain,Full mwTab record,Human gut microbiota from fast-progressing ALS patients accelerates disease in mice and reprograms cecal metabolite profiles,Mus musculus,Non-human
+ST004318,Brain,brain,Full mwTab record,Metabolomic profiling of serum and stool reveals lipid and amino acid pathways associated with ALS progression rate and sex-specific differences,Homo sapiens,Human
+ST004323,Brain,brain,Full mwTab record,Human Hearts intrinsically increase cardiomyocyte mitosis following myocardial infarction,Homo sapiens,Human
+ST004338,Brain,brain; neuron,Full mwTab record,Quantification and visualisation of new myelin lipid synthesis using deuterium oxide and high resolution lipidomics,Mus musculus,Non-human
+ST004355,Brain,neuron; neurons,Full mwTab record,"Evaluation of the suitability of the SPEED sample preparation protocol for metabolomics in mammalian, and bacterial samples shows comparable performance with established metabolomics protocols",Homo sapiens,Human
+ST004369,Brain,brain,Full mwTab record,Medium chain triglycerides induce metabolic shifts in dogs with idiopathic epilepsy: a multi-omics approach - plasma metabolome,Canis lupus familiaris,Non-human
+ST004370,Brain,brain,Full mwTab record,Medium chain triglycerides induce metabolic shifts in dogs with idiopathic epilepsy: a multi-omics approach - fecal metabolome,Canis lupus familiaris,Non-human
+ST004371,Brain,astrocyte; astrocytes; brain,Full mwTab record,Mitochondrial dsRNA drives radial glia-like cell senescence and antiviral immunity in progressive Multiple Sclerosis,Homo sapiens,Human
+ST004385,Brain,brain; microglia,Full mwTab record,Inducible deletion of DGAT1 and 2 from microglia exacerbates neurodegeneration and endolysosomal lipid accumulation in male PS19 mice,Mus musculus,Non-human
+ST004387,Brain,brain,Full mwTab record,Investigation of PPP-induced changes in the gut of honeybee workers using targeted metabolomics for SCFA determination.,Apis mellifera,Non-human
+ST004389,Brain,neuron,Full mwTab record,Longitudinal Multi-omics Profiling Reveals Different Adaptation to Heat Stress in Genomically Divergent Lactating Sows,Sus scrofa domesticus,Non-human
+ST004390,Brain,brain; cerebellum; neuron; neurons,Full mwTab record,Polar metabolites profiling between Human Fragile X Syndrome (FXS) and typically developing (TD) human cortex.,Homo sapiens,Human
+ST004391,Brain,brain; cerebellum; neuron; neurons,Full mwTab record,Polar metabolites profiling between Human Fragile X Syndrome (FXS) and typically developing (TD) human cerebellum.,Homo sapiens,Human
+ST004392,Brain,brain; hippocampus; neuron; neurons,Full mwTab record,Polar metabolic differences in cortex and hippocampus of wild-type (WT) and Fmr1 KO mice.,Mus musculus,Non-human
+ST004393,Brain,brain; neuron; neurons,Full mwTab record,Polar metabolites profiling in Human Fragile X Syndrome (FXS) and typically developing (TD) human plasma.,Homo sapiens,Human
+ST004394,Brain,brain; neuron; neurons,Full mwTab record,Intracellular polar Metabolomics on Lymphoblastoid cell lines (LCL) between individuals with Fragile X Syndrome (FXS) and from typically developing (TD) male controls.,Homo sapiens,Human
+ST004395,Brain,brain; neuron; neurons,Full mwTab record,Extracellular polar Metabolomics on Lymphoblastoid cell lines (LCL) between individuals with Fragile X Syndrome (FXS) and from typically developing (TD) male controls.,Homo sapiens,Human
+ST004396,Brain,brain; neuron; neurons,Full mwTab record,More intracellular polar metabolomics on Lymphoblastoid cell lines (LCL) between individuals with Fragile X Syndrome (FXS) and from typically developing (TD) male controls. (Repeat on cell from more patients),Homo sapiens,Human
+ST004397,Brain,brain; neuron; neurons,Full mwTab record,"[¹³C₅,¹⁵N₂]-glutamine stable isotope tracing in TD, FXS2 (partial FMRP), and FXS1 (no FMRP) from Lymphoblastoid cell lines (LCL)",Homo sapiens,Human
+ST004398,Brain,brain; neuron; neurons,Full mwTab record,Polar metabolomics on neural progenitor cells (NPCs) generated using the dual SMAD inhibition method from Fragile X Syndrome (FXS) and typically developing (TD) induced pluripotent stem cells (iPSCs).,Homo sapiens,Human
+ST004399,Brain,brain; neuron; neurons,Full mwTab record,Intracellular polar metabolomics on neural progenitor cells (NPCs) generated using dual SMAD inhibition method from Fragile X Syndrome (FXS) and CRISPR edited isogenic rescue induced pluripotent stem cells (iPSCs).,Homo sapiens,Human
+ST004400,Brain,brain; neuron; neurons,Full mwTab record,Extracellular polar metabolomics on media neural progenitor cells (NPCs) generated using dual SMAD inhibition method from FXS and CRISPR edited isogenic rescue induced pluripotent stem cells (iPSCs),Homo sapiens,Human
+ST004401,Brain,brain; neuron; neurons,Full mwTab record,Polar metabolomics on extracellular media of induced pluripotent stem cells (iPSC) derived forebrain excitatory neurons generated from a FXS and CRISPR edited isogenic control.,Homo sapiens,Human
+ST004402,Brain,brain; neuron; neurons,Full mwTab record,Polar metabolomics on intracellular media of induced pluripotent stem cells (iPSC) derived forebrain excitatory neurons generated from a FXS and CRISPR edited isogenic control.,Homo sapiens,Human
+ST004403,Brain,brain; neuron; neurons,Full mwTab record,Polar metabolomics on cell pellets and extracellular media of 4-week iPSC derived forebrain excitatory neurons generated from a FXS and CRISPR edited isogenic control.,Homo sapiens,Human
+ST004404,Brain,brain; neuron; neurons,Full mwTab record,"L-Glutamine-13C5,15N2 stable isotope tracing on cell and media of 4-week iPSC derived forebrain excitatory neurons generated from a FXS and CRISPR edited isogenic control.",Homo sapiens,Human
+ST004408,Brain,brain,Full mwTab record,Investigation of PPP induced changes in the gut of honeybee workers using targeted metabolomics for amino acid and biogenic amine determination.,Apis mellifera,Non-human
+ST004416,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of BCS-treated SEM cells with or without inosine and uridine supplementation,Homo sapiens,Human
+ST004417,Brain,central nervous system,Full mwTab record,"Polar metabolite profiling of NALM6, REH, or MOLT16 cells treated with BCS or copper chloride.",Homo sapiens,Human
+ST004418,Brain,central nervous system,Full mwTab record,"Polar metabolite profiling of BCS-treated NALM6, REH or MOLT16 cells with or without rescue with copper (II) chloride and 15N-amide-glutamine tracing",Homo sapiens,Human
+ST004421,Brain,microglia,Full mwTab record,Comparative lipidomics of iPSC-derived microglia protocols reveal lipid droplet and immune differences mediated by media composition,Homo sapiens,Human
+ST004428,Brain,brain,Full mwTab record,Investigation of PPP-induced changes in the brain of honeybee workers using targeted metabolomics for amino acid and biogenic amine determination.,Apis mellifera,Non-human
+ST004432,Brain,astrocyte; brain; cerebral cortex; neuron; neurons,Full mwTab record,Metabolomic profiling of NMNAT2–SARM1 pathway modulation in mouse cortical neurodegeneration,Mus musculus,Non-human
+ST004435,Brain,brain,Full mwTab record,Impact of NNAT deletion on lipidomics analysis of adipose tissues from control and NNAT KO mice.,Mus musculus,Non-human
+ST004438,Brain,brain,Full mwTab record,Quantitative LC-MS analysis of NAD pathway metabolites in mouse plasma,Mus musculus,Non-human
+ST004439,Brain,brain,Full mwTab record,Quantitative LC-MS analysis of NAR in mouse plasma,Mus musculus,Non-human
+ST004443,Brain,brain,Full mwTab record,Profiling the small intestinal microbiota in vitro using 4 donors,Human gut microbiome,Human
+ST004451,Brain,astrocyte; brain; cerebral cortex; neuron; neurons,Full mwTab record,Lipidomics profiling of NMNAT2–SARM1 pathway modulation in mouse cortical neurodegeneration,Mus musculus,Non-human
+ST004452,Brain,brain,Full mwTab record,Impact on NNAT deletion on untargeted metabolomics analysis of adipose tissues,Mus musculus,Non-human
+ST004463,Brain,central nervous system,Full mwTab record,"Polar metabolite profiling of SEM or NALM6 cells treated with BCS, 6-MP, MTX, ADDA 5, or a combination, with concurrent 15N-amide-glutamine tracing",Homo sapiens,Human
+ST004464,Brain,central nervous system,Full mwTab record,Polar metabolite profiling of SEM-luciferase cells purified from the skulls and spleens of mice on copper replete diet (CuR+vehicle) or copper depleted diet with zinc acetate drinking water (CuD+ZnAc) and pulsed with 3-13C serine tracer.,Mus musculus,Non-human
+ST004468,Brain,central nervous system,Full mwTab record,"Polar metabolite profiling of SEM or NALM6 cells treated with BCS, 6-MP, MTX, ADDA 5, or a combination.",Homo sapiens,Human
+ST004535,Brain,brain,Full mwTab record,Extracellular and Intracellular DCA derivatives level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004539,Brain,brain,Full mwTab record,Extracellular short-chain fatty acid level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004548,Brain,brain,Full mwTab record,Extracellular amino acid level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004552,Brain,brain,Full mwTab record,Analysis Of Polar Metabolites By IC and HILIC-HRMS,Mus musculus,Non-human
+ST004560,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Heart),Mus musculus,Non-human
+ST004561,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Brain),Mus musculus,Non-human
+ST004562,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Intestine),Mus musculus,Non-human
+ST004564,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Liver),Mus musculus,Non-human
+ST004565,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Kidney),Mus musculus,Non-human
+ST004566,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Lung),Mus musculus,Non-human
+ST004567,Brain,brain,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Serum),Mus musculus,Non-human
+ST004597,Brain,brain; hippocampus,Full mwTab record,Muribaculum-Driven Imbalance of Tryptophan/Kynurenine Metabolism in ASD-Like Behaviors of Offspring Induced by Maternal Triclosan Exposure in Mice,Mus musculus,Non-human
+ST004603,Brain,brain; cerebellum; hippocampus,Full mwTab record,The effects of chemotherapy on brain regions: implications for chemobrain revealed through metabolomic profiling,Rattus norvegicus,Non-human
+ST004605,Brain,brain; cerebral cortex,Full mwTab record,Metabolic Alterations Associated with the Neuroprotective Effect of Edaravone against Heat Stress in the Cerebral Cortex,Rattus norvegicus,Non-human
+ST004610,Brain,brain; hippocampus,Full mwTab record,Untargeted metabolomics reveal Edaravone’s protective modulation of heat-stress-induced brain metabolic disturbances in hippocampus,Rattus norvegicus,Non-human
+ST004616,Brain,neuron,Full mwTab record,Lineage-tailored Extracellular Vesicles from Human Retinal Ganglion-like cells drive Metabolic Reprogramming and Bioenergetic Recovery in Preclinical Glaucomatous Degeneration,Homo sapiens,Human
+ST004620,Brain,brain; cerebellum,Full mwTab record,Untargeted metabolomics reveal Edaravone’s protective modulation of heat-stress-induced brain metabolic disturbances in cerebellum,Rattus norvegicus,Non-human
+ST004632,Brain,brain,Full mwTab record,Effects of Short-Term 5-MeO-DiPT Exposure on the Brain Metabolome of Zebrafish (Danio rerio),Danio rerio,Non-human
+ST004658,Brain,brain; neuron; neurons,Full mwTab record,Lipidomics analyses in human iPSC-derived neural progenitor cells to study the impact of azoles on membrane lipid metabolism in Leigh syndrome,Homo sapiens,Human
+ST004660,Brain,astrocyte; astrocytes,Full mwTab record,Parallel Stable Isotope Tracing of 30 Nitrogen Tracers in NHA and BT054 Cells,Homo sapiens,Human
+ST004667,Brain,astrocyte; astrocytes; brain,Full mwTab record,Metabolomics analysis of human primary astrocytes treated with astrocyte-derived exosomes from patients with or without history of COVID-19 and brain injury.,Homo sapiens,Human
+ST004681,Brain,brain; microglia,Full mwTab record,Lipidomic/metabolomic profiling of microglia from WT and Grn KO mouse brain sorted by lipofuscin content,Mus musculus,Non-human
+ST004711,Brain,brain; hippocampus; microglia,Full mwTab record,Study on the Mechanism of Schisanhenol Targeting Lipid Metabolism to Exert Antidepressant Effects,Mus musculus,Non-human
+ST004722,Brain,brain; central nervous system,Full mwTab record,Untargeted LC-MS Metabolomics of Cerebrospinal Fluid Reveals Brain Metabolic Dysregulation Following Early-Life SIV Infection,Macaca mulatta,Non-human
+ST004730,Brain,brain,Full mwTab record,Ketogenic diet as a metabolic vehicle enhancing the therapeutic efficacy of mebendazole and devimistat in syngeneic juvenile high-grade gliomas,Mus musculus,Non-human
+ST004751,Brain,central nervous system,Full mwTab record,Kurarinone Ameliorates Experimental Autoimmune Encephalomyelitis by Modulating Gut Microbiota-Indole-3-Acetaldehyde-Aryl Hydrocarbon Receptor Axis in Mice,Mus musculus,Non-human
+ST004757,Brain,brain,Full mwTab record,Varicocele induces dysbiosis in the epididymis and impairs sperm motility via polyamine synthesis,Homo sapiens,Human
+ST004763,Brain,brain; neuron; neurons,Full mwTab record,APOE is a presynaptic protein that accumulates with age and modulates neurotransmitter release - Part 1,Mus musculus,Non-human
+ST004775,Brain,brain; neuron; neurons,Full mwTab record,APOE is a presynaptic protein that accumulates with age and modulates neurotransmitter release - Part 2,Mus musculus,Non-human
+ST004776,Brain,brain,Full mwTab record,Commensal-derived acetylcholine enhances mucosal immune education,Mus musculus,Non-human
+ST004781,Brain,brain; neuron,Full mwTab record,Amino Acids in Mapping neuro-vascular unit communications reveals distinct angiogenic programs across developing brain regions,Mus musculus,Non-human
+ST004782,Brain,brain; microglia; neuron,Full mwTab record,Aging Drives Region-Specific Metabolic Changes in Gut Muscularis Macrophages,Mus musculus,Non-human
+ST004821,Brain,astrocyte; astrocytes,Full mwTab record,"Metabolic, epigenetic and transcriptomic changes in early postnatal 16p11.2-deficient murine astrocytes.",Mus musculus,Non-human
+ST004871,Brain,astrocyte; brain; microglia; neuron; neurons,Full mwTab record,Chronic inflammation in Huntington disease in brain,Mus musculus,Non-human
+ST004928,Brain,brain,Full mwTab record,To investigate the role of neuropeptide galanin(GAL) in early ferroptosis associated lipid remodeling.,Mus musculus,Non-human
+ST004942,Brain,brain; neuron; neurons,Full mwTab record,Peroxisomal import is circadian in glia and regulates sleep and lipid metabolism,Drosophila melanogaster,Non-human
+ST004943,Brain,astrocyte; astrocytes; brain; neuron,Full mwTab record,Modeling the acutely injured brain environment in vitro. GC-MS Metabolomics Analysis,Mus musculus,Non-human
+ST004945,Brain,brain,Full mwTab record,Discovery of Serum Biomarkers for Early Detection of Rabies Virus Infection Using Global Metabolic Profiling,Mus musculus,Non-human
+ST004954,Brain,brain,Full mwTab record,The Lipidome of iPSC-Derived Retinal Organoids Partially Resembles that of the Human Retina,Homo sapiens,Human
+ST004955,Brain,brain,Full mwTab record,The Lipidome of iPSC-Derived RPE Partially Resembles that of the Human RPE,Homo sapiens,Human
+ST004960,Brain,neuron; neurons,Full mwTab record,Integrative structural analysis of the human endosomal Na⁺/H⁺ exchanger NHE6 reveals a lipid-associated intracellular gate and a disordered C-terminus,Homo sapiens,Human
+ST004962,Brain,neuron,Full mwTab record,Unified Evaluation of Geographic Origin and Quality of Ophiocordyceps sinensis via Untargeted Polar Metabolomics and Lipidomics: A UPLC-HRMS-Based Multi-Omics Study,Ophiocordyceps sinensis,Non-human
+ST005010,Brain,brain,Full mwTab record,Gut microbiota and metabolites are linked to disease progression in multiple sclerosis - Feces,Homo sapiens,Human
+ST005011,Brain,brain,Full mwTab record,Gut microbiota and metabolites are linked to disease progression in multiple sclerosis - Serum,Homo sapiens,Human
+ST005028,Brain,brain,Full mwTab record,Association of propionate with disease activity in multiple sclerosis in plasma (UCSF),Homo sapiens,Human
+ST005029,Brain,brain,Full mwTab record,Association of propionate with disease activity in multiple sclerosis in fecal samples,Homo sapiens,Human
+ST005030,Brain,brain,Full mwTab record,Association of propionate with disease activity in multiple sclerosis in plasma (non-UCSF),Homo sapiens,Human
+ST005031,Brain,brain,Full mwTab record,Replicate of propionate association with disease activity in multiple sclerosis using serum (UCSF),Homo sapiens,Human
+ST005061,Brain,brain,Full mwTab record,Comamonas aquatica diet inhibits TIR-1/SARM1 induced axon degeneration by providing vitamin B12,Caenorhabditis elegans,Non-human
+ST005072,Brain,neuron; neurons,Full mwTab record,Evaluation of the suitability of the SPEED sample preparation protocol for metabolomics in iPSCs and Neurons identified coordinated dysregulation of metabolites and proteins in key neuronal differentiation pathways.,Homo sapiens,Human
+ST005074,Brain,brain; central nervous system; oligodendrocyte; oligodendrocytes,Full mwTab record,Quantification of longitudinal CNS cholesterol loss during myelin damage and repair using CNS Cholesterol and Cholesterol Esters,Mus musculus,Non-human
+ST005087,Brain,astrocyte; astrocytes; brain; neuron; neurons,Full mwTab record,Metabolomics analysis of TS516 and NHA Donor #1 cells in nitrogen metabolism profiling platform,Homo sapiens,Human
+ST005089,Brain,brain; neuron; neurons,Full mwTab record,Lipidomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005093,Brain,brain; neuron; neurons,Full mwTab record,Metabolomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005095,Brain,neuron,Full mwTab record,Metabolomic Profiling Reveals Selenium Nanoparticle-Mediated Metabolic Reprogramming During Cadmium Stress Alleviation in Rice Leaves,Rice (Oryza sativa),Non-human
+ST005115,Brain,brain,Full mwTab record,Metabolomic Profiling of Amlodipine-Treated U87 and U373 Glioblastoma Cells,Homo sapiens,Human
+ST005117,Brain,central nervous system,Full mwTab record,Lipidomics dataset of optic nerve axon regeneration in male C57BL/6J Mus musculus with myeloid specific HDAC3 gene knockout,Mus musculus,Non-human
+ST005118,Brain,central nervous system,Full mwTab record,Metabolomics dataset of optic nerve axon regeneration in male C57BL/6J Mus musculus with myeloid specific HDAC3 gene knockout,Mus musculus,Non-human
+ST005135,Brain,neuron,Full mwTab record,Study on the Synthesis of Nano selenium from Chlorella and Its mechanism of Alleviating Cadmium Stress in lettuce,Lactuca sativa L.,Non-human
+ST005157,Brain,central nervous system,Full mwTab record,Lipidomics Dataset from the Proximal and Distal Murine Optic Nerve Following Optic Nerve Crush and Intravitreal Delivery of Zymosan,Mus musculus,Non-human
+ST005158,Brain,central nervous system,Full mwTab record,Lipidomics Dataset from the Murine Retina Following Optic Nerve Crush and Intravitreal Delivery of Zymosan,Mus musculus,Non-human
+ST005165,Brain,brain; neuron; neurons,Full mwTab record,Gut Microbiome–Dependent Metabolic Remodeling and Its Impact on α-Synuclein Phenotype in Caenorhabditis elegans,Caenorhabditis elegans,Non-human
+ST005166,Brain,brain; microglia; neuron,Full mwTab record,Chronic NLRP3 inflammasome activation drives neutrophil brain infiltration and interactions with microglia,Mus musculus,Non-human
+ST005174,Brain,brain,Full mwTab record,Untargeted metabolomics of orthotopic JHH-DIPG-1 and SU-DIPG-17 xenografts of diffuse intrinsic pontine glioma cells versus normal brainstem,Mus musculus,Non-human
+ST005175,Brain,brain,Full mwTab record,"[15N]serine and [15N4]hypoxanthine tracing in JHH-DIPG-1, SU-DIPG-13 and normal neural stem cells into purines and one carbon metabolites",Homo sapiens,Human
+ST005176,Brain,brain,Full mwTab record,"Six-hour [13C6]glucose tracing into purines in DIPG-13, DIPG-17 and neural stem cells",Homo sapiens,Human
+ST005177,Brain,brain,Full mwTab record,[15N]serine and [15N4]hypoxanthine tracing in isogenic neural stem-cell models,Homo sapiens,Human
+ST005178,Brain,brain,Full mwTab record,[15N4]hypoxanthine tracing after ATIC knockdown in JHH-DIPG-1 and neural stem cells,Homo sapiens,Human
+ST005179,Brain,brain,Full mwTab record,Untargeted metabolomics of in utero electroporation (IUE)-derived mouse DIPG cells versus mouse brainstem neural stem cells,Mus musculus,Non-human
+ST005180,Brain,brain,Full mwTab record,Murine in vivo [13C6]glucose tracing in orthotopic DIPG-13 tumors and normal brainstem,Mus musculus,Non-human
+ST005183,Brain,brain,Full mwTab record,Endpoint [13C6]glucose-tracing metabolomics of inducible ATIC-knockout and control DIPG tumors,Mus musculus,Non-human
+ST005204,Brain,neuron; neurons,Full mwTab record,Untargeted LC‑MS/MS metabolomic profiling of flow‑sorted spiral ganglion neurons (SGNs),Rattus norvegicus,Non-human
+ST005224,Brain,neuron; neurons,Full mwTab record,Reversed-phase LC–MS detection of phenolic glycolipids in lungs of guinea pigs infected with Mycobacterium tuberculosis HN878 demonstrates in vivo accumulation at neuron-activating concentrations,Cavia porcellus,Non-human
+ST005256,Brain,brain,Full mwTab record,Fine-Tuning Eat-me Signal by Phosphatidylserine Unsaturation Safeguards Murine Erythroid Differentiation,"Mus musculus, Homo sapiens",Human
+ST005274,Brain,brain; microglia,Full mwTab record,Impact of PV2SA01 on the serum metabolome in a mouse model of ALS,Mus musculus,Non-human
+ST005275,Brain,brain,Full mwTab record,Impact of PV2SA01 on the cecal metabolome in a mouse model of ALS,Mus musculus,Non-human
+ST005280,Brain,astrocyte; astrocytes; brain; cerebellum; hippocampus; microglia; neuron; neurons,Full mwTab record,"Study part 1 of 6: Metabolite and lipid profiling of cultured astrocytes from Akap11+/+, Akap11+/-, and Akap11-/- mice",Mus musculus,Non-human
+ST005281,Brain,astrocyte; astrocytes; brain; cerebellum; hippocampus; microglia; neuron; neurons,Full mwTab record,"Study part 2 of 6: Cholesterol ester profiling of cultured astrocytes from Akap11+/+, Akap11+/-, and Akap11-/- mice",Mus musculus,Non-human
+ST005282,Brain,astrocyte; astrocytes; brain; cerebellum; neuron; neurons,Full mwTab record,Study part 3 of 6: Akap11 deficiency causes sustained lipid accumulation and metabolic reprogramming in the brain - 1 month old mice,Mus musculus,Non-human
+ST005283,Brain,astrocyte; astrocytes; brain; cerebellum; neuron; neurons,Full mwTab record,Study part 4 of 6: Akap11 deficiency causes sustained lipid accumulation and metabolic reprogramming in the brain - 3 month old mice,Mus musculus,Non-human
+ST005284,Brain,astrocyte; astrocytes; brain; cerebellum; neuron; neurons,Full mwTab record,Study part 5 of 6: 2-Hydroxypropyl-β-cyclodextrin (HpβCD) elicits partial pharmacological clearance of lipid accumulation in Akap11-/- brains,Mus musculus,Non-human
+ST005285,Brain,astrocyte; astrocytes; brain; neuron; neurons,Full mwTab record,Study part 6 of 6: Lithium treatment exacerbates the accumulation of lipids in Akap11 mutants,Mus musculus,Non-human
+ST005287,Brain,brain,Full mwTab record,Molecular Remodeling and Glomerular Preservation Following Semaglutide and Retatrutide in Adolescent Mice,Mus musculus,Non-human
+ST005289,Brain,brain,Full mwTab record,Metabolomic Profiling of U87 and A172 Glioblastoma Cells Treated with EGFR inhibitor Erlotinib and Temozolomide,Homo sapiens,Human
+ST005293,Brain,brain,Full mwTab record,Kinetic Lipidomics: Quantifying in vivo changes in lipid metabolism deuterium labeling,Mus musculus,Non-human
+ST005309,Brain,brain,Full mwTab record,Fecal metabolomic alterations associated with chronic restraint stress and acute alcohol exposure in mice,Mus musculus,Non-human
+ST005310,Brain,brain,Full mwTab record,Cecal metabolomic responses to live and pasteurized Akkermansia muciniphila intervention in mice exposed to chronic restraint stress and acute alcohol,Mus musculus,Non-human
+ST005323,Brain,central nervous system,Full mwTab record,Polar metabolome of activated mouse CD8+ T cells over a 7-day time course in 0 nM versus 2000 nM folic acid (HILIC LC-MS),Mus musculus,Non-human
+ST005324,Brain,central nervous system,Full mwTab record,Folate availability and glutamine-amide-15N incorporation into purine/pyrimidine nucleotides during CD8 T cell restimulation (HILIC LC-MS),Mus musculus,Non-human
+ST005325,Brain,central nervous system,Full mwTab record,Folate availability and nucleotide-precursor (inosine/uridine) rescue in CD8 T cell secondary activation (HILIC LC-MS),Mus musculus,Non-human
+ST005333,Brain,brain; microglia,Full mwTab record,Lipidomic Profiling of DBI Inhibition in Experimental Models of Chronic Epilepsy and Glioblastoma,Mus musculus,Non-human
+ST005345,Brain,brain,Full mwTab record,Mechanisms underlying the regulation of brain tissue in Pelophylax nigromaculatus under heat stress and the metabolic recovery after heat stress,Frog (Pelophylax nigromaculatus),Non-human
+ST005445,Brain,brain,Full mwTab record,"Targeted LC–MS profiling of brain from controls mice and mice at 1, 7, 14, and 30 days post-injury.",Mus musculus,Non-human

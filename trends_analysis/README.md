@@ -10,15 +10,15 @@ This directory contains code, figures, and supplementary material for analyzing 
 ├── code/
 │   ├── *.R                                       # one script per figure panel
 │   └── files_used_in_code/                       # lookup tables and other files used by the scripts
-│       ├── geo_tissue_summaries/                 # GEO search results for each tissue
-│       └── tissue_repository_database/           # study lists for each tissue in the other repositories
+│       ├── Geo Sum/                              # GEO search results for each tissue
+│       └── Tissue_Repository_Database/           # study lists for each tissue in the other repositories
 ├── figures/                                      # figures for the paper (.ai, .pdf, .png)
 └── supplementary/                                # supplementary figures and tables for the paper
 ```
 
 ## Input data
 
-Most scripts read the spreadsheets from the top level of this directory. All scripts set the working directory to `~/Desktop/placenta_db`, so change the `setwd()` line at the top of each script (under the comment "Change to the folder containing the data files") to match your local path.
+Most scripts read the spreadsheets from the top level of this directory. Each script sets the working directory with a `setwd()` line at the top (under the comment "Change to the folder containing the data files"). Change it to the location of this `trends_analysis` folder on your computer.
 
 * *geo_completed_sheet.xlsx* (GEO entries, "Answers" sheet; last downloaded 11-04-2026)
 * *Final_repository_metadata_combined_dbs.xlsx* (entries from the other repositories, one sheet per repository; last downloaded 11-06-2026)
@@ -32,7 +32,7 @@ The `code/` directory contains one R script per figure (or set of related figure
 
 | Script | Paper figure or table | What it makes | Main outputs |
 |---|---|---|---|
-| `placenta_vs_other_tissues.R` | Figure 1A, supplementary figures | Stacked bar charts of human and non-human studies for placenta compared to other vital organs and reproductive tissues: GEO (main figure) and dbGaP, PRIDE, MassIVE, Metabolomics Workbench, and MetaboLights (supplementary) | `figures/geo_tissue_comparison_raw`, `supplementary/<repository>_tissue_comparison_raw` |
+| `placenta_vs_other_tissues.R` | Figure 1A, Supplementary Figure 2 | Stacked bar charts of human and non-human studies for placenta compared to other vital organs and reproductive tissues: GEO (main figure) and dbGaP, PRIDE, MassIVE, Metabolomics Workbench, and MetaboLights (supplementary) | `figures/geo_tissue_comparison_raw`, `supplementary/<repository>_tissue_comparison_raw` |
 | `summary_repositories_pie.R` | Figure 1B | Pie-donut chart of studies by repository, with molecule type in the outer ring | `figures/placenta_omics_database_pie_donut_raw` |
 | `studies_by_year.R` | Figure 2 | Bar chart of placenta-related entries by year and repository (A), and of reported placenta samples by year with the average sample size per study (B) | `figures/placenta_omics_studies_by_repo_raw`, `figures/placenta_geo_samples_raw` |
 | `genomic_assays_over_time.R` | Figure 3, Supplementary Tables 1 and 2 | Datasets per year for each molecular category, split by assay type (A), and cumulative datasets over time (B) | `figures/placenta_omics_assays_by_year_raw`, `figures/placenta_omics_assays_cumulative_raw`, `supplementary/placenta_omics_assay_counts.xlsx`, `supplementary/placenta_omics_assay_counts_repositories.xlsx` |
@@ -55,8 +55,8 @@ The `code/files_used_in_code/` directory contains files that are only used by th
 * **Lookup tables for manual labeling.** A script writes a table of unique values to be labeled by hand, and then reads back the `_filled` version: *combined_assay_lookup_to_label(_filled).xlsx* and *assay_entry_lookup_to_label(_filled).xlsx* (assay types) and *org_lookup_nonGEO(_filled).xlsx* (organizations).
 * **Cleaned data.** *data_organism.xlsx* (standardized organism names for each entry) and *org_coords.xlsx* (coordinates for each organization, used for the map).
 * **Pregnancy complications.** *complication_categories.csv* is the list of complication terms exported for manual categorizing, and *complication_categories_human_nothuman.csv* is the categorized version read by `pregnancy_complications.R`.
-* **geo_tissue_summaries/** contains the GEO summary text file for each tissue (GEO searches last downloaded 07-30-2026). The search terms are in the header of `placenta_vs_other_tissues.R`.
-* **tissue_repository_database/** contains the cleaned list of studies for each tissue in dbGaP, PRIDE, MassIVE, Metabolomics Workbench, and MetaboLights (searches last downloaded 11-24-2026), used for the supplementary tissue comparison figures.
+* **Geo Sum/** contains the GEO summary text file for each tissue (GEO searches last downloaded 07-30-2026). The search terms are in the header of `placenta_vs_other_tissues.R`.
+* **Tissue_Repository_Database/** contains the cleaned list of studies for each tissue in dbGaP (*DbGap*), PRIDE (*PRIDE_Rebuilt*), MassIVE (*MassIVE_Cleaned_Results*), Metabolomics Workbench, and MetaboLights (searches last downloaded 11-24-2026), used for Supplementary Figure 2. Only the files read by `placenta_vs_other_tissues.R` are included.
 
 ## Figures
 
@@ -75,8 +75,8 @@ The `supplementary/` directory contains the supplementary figures and tables for
 
 **Supplementary figures**
 
+* *Supplementary Figure 2* (.ai, .pdf, .png) compares the number of human and non-human studies for placenta and other tissues in PRIDE, Metabolomics Workbench, MassIVE, dbGaP, and MetaboLights. It was assembled in Illustrator from the raw plots *\<repository\>_tissue_comparison_raw* (.pdf, .png), which are made by `placenta_vs_other_tissues.R`.
 * *Supplementary Figure 3* (.ai, .pdf, .png) is the completeness summary for the non-GEO repositories: the information available in each repository, and the information assessed using AI. It was assembled in Illustrator from the raw plots *repositories_bar_summary_raw* and *ai_repositories_bar_summary_raw* (.pdf, .png), which are made by `summary_geo_ai_bar.R`.
-* The raw plots of human and non-human studies by tissue for dbGaP, PRIDE, MassIVE, Metabolomics Workbench, and MetaboLights (*\<repository\>_tissue_comparison_raw*, .pdf, .png) are made by `placenta_vs_other_tissues.R`.
 
 **Supplementary tables** (.xlsx)
 

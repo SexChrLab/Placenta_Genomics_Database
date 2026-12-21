@@ -1,0 +1,43 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000322,Uterus,uterus,Full mwTab record,"Progesterone level effects on primary metabolites in uterus, blood, and ovaries (Part 1:Plasma)",Bos taurus,Non-human
+ST000323,Uterus,uterine; uterus,Full mwTab record; Sample source,"Progesterone level effects on primary metabolites in uterus, blood, and ovaries (Part 2:Uterine flush)",Bos taurus,Non-human
+ST000324,Uterus,uterus,Full mwTab record,"Progesterone level effects on primary metabolites in uterus, blood, and ovaries (Part 3:Ovaries)",Bos taurus,Non-human
+ST000335,Uterus,uterine; uterus,Full mwTab record; Sample source,Metabolomics of bovine uterine fluid at the onset of conceptus elongation,Bos taurus,Non-human
+ST000405,Uterus,uterus,Full mwTab record,Metabolomic Profiling in Early Pregnancy using Pre-Diagnostic Sera from Women Who Developed Placental Abruption,Homo sapiens,Human
+ST000571,Uterus,uterine; uterus,Full mwTab record; Sample source,Metabolomics of uterine fluid of the cow,Bos taurus,Non-human
+ST000613,Uterus,uterine,Full mwTab record,Human TM Sphingolipid Analysis (part II),Homo sapiens,Human
+ST000686,Uterus,uterine,Full mwTab record,Lipodomics and Gestational bisphenol A (BPA) exposure,Ovis aries,Non-human
+ST000749,Uterus,uterine,Full mwTab record,Rat amniotic fluid metabolomics,Rattus norvegicus,Non-human
+ST000750,Uterus,uterine,Full mwTab record,Rat amniotic fluid metabolomics (part II),Rattus norvegicus,Non-human
+ST000872,Uterus,uterine,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease",Ovis aries,Non-human
+ST000873,Uterus,uterine,Full mwTab record,"Maternal Hypoxemia and oxidative stress in the fetus, newborn, and adult. exercise training for peripheral artery disease (part II)",Ovis aries,Non-human
+ST001113,Uterus,endometrium,Full mwTab record,Exposure to Oral Contraceptives Alters Human Endometrial Stem Cells Culture Media Metabolomics,Homo sapiens,Human
+ST001114,Uterus,uterine,Full mwTab record,Metabolomics profile of umbilical cord blood is associated with maternal pre-pregnant obesity in a perspective multi-ethnic cohort displaying health disparities,Homo sapiens,Human
+ST001142,Uterus,endometrium,Full mwTab record,Cancer Cell Line Encyclopedia Metabolomics,Homo sapiens,Human
+ST001172,Uterus,uterine,Full mwTab record,Deep Metabolomics of a High-Grade Serous Ovarian Cancer Triple Knockout Mouse Model.,Mus musculus,Non-human
+ST001245,Uterus,uterine,Full mwTab record,Luteal lipids regulate progesterone production and may modulate immune cell function during the estrous cycle and pregnancy,Bos taurus,Non-human
+ST001448,Uterus,uterine,Full mwTab record,Maternal Hypercortisolemia alters placental metabolism: NMR metabolomics,Ovis aries,Non-human
+ST002043,Uterus,uterine,Full mwTab record,Maternal Hypoxemia and Oxidative Stress,Ovis aries,Non-human
+ST002083,Uterus,uterus,Full mwTab record,Time-Resolved Metabolomics of a Mouse Model of High-Grade Serous Ovarian Cancer (MSI),Mus musculus,Non-human
+ST002205,Uterus,uterus,Full mwTab record,Effect of Hira loss in the metabolic landscape of Fh1-deficient cells,Mus musculus,Non-human
+ST002218,Uterus,uterus,Full mwTab record,Effect of Hira loss in the metabolic landscape of Fh1-deficient cells Part 2,Mus musculus,Non-human
+ST002254,Uterus,uterine,Full mwTab record,Maternal obesity alters offspring liver and skeletal muscle metabolism in early post-puberty despite maintaining a normal post-weaning dietary lifestyle,Papio hamadryas,Non-human
+ST002299,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (Healthy Start Cohort)-Part 1,Homo sapiens,Human
+ST002300,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (Healthy Start Cohort)-Part 2,Homo sapiens,Human
+ST002336,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (Project Viva),Homo sapiens,Human
+ST002351,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (Atlanta ECHO Cohort),Homo sapiens,Human
+ST002439,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (PETALS Cohort),Homo sapiens,Human
+ST002443,Uterus,uterine,Full mwTab record,Characterizing the intrauterine environment via untargeted metabolomics profiling of maternal blood collected during pregnancy (ARCH Cohort),Homo sapiens,Human
+ST002521,Uterus,uterine,Full mwTab record,Wide-Coverage Serum Metabolomic Profiling Reveals a Comprehensive Lipidome Signature of Ovarian Cancer.,Homo sapiens,Human
+ST002994,Uterus,uterine; uterus,Full mwTab record; Sample source,Integrating uterine metabolome and microbiome data to advance the understanding of metritis development in dairy cows,Bos taurus,Non-human
+ST003048,Uterus,endometrium; uterine,Full mwTab record,Identification and validation of serum metabolite biomarkers for endometrial cancer diagnosis,Homo sapiens,Human
+ST003125,Uterus,uterine; uterus,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Fetal liver,Mus musculus,Non-human
+ST003129,Uterus,uterine; uterus,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal liver,Mus musculus,Non-human
+ST003130,Uterus,uterine; uterus,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal blood,Mus musculus,Non-human
+ST003817,Uterus,uterine,Full mwTab record,Irisin promotes bone tissue repair and intestinal protection in osteoporotic mice,Mus musculus,Non-human
+ST003984,Uterus,uterine,Full mwTab record,Metabolome analysis as a potential source of endometriosis biomarkers with the use of multiomics approach in its diagnosis,Homo sapiens,Human
+ST004047,Uterus,uterine,Full mwTab record,Artificial intelligence platform for endometrial cancer risk stratification using clinical and molecular multi-omics data,Homo sapiens,Human
+ST004654,Uterus,uterine; uterus,Full mwTab record,Metabolite changes in equine amniotic fluid associated with experimentally induced ascending placentitis,Equus caballus,Non-human
+ST005089,Uterus,uterine,Full mwTab record,Lipidomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005093,Uterus,uterine,Full mwTab record,Metabolomic profiling of human brain and brain tumor tissues,Homo sapiens,Human
+ST005288,Uterus,uterine,Full mwTab record,Uterine innate immune and metabolic responses across different reproductive physiological stages in llamas,Lama glama,Non-human

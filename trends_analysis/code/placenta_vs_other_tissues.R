@@ -29,15 +29,14 @@
 library(tidyverse)
 
 # Set working directory
-setwd("~/Desktop/placenta_db")
+setwd("~/Desktop/Placenta_Genomics_Database/trends_analysis")
 
 # Folder with the GEO summary text files
-geo_sum_dir <- "code/files_used_in_code/geo_tissue_summaries"
+geo_sum_dir <- "code/files_used_in_code/Geo Sum"
 
 # Create folders if they do not already exist
 dir.create("figures", showWarnings = FALSE)
 dir.create("supplementary", showWarnings = FALSE)
-dir.create(geo_sum_dir, showWarnings = FALSE)
 
 # ==============================================================================
 #  1) Read in & clean up data
@@ -45,18 +44,18 @@ dir.create(geo_sum_dir, showWarnings = FALSE)
 # Function to pull the GSE accession and organism out of a GEO summary text file
 # (one row per study)
 extract_GEO_summary <- function(file, tissue_name) {
-
+  
   # Read GEO summary file
   lines <- readLines(file)
-
+  
   # Extract GSE accession
   gse <- grep("Accession:", lines, value = TRUE)
   gse <- sub(".*Accession: (GSE[0-9]+).*", "\\1", gse)
-
+  
   # Extract organism
   organism <- grep("Organism:", lines, value = TRUE)
   organism <- sub("Organism:\\s*", "", organism)
-
+  
   # Make table
   tibble(GSE = gse,
          Organism = organism[1:length(gse)],
@@ -142,8 +141,7 @@ ggsave("figures/geo_tissue_comparison_raw.pdf", plot = geo_tissue_bar, width = 1
 # Repository searches last downloaded: 11-24-2026
 
 # Folder with the cleaned repository files
-tissue_dir <- "code/files_used_in_code/tissue_repository_database"
-dir.create(tissue_dir, showWarnings = FALSE)
+tissue_dir <- "code/files_used_in_code/Tissue_Repository_Database"
 
 # Tissues (top to bottom in the plots) and repositories
 tissues <- c("Brain", "Liver", "Lung", "Heart", "Kidney",

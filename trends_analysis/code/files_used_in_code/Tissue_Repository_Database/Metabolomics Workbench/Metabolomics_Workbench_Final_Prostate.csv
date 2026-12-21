@@ -1,0 +1,64 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000058,Prostate,prostate,Full mwTab record,Metabolite changes associated with methionine stress sensitivity of cancer (GC TOF MS analysis),Homo sapiens,Human
+ST000077,Prostate,prostate,Full mwTab record,Metabolite changes associated with methionine stress sensitivity of cancer (CSH QTOF MS analysis),Homo sapiens,Human
+ST000134,Prostate,prostate,Full mwTab record; Sample source,Monitoring In Vitro Response of Selenium-Treated Prostate Cells by 1H NMR Spectroscopy,Homo sapiens,Human
+ST000330,Prostate,prostate,Full mwTab record,Effects of Zinc on GI tract metabolites (Part 1: Esophagus),Mus musculus,Non-human
+ST000331,Prostate,prostate,Full mwTab record; Sample source,Effects of Zinc on GI tract metabolites (Part 2: Prostate),Mus musculus,Non-human
+ST000403,Prostate,prostate,Full mwTab record,Metabolomics-based elucidation of active metabolic pathways in erythrocytes and HSC-derived reticulocytes,Homo sapiens,Human
+ST000438,Prostate,prostate,Full mwTab record,Characterizing commonalities and differences between the breast and prostate cancer metabotypes in African-American cohorts (part I),Homo sapiens,Human
+ST000439,Prostate,prostate,Full mwTab record,Characterizing commonalities and differences between the breast and prostate cancer metabotypes in African-American cohorts,Homo sapiens,Human
+ST000494,Prostate,prostate,Full mwTab record,Timecourse of palmitate isotopomers in LNCaP Cells,Homo sapiens,Human
+ST000504,Prostate,prostate,Full mwTab record,Timecourse of TCA isotopomers in LNCaP Cells and Media,Homo sapiens,Human
+ST000505,Prostate,prostate,Full mwTab record,Timecourse of Amino Acid Metabolites in LNCaP Cell pellets,Homo sapiens,Human
+ST000506,Prostate,prostate,Full mwTab record,Timecourse of TCA panel in LNCaP Cells,Homo sapiens,Human
+ST000507,Prostate,prostate,Full mwTab record,Timecourse of TCA isotopomers in LNCaP Cells,Homo sapiens,Human
+ST000539,Prostate,prostate,Full mwTab record,Metabolomics-based elucidation of active metabolic pathways in erythrocytes and HSC-derived reticulocytes (part II),Homo sapiens,Human
+ST000611,Prostate,prostate,Full mwTab record,Relative level of inosine/adenosine and sarcosine,Homo sapiens,Human
+ST000613,Prostate,prostate,Full mwTab record,Human TM Sphingolipid Analysis (part II),Homo sapiens,Human
+ST000615,Prostate,prostate,Full mwTab record,GC/MS measurement of sarcosine in urine samples,Homo sapiens,Human
+ST000624,Prostate,prostate,Full mwTab record,Human trabecular meshowrk phospholipid profiles of control and glaucomatous eyes,Homo sapiens,Human
+ST000783,Prostate,prostate,Full mwTab record,Absolute Quantification of 180 metabolites in serum from african american and european american in prostate cancer and case control samples,Homo sapiens,Human
+ST000784,Prostate,prostate,Full mwTab record; Sample source,metabolome in a group of AA and EA matched pairs of prostate cancer (PCa) and benign adjacent tissues,Homo sapiens,Human
+ST000923,Prostate,prostate,Full mwTab record,Longitudinal Metabolomics of the Human Microbiome in Inflammatory Bowel Disease,Homo sapiens,Human
+ST001042,Prostate,prostate,Full mwTab record,Non-targeted serum metabolomic profiling of prostate cancer patients (FI-TWIM-MS PCa ),Homo sapiens,Human
+ST001081,Prostate,prostate,Full mwTab record,Combined NMR and MS Analysis of PC patient serum (part-I),Homo sapiens,Human
+ST001082,Prostate,prostate,Full mwTab record,Combined NMR and MS Analysis of PC patien serum (part-II),Homo sapiens,Human
+ST001083,Prostate,prostate,Full mwTab record,Combined NMR and MS Analysis of PC patien serum (part-III),Homo sapiens,Human
+ST001133,Prostate,prostate,Full mwTab record; Sample source,Downregulation of CENPF epigenetically remodels prostate cancer cells and alters cellular metabolism,Homo sapiens,Human
+ST001142,Prostate,prostate,Full mwTab record,Cancer Cell Line Encyclopedia Metabolomics,Homo sapiens,Human
+ST001167,Prostate,prostate,Full mwTab record,Comprehensive Profiling by Non-targeted Stable Isotope Tracing Capillary Electrophoresis-Mass Spectrometry,Homo sapiens,Human
+ST001408,Prostate,prostate,Full mwTab record,Metabolomic profiling of baseline plasmas from a longitudinal prospective cohort of 491 active surveillance (AS) participants,Homo sapiens,Human
+ST001857,Prostate,prostate,Full mwTab record; Sample source,Peak Learning of Mass Spectrometry Imaging Data Using Artificial Neural Networks (Prostate tissue),Homo sapiens;Mus musculus,Human
+ST001963,Prostate,prostate,Full mwTab record,THEM6-mediated lipid remodelling sustains stress resistance in cancer,Homo sapiens,Human
+ST001971,Prostate,prostate,Full mwTab record; Sample source,Lipid Profiling in African-American Men with Prostate Cancer,Homo sapiens,Human
+ST001988,Prostate,prostate,Full mwTab record,THEM6-mediated lipid remodelling sustains stress resistance in cancer (Part 2),Homo sapiens,Human
+ST001989,Prostate,prostate,Full mwTab record,THEM6-mediated lipid remodelling sustains stress resistance in cancer (Part 3),Homo sapiens,Human
+ST002045,Prostate,prostate,Full mwTab record,massNet: integrated processing and classification of spatially resolved mass spectrometry data using deep learning for rapid tumor delineation,Mus musculus,Non-human
+ST002302,Prostate,prostate,Full mwTab record,Integrated metabolomics and lipidomics study of patients with atopic dermatitis in response to dupilumab,Homo sapiens,Human
+ST002367,Prostate,prostate,Full mwTab record,Single cell lipidome analysis of phosphatidylcholines and spingomyelins from prostate cells,Homo sapiens,Human
+ST002498,Prostate,prostate,Full mwTab record,Plasma Metabolomics Profiling of 580 Patients from the Weill Cornell Medicine Early Detection Research Network Prostate Cancer Cohort,Homo sapiens,Human
+ST002551,Prostate,prostate,Full mwTab record,Metabolomics dataset of CNTF induced axon regeneration in mice post optic nerve crush,Mus musculus,Non-human
+ST002731,Prostate,prostate,Full mwTab record,Untargeted Multi-Omics of LNCaP Cell-line Treated with Novel DNA Minor Groove Binder and /or Doxorubicin Using Mass-Spectrometry,Homo sapiens,Human
+ST002823,Prostate,prostate,Full mwTab record,Smoking Induced Gut Microbial Dysbiosis Mediates Cancer Progression Through Adaptive Immune System Modulation,Mus musculus,Non-human
+ST002852,Prostate,prostate,Full mwTab record; Sample source,MYC is a regulator of androgen receptor inhibition-induced metabolic requirements in prostate cancer,Mus musculus,Non-human
+ST002856,Prostate,prostate,Full mwTab record,Validation of on-target effect of IACS-010759 in vehicle- and Enzalutamide-treated 16D cells,Homo sapiens,Human
+ST002859,Prostate,prostate,Full mwTab record,Glucose tracing in vehicle- and Enzalutamide-treated 16D prostate cancer cells,Homo sapiens,Human
+ST002860,Prostate,prostate,Full mwTab record,Glucose tracing in vehicle- and Enzalutamide-treated 16D prostate cancer cells (replicates 2 and 3),Homo sapiens,Human
+ST002863,Prostate,prostate,Full mwTab record; Sample source,Metabolic profiling and glucose tracing in naive and Enzalutamide-treated 16D prostate cancer cells,Homo sapiens,Human
+ST002864,Prostate,prostate,Full mwTab record; Sample source,"Metabolic profiling, glucose tracing and glutamine tracing in naive and Enzalutamide-treated 16D prostate cancer cells expressing RFP or MYC",Homo sapiens,Human
+ST002865,Prostate,prostate,Full mwTab record; Sample source,"Metabolic profiling, glucose tracing and glutamine tracing in 16D prostate cancer cells treated with vehicle, AR inhibitor Enzalutamide, AR inhibitor Apalutamide, or AR degrader/PROTAC ARCC-4",Homo sapiens,Human
+ST003201,Prostate,prostate,Full mwTab record,Molecular signatures of xenograft colon cancer models treated with topotecan: A Mass Spectrometry-Based Study,Mus musculus,Non-human
+ST003285,Prostate,prostate,Full mwTab record,Human dermal interstitial fluid metabolomics LC-MS/MS,Homo sapiens,Human
+ST003297,Prostate,prostate,Full mwTab record,Metabolomic profiling of cultured TRAMP-C2 cells in the presence or absence of PD-L1.,Mus musculus,Non-human
+ST003895,Prostate,prostate,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Prostate,prostate,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST004078,Prostate,prostate,Full mwTab record,Analysis of metabolic substances in the muscle tissue of dairy cows,Bos taurus,Non-human
+ST004105,Prostate,prostate,Full mwTab record,Untargeted LC-MS/MS- Based Metabolomics Profiling of Colorectal Cancer Cell Lines Reveals Potential Hypoxia-Associated Biomarkers,Homo sapiens,Human
+ST004212,Prostate,prostate,Full mwTab record,Unraveling the Role of Polyamine Metabolism in Post-Operative Delirium: Insights into Biochemical Mechanisms and Biomarker Potential,Homo sapiens,Human
+ST004427,Prostate,prostate,Full mwTab record,Brief Pulses of High-Level Fluid Shear Stress Enhance Metastatic Potential and Rapidly Alter the Metabolism of Cancer Cells,Homo sapiens,Human
+ST004792,Prostate,prostate,Full mwTab record,Metabolic Changes Induced by Berberine Pretreatment and Subsequent FMT in Antibiotic–PRRSV Damaged Piglets,Sus scrofa,Non-human
+ST004830,Prostate,prostate,Full mwTab record,Whole-cell lipidomics of drug-treated NCI-H660 TMEM192-HA cells,Homo sapiens,Human
+ST004831,Prostate,prostate,Full mwTab record,Lyso-IP lipidomics of apilimod-treated NCI-H660 TMEM192-HA cells,Homo sapiens,Human
+ST004946,Prostate,prostate,Full mwTab record,Untargeted LC-MS metabolomics of serum and intestinal luminal contents from db/db and wild-type mice,Mus musculus,Non-human
+ST005118,Prostate,prostate,Full mwTab record,Metabolomics dataset of optic nerve axon regeneration in male C57BL/6J Mus musculus with myeloid specific HDAC3 gene knockout,Mus musculus,Non-human
+ST005221,Prostate,prostate,Full mwTab record,Immunometabolic effects of oral testosterone for castration-resistant prostate cancer in the ACROBAT trial,Homo sapiens,Human

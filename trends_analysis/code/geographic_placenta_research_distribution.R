@@ -31,7 +31,7 @@ library(countrycode)
 
 # Set working directory
 ## Change to the folder containing the data files
-setwd("~/Desktop/placenta_db")
+setwd("~/Desktop/Placenta_Genomics_Database/trends_analysis")
 
 # Create folders if they do not already exist
 dir.create("figures", showWarnings = FALSE)

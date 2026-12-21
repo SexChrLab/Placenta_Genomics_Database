@@ -1,0 +1,382 @@
+study_id,tissue,matched_terms,match_method,study_title,species,species_class
+ST000121,Heart,heart,Full mwTab record; Sample source,Impact of anesthesia and euthanasia on metabolomics of mammalian tissues: studies in a C57BL/6J mouse model,Mus musculus,Non-human
+ST000166,Heart,heart,Full mwTab record,Cardiac Resynchronization Therapy Induces Adaptive Metabolic Transitions in the Metabolomic Profile of Heart Failure,Homo sapiens,Human
+ST000185,Heart,heart,Full mwTab record,Fetal Lambs vascular graft Normal v Shunt LECs,Ovis aries,Non-human
+ST000193,Heart,heart,Full mwTab record,BAF60a LKO Liver specific knockout Bile acid,Mus musculus,Non-human
+ST000286,Heart,heart,Full mwTab record,Mouse skeletal myotube chronic low-frequency stimulation,Mus musculus,Non-human
+ST000306,Heart,heart,Full mwTab record,Metabolomics Approach to Identify Molecules and Pathways Involved in the Development of Atherosclerotic Coronary Artery Disease,Homo sapiens,Human
+ST000310,Heart,heart,Full mwTab record,TC and B6 untreated plasma in lupus-prone mice lipidomics (part-II),Mus musculus,Non-human
+ST000311,Heart,heart,Full mwTab record,TC and B6 untreated plasma in lupus-prone mice,Mus musculus,Non-human
+ST000314,Heart,heart,Full mwTab record,"NSAID treatment alters the metabolomics profile of liver, kidney, lung, and heart in an experimental mouse model of heat stroke",Mus musculus,Non-human
+ST000343,Heart,heart,Full mwTab record,Modification of metabolites by gut microbiota in response to diet,Rattus norvegicus,Non-human
+ST000347,Heart,heart,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (cardiac tissue).,Rattus norvegicus,Non-human
+ST000348,Heart,heart,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (brain tissue).,Rattus norvegicus,Non-human
+ST000349,Heart,heart,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (hepatic tissue).,Rattus norvegicus,Non-human
+ST000350,Heart,heart,Full mwTab record,Metabolomic analysis on samples from rats expressing human amylin (plasma).,Rattus norvegicus,Non-human
+ST000374,Heart,heart,Full mwTab record,Mice exercise metabolomics (part I),Mus musculus,Non-human
+ST000375,Heart,heart,Full mwTab record,Mice exercise metabolomics (part II),Mus musculus,Non-human
+ST000417,Heart,heart,Full mwTab record,Controlled Human Exposure to Particulate Matter (PM) and Gaseous Co-Pollutants,Homo sapiens,Human
+ST000425,Heart,heart,Full mwTab record,Non targeted metabolomics of gastrocnemius tissue samples obtained from 20 month old (old) mice- Both Sham and after inducing lung injury (part I),Mus musculus,Non-human
+ST000426,Heart,heart,Full mwTab record,Non targeted metabolomics of gastrocnemius tissue samples obtained from 6 month old (adult) mice- Both Sham and after inducing lung injury (part II),Mus musculus,Non-human
+ST000427,Heart,heart,Full mwTab record,targeted metabolomics of gastrocnemius tissue samples obtained from 6 month old (adult) mice- Both Sham and after inducing lung injury (part I),Mus musculus,Non-human
+ST000428,Heart,heart,Full mwTab record,Targeted metabolomics of gastrocnemius tissue samples obtained from 20 month old (old) mice- Both Sham and after inducing lung injury (part II),Mus musculus,Non-human
+ST000429,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Targeted metabolomics of MuRF1 overexpressing cardiomyocytes compared to their wildtype controls (part I),Mus musculus,Non-human
+ST000430,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Targeted metabolomics of MuRF1 Knockdown cardiomyocytes compared to their wildtype controls (part II),Mus musculus,Non-human
+ST000431,Heart,heart,Full mwTab record,C2C12 stretch cessation models muscle atrophy and anaplerotic changes in metabolism,Mus musculus,Non-human
+ST000451,Heart,heart,Full mwTab record,The alpha-1A adrenergic receptor agonist A61603 reduces cardiac polyunsaturated fatty acid-Heart raw data,Mus musculus,Non-human
+ST000452,Heart,heart,Full mwTab record,The alpha-1A adrenergic receptor agonist A61603 reduces cardiac polyunsaturated fatty acid-Serum raw data,Mus musculus,Non-human
+ST000464,Heart,heart,Full mwTab record,Transpulmonary metabolomics in pulmonary arterial hypertension,Homo sapiens,Human
+ST000479,Heart,heart,Full mwTab record,NMR based quantitative metabolomics studies of heart and lung from mouse exposed to whole body high dose gamma and proton radiation (part I),Mus musculus,Non-human
+ST000480,Heart,heart,Full mwTab record,NMR based quantitative metabolomics studies of heart and lung from mouse exposed to whole body high dose gamma and proton radiation (part II),Mus musculus,Non-human
+ST000488,Heart,heart,Full mwTab record,"Sleep apnea and cardiovascular metabiltes carnitine, tma, tmao, betain, choline in plasma",Homo sapiens,Human
+ST000489,Heart,heart,Full mwTab record,Sleep apnea and cardiovascular samples plasma acyl carnitine panel,Homo sapiens,Human
+ST000490,Heart,heart,Full mwTab record,Sleep apnea and cardiovascular samples nueromodulators panel,Homo sapiens,Human
+ST000491,Heart,heart,Full mwTab record,Sleep apnea and cardiovascular samples amino acid metabolites,Homo sapiens,Human
+ST000492,Heart,heart,Full mwTab record,Sleep apnea and cardiovascular samples ceramide concentrations,Homo sapiens,Human
+ST000493,Heart,heart,Full mwTab record,"Sleep apnea and cardiovascular samples SCFA, short chain fatty acids panel",Homo sapiens,Human
+ST000574,Heart,heart,Full mwTab record,Effects of the Kinase Inhibitor Sorafenib on Serum Metabolism In Vivo using Non-targeted Metabolomics Analysis tissue).,Mus musculus,Non-human
+ST000575,Heart,heart,Full mwTab record,Effects of the Kinase Inhibitor Sorafenib on Muscle Metabolism In Vivo using Non-targeted Metabolomics Analysis tissue).,Mus musculus,Non-human
+ST000576,Heart,heart,Full mwTab record,Effects of the Kinase Inhibitor Sorafenib on Heart Metabolism In Vivo using Non-targeted Metabolomics Analysis tissue).,Mus musculus,Non-human
+ST000577,Heart,heart,Full mwTab record,Effects of the Kinase Inhibitor Sorafenib on Liver Metabolism In Vivo using Non-targeted Metabolomics Analysis tissue).,Mus musculus,Non-human
+ST000584,Heart,heart,Full mwTab record; Sample source,"Fasting wildtype, tfeb -/- knockout, and lmna -/- knockout metabolite profiling of adult zebrafish",Danio rerio,Non-human
+ST000587,Heart,heart,Full mwTab record,Metabolomics of Exhaled Breath Condensate in Decompensated Heart Failure,Homo sapiens,Human
+ST000588,Heart,heart,Full mwTab record,Metabolomics of Saliva in Decompensated Heart Failure,Homo sapiens,Human
+ST000597,Heart,heart,Full mwTab record,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome,Mus musculus,Non-human
+ST000598,Heart,heart,Full mwTab record,Dysfunctional lipid metabolism underlies the effect of the perinatal DDT exposure on the development of metabolic syndrome (part II),Mus musculus,Non-human
+ST000600,Heart,heart,Full mwTab record,NEFA Profile Response to Triphenyl Phosphate Exposure,Rattus norvegicus,Non-human
+ST000623,Heart,heart,Full mwTab record,"Non-targeted Metabolomics Analysis of Golden Retriever Muscular Dystrophy-Affected Muscles Reveals Alterations in Arginine and Proline Metabolism, and Elevations in Glutamic and Oleic Acid In Vivo",Canis lupus familiaris,Non-human
+ST000640,Heart,heart,Full mwTab record,Targeted NEFA in American Indian Adolescents (part I),Homo sapiens,Human
+ST000641,Heart,heart,Full mwTab record,Targeted Amino Acids in American Indian Adolescents (part II),Homo sapiens,Human
+ST000645,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of Exercise on Dystrophic Mouse Muscle Amino Acids (part I),Mus musculus,Non-human
+ST000646,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of Exercise on Dystrophic Mouse Muscle TCA Cycle (part II),Mus musculus,Non-human
+ST000647,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of Exercise on Dystrophic Mouse Muscle Non-Esterified Fatty Acids (part III),Mus musculus,Non-human
+ST000648,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle Amino Acids (part IV),Mus musculus,Non-human
+ST000649,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle Non-Esterified Fatty Acids (part V),Mus musculus,Non-human
+ST000650,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of NO Donor Therapy on the Dystrophic Mouse Muscle TCA Cycle (part VI),Mus musculus,Non-human
+ST000651,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of NO Donor Therapy on the Dystrophic Mouse Heart Metabolome (part VII),Mus musculus,Non-human
+ST000652,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of NO Donor Therapy on the Dystrophic Mouse Quadricep Metabolome (part VIII),Mus musculus,Non-human
+ST000653,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of Exercise on Dystrophic Mouse Heart Meabolome (part IX),Mus musculus,Non-human
+ST000654,Heart,cardiac muscle; heart,Full mwTab record; Sample source,Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X),Mus musculus,Non-human
+ST000712,Heart,heart,Full mwTab record,"Diabetic heart adrenergic signaling and metabolism (STZ & Isoproterenol, High Fat)",Mus musculus,Non-human
+ST000785,Heart,heart,Full mwTab record,Pharmacometabolomics of L-Carnitine Treatment Response Phenotypes in Patients with Septic Shock,Homo sapiens,Human
+ST000840,Heart,heart,Full mwTab record; Sample source,"Diabetic heart adrenergic signaling and metabolism (STZ & Isoproterenol, High Fat) - part II",Mus musculus,Non-human
+ST000893,Heart,heart,Full mwTab record,"Analysis of the effects of Tyrosine Kinase Inhibitors Sunitinib and Erlotinib on Heart, Metabolism In Vivo",Mus musculus,Non-human
+ST000894,Heart,heart,Full mwTab record,Analysis of the effects of Tyrosine Kinase Inhibitors Sunitinib and Erlotinib on Liver Metabolism In Vivo,Mus musculus,Non-human
+ST000895,Heart,heart,Full mwTab record,Analysis of the effects of Tyrosine Kinase Inhibitors Sunitinib and Erlotinib on Serum Metabolism In Vivo using Non-Targeted Metabolomics Analysis,Mus musculus,Non-human
+ST000896,Heart,heart,Full mwTab record,Analysis of the effects of Tyrosine Kinase Inhibitors Sunitinib and Erlotinib on Muscle Metabolism In Vivo,Mus musculus,Non-human
+ST000897,Heart,heart,Full mwTab record,Untargeted metabolomics analysis of ischemia-reperfusion injured hearts ex vivo from sedentary and exercise trained rats.,Rattus norvegicus,Non-human
+ST000924,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,MuRF1-Related Metabolic Alterations in HL-1 Cardiomyocyte Induced by Cyclic Stretch,Mus musculus,Non-human
+ST000925,Heart,cardiomyocyte; cardiomyocytes; heart; myocardium,Full mwTab record; Sample source,MuRF1-Related Metabolomic Changes in Stretched and Unloaded HL-1 Cells,Mus musculus,Non-human
+ST000978,Heart,heart,Full mwTab record,Metabolomics biomarkers and the risk of overall mortality and ESRD in CKD: results from the Progredir Cohort.,Homo sapiens,Human
+ST001019,Heart,heart,Full mwTab record; Sample source,Lipidomic profiling of heart and plasma of mice following swim training versus pressure overload,Mus musculus,Non-human
+ST001047,Heart,heart,Full mwTab record,1H-NMR urinary metabolomic profiling for diagnosis of gastric cancer.,Homo sapiens,Human
+ST001060,Heart,heart,Full mwTab record; Sample source,NMR Metabolomics of Near-Term Fetal and Newborn Sheep Cardiac Tissue (part-I),Ovis aries,Non-human
+ST001061,Heart,heart,Full mwTab record; Sample source,Lipidomics of Near-Term Fetal and Newborn Sheep Cardiac Tissue (part-II),Ovis aries,Non-human
+ST001101,Heart,heart,Full mwTab record,Identification of potential sepsis biomarkers in burn injury conditions.,Mus musculus,Non-human
+ST001106,Heart,heart,Full mwTab record; Sample source,Lipidomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation (part-1),Ovis aries,Non-human
+ST001107,Heart,heart,Full mwTab record; Sample source,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation (part -II),Ovis aries,Non-human
+ST001108,Heart,heart,Full mwTab record,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation - Fetal (part -III),Ovis aries,Non-human
+ST001109,Heart,heart,Full mwTab record,NMR Metabolomics of Newborn Heart Tissue Exposed to Excess Maternal Cortisol in Late Gestation - Maternal (part -IV),Ovis aries,Non-human
+ST001125,Heart,heart,Full mwTab record,WT and ΔSPT cultures of B. thetaiotaomicron and B. ovatus grown BHI liquid media (part I),Bacteroides thetaiotaomicron VPI-5482;Bacteroides ovatus ATCC 8483,Non-human
+ST001130,Heart,heart,Full mwTab record,Urea cycle and 1C/serine metabolism in the prevention of oxygen induced retinopathy,Mus musculus,Non-human
+ST001208,Heart,heart,Full mwTab record,Characterization of feces in Atrial Fibrillation (AF) patients,Homo sapiens,Human
+ST001246,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,TFPa/HADHA is required for fatty acid beta-oxidation and cardiolipin re-modeling in human cardiomyocytes (part-I),Homo sapiens,Human
+ST001329,Heart,heart,Full mwTab record; Sample source,SS-31 and NMN: Two Paths to Improve Metabolism and Function in Aged Hearts,Mus musculus,Non-human
+ST001364,Heart,heart; myocardium,Full mwTab record; Sample source,Core Functional Nodes and Sex-Specific Pathways in Human Ischemic and Dilated Cardiomyopathy,Homo sapiens,Human
+ST001377,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Stirred suspension bioreactors maintain naïve pluripotency of human pluripotent stem cells (hPSCs),Homo sapiens,Human
+ST001426,Heart,heart,Full mwTab record,Dependence of the Staphylococcal Volatilome Composition on Microbial Nutrition,Staphylococcus epidermidis,Non-human
+ST001448,Heart,cardiac muscle,Full mwTab record,Maternal Hypercortisolemia alters placental metabolism: NMR metabolomics,Ovis aries,Non-human
+ST001499,Heart,heart,Full mwTab record; Sample source,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Heart,Mus musculus,Non-human
+ST001500,Heart,heart,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Liver,Mus musculus,Non-human
+ST001502,Heart,heart,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Lung,Mus musculus,Non-human
+ST001503,Heart,heart,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Kidney,Mus musculus,Non-human
+ST001504,Heart,heart,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Spleen,Mus musculus,Non-human
+ST001505,Heart,heart,Full mwTab record,Metabolomics reveals the protective effect of isosteviol sodium against multiple organ injury in septic mice - Plasma,Mus musculus,Non-human
+ST001526,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record; Sample source,Mitochondrial health is enhanced in rats with higher vs. lower intrinsic exercise capacity and extended lifespan,Rattus norvegicus,Non-human
+ST001615,Heart,heart,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (organic phase samples),Homo sapiens,Human
+ST001616,Heart,heart,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (aqueous phase samples ),Homo sapiens,Human
+ST001617,Heart,heart,Full mwTab record,Unique metabolomic profile of skeletal muscle in chronic limb threatening ischemia (HR-MAS study),Homo sapiens,Human
+ST001618,Heart,heart,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - MS (part-I),Homo sapiens,Human
+ST001619,Heart,heart,Full mwTab record,Metabolomics Analysis: Opioid Addiction Project (Golestan Cohort Study) - NMR (part-II),Homo sapiens,Human
+ST001624,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Kidney (part-I),Mus musculus,Non-human
+ST001625,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Kidney (part-II),Mus musculus,Non-human
+ST001626,Heart,heart,Full mwTab record; Sample source,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Heart (part-III),Mus musculus,Non-human
+ST001627,Heart,heart,Full mwTab record; Sample source,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Heart (part-IV),Mus musculus,Non-human
+ST001628,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Liver (part-V),Mus musculus,Non-human
+ST001629,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Liver (part-VI),Mus musculus,Non-human
+ST001630,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - aqueous phase Quadricep (part-VII),Mus musculus,Non-human
+ST001631,Heart,heart,Full mwTab record,Tissue-specific 1H-NMR metabolomic profiling in mice with adenine-induced chronic kidney disease - organic phase Quadricep (part-VIII),Mus musculus,Non-human
+ST001632,Heart,heart,Full mwTab record; Sample source,Lipidomics of Ginseng Total Secondary Saponins on Myocardial Ischemia Rat,Rattus norvegicus,Non-human
+ST001665,Heart,heart,Full mwTab record; Sample source,Branched-chain alpha-ketoacids are preferentially reaminated and activate protein synthesis in the rat heart,Rattus norvegicus,Non-human
+ST001666,Heart,heart,Full mwTab record; Sample source,Branched-chain alpha-ketoacids are preferentially reaminated and activate protein synthesis in the mouse heart,Mus musculus,Non-human
+ST001699,Heart,heart,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Muscle) part-I,Mus musculus,Non-human
+ST001700,Heart,heart,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Serum) part-II,Mus musculus,Non-human
+ST001701,Heart,heart,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Liver) part-III,Mus musculus,Non-human
+ST001702,Heart,heart,Full mwTab record; Sample source,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Heart) part-IV,Mus musculus,Non-human
+ST001703,Heart,heart,Full mwTab record,A cross-sectional study of functional and metabolic changes during aging through the lifespan in male mice (Brain) part-V,Mus musculus,Non-human
+ST001742,Heart,heart,Full mwTab record,Metabolomic Analysis of Canine Diabetes (part-I),Canis lupus familiaris,Non-human
+ST001747,Heart,heart,Full mwTab record,"Lung metabolomics after ischemic acute kidney injury reveals increased oxidative stress, altered energy production, and ATP depletion",Mus musculus,Non-human
+ST001754,Heart,heart,Full mwTab record,Metabolomic Analysis of Canine Diabetes (part-II),Canis lupus familiaris,Non-human
+ST001756,Heart,heart,Full mwTab record,Metabolomics of mouse feces comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001757,Heart,heart,Full mwTab record,Metabolomics of mouse blood sera comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001758,Heart,heart,Full mwTab record,Metabolomics of mouse cerebral cortical brain tissues comparing GF and CONV-R mice,Mus musculus,Non-human
+ST001780,Heart,heart,Full mwTab record,Comparative analysis of metabolomic profiles in cerebrospinal fluid before and after endurance exercise,Homo sapiens,Human
+ST001785,Heart,heart,Full mwTab record,The human lipidome via NMR,Homo sapiens,Human
+ST001789,Heart,heart,Full mwTab record,Acute metabolomic changes of plasma in response to endurance exercise,Homo sapiens,Human
+ST001816,Heart,heart,Full mwTab record; Sample source,Quantification of PIPs species in mouse tissues.,Mus musculus,Non-human
+ST001846,Heart,heart,Full mwTab record; Sample source,Proteasome Inhibitor Related Cardiotoxicity (part I),Mus musculus,Non-human
+ST001858,Heart,heart,Full mwTab record,Proteasome Inhibitor Related Cardiotoxicity (part II),Mus musculus,Non-human
+ST001867,Heart,heart,Full mwTab record; Sample source,Sodium dichloroacetate stimulates cardiac mitochondrial metabolism and improves cardiac conduction in the ovine fetus during labor (part I),Ovis aries,Non-human
+ST001868,Heart,heart,Full mwTab record; Sample source,Sodium dichloroacetate stimulates cardiac mitochondrial metabolism and improves cardiac conduction in the ovine fetus during labor (part II),Ovis aries,Non-human
+ST001869,Heart,heart,Full mwTab record; Sample source,WNK463 Inhibition on Right Ventricular metabolomics,Rattus norvegicus,Non-human
+ST001870,Heart,heart,Full mwTab record; Sample source,Effects of GP130 Antagonism on Right Ventricular Metabolism in Monocrotaline Rats,Rattus norvegicus,Non-human
+ST001886,Heart,heart,Full mwTab record; Sample source,Untargeted metabolomics of hypertrophic cardiomyopathy (part I),Homo sapiens,Human
+ST001887,Heart,heart,Full mwTab record; Sample source,Untargeted lipidomics of hypertrophic cardiomyopathy (part II),Homo sapiens,Human
+ST001904,Heart,heart,Full mwTab record,Lipidomics analysis of outer membrane vesicles and elucidation of the ceramide phosphoinositol biosynthetic pathway in Bacteroides thetaiotaomicron,Bacteroides thetaiotaomicron,Non-human
+ST001907,Heart,heart,Full mwTab record,Training-induced bioenergetic improvement in human skeletal muscle is associated with non-stoichiometric changes in the mitochondrial proteome without reorganisation of respiratory chain content,Homo sapiens,Human
+ST001908,Heart,heart,Full mwTab record,Post Acute Myocardial Infarction Left Ventricular Remodeling Bio marker Analysis (PAMILA),Homo sapiens,Human
+ST001915,Heart,cardiomyocyte; heart; myocardium,Full mwTab record; Sample source,Myocardial Rev-erb-mediated diurnal metabolic rhythm( Part1/3),Mus musculus,Non-human
+ST001916,Heart,cardiomyocyte; heart; myocardium,Full mwTab record; Sample source,Myocardial Rev-erb-mediated diurnal metabolic rhythm (Part 2/3),Mus musculus,Non-human
+ST001917,Heart,cardiomyocyte; cardiomyocytes; heart; myocardium,Full mwTab record; Sample source,Myocardial Rev-erb-mediated diurnal metabolic rhythm (Part 3/3),Mus musculus,Non-human
+ST001951,Heart,heart,Full mwTab record,Quantification of ω-3 fatty acids and their derivatives in lungs from hypoxia-induced pulmonary hypertension (PH) mice.,Mus musculus,Non-human
+ST001960,Heart,heart,Full mwTab record,Lipidomics of brown adipocytes treated with d9-choline,Mus musculus,Non-human
+ST001961,Heart,heart,Full mwTab record,Metabolomics of brown adipose tissue in murine heart failure model,Mus musculus,Non-human
+ST002031,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Whole blood)",Mus musculus,Non-human
+ST002032,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Blood plasma)",Mus musculus,Non-human
+ST002033,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Prestool)",Mus musculus,Non-human
+ST002034,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Poststool)",Mus musculus,Non-human
+ST002035,Heart,heart,Full mwTab record; Sample source,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Heart)",Mus musculus,Non-human
+ST002036,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Kidney)",Mus musculus,Non-human
+ST002037,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Liver)",Mus musculus,Non-human
+ST002038,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Duodenum)",Mus musculus,Non-human
+ST002039,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Brain)",Mus musculus,Non-human
+ST002040,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Colon)",Mus musculus,Non-human
+ST002041,Heart,heart,Full mwTab record,"Irradiation causes alterations of polyamine, purine and sulfur metabolism in red blood cells and multiple organs (Spleen)",Mus musculus,Non-human
+ST002056,Heart,heart; myocardium,Full mwTab record; Sample source,"Integrated Multilayer Omics Reveals the Genomic, Proteomic and Metabolic Influences of the Histidyl Dipeptides on Heart",Mus musculus,Non-human
+ST002068,Heart,heart,Full mwTab record; Sample source,Mutant CHCHD10 causes an extensive metabolic rewiring that precedes OXPHOS dysfunction in a murine model of mitochondrial cardiomyopathy,Mus musculus,Non-human
+ST002080,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Effects of Ferroptosis on the Metabolome in Cardiac Cells: The Role of Glutaminolysis,Rattus norvegicus,Non-human
+ST002178,Heart,heart; myocardium,Full mwTab record; Sample source,Age-independent Cardiac Protection by Pharmacological Activation of Beclin-1 During Endotoxemia and Its Association with Energy Metabolic Reprograming in Myocardium — A Targeted Metabolomics Study,Mus musculus,Non-human
+ST002188,Heart,heart,Full mwTab record,Metabolomic profiling reveals muscle metabolic changes following iliac arteriovenous fistula creation in mice (Lipid),Mus musculus,Non-human
+ST002189,Heart,heart,Full mwTab record,Metabolomic profiling reveals muscle metabolic changes following iliac arteriovenous fistula creation in mice (Aqueous),Mus musculus,Non-human
+ST002223,Heart,heart,Full mwTab record; Sample source,Metabolic profiling of mouse tissues and tissue interstitial fluids,Mus musculus,Non-human
+ST002228,Heart,heart,Full mwTab record,Estrogen receptor a deficiency in cardiac myocytes reprograms heart-derived extracellular vesicle proteome and induces obesity in female mice (Part 2),Mus musculus,Non-human
+ST002229,Heart,heart,Full mwTab record,Estrogen receptor α deficiency in cardiac myocytes reprograms heart-derived extracellular vesicle proteome and induces obesity in female mice (Part 1),Mus musculus,Non-human
+ST002243,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Lipidomics analysis of Friedreich's ataxia (FRDA) (part II),Homo sapiens,Human
+ST002244,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Metabolomics analysis of Friedreich's ataxia (FRDA) (part I),Homo sapiens,Human
+ST002251,Heart,heart,Full mwTab record,"Untargeted metabolomics on plasma from children with asthma, comparing exacerbation-prone to non-exacerbation-prone",Homo sapiens,Human
+ST002253,Heart,heart,Full mwTab record,"Metabolomic profiles of T. spiralis-infected mouse serum at 0, 2, 4, 8 weeks",Mus musculus,Non-human
+ST002261,Heart,heart,Full mwTab record,Investigating metabolic pathways of pediatric obesity (urine),Homo sapiens,Human
+ST002266,Heart,heart,Full mwTab record,Kīlauea lava fuels phytoplankton bloom in the North Pacific Ocean - study of particulate metabolites,NA,Unknown
+ST002269,Heart,heart,Full mwTab record,Targeted plasma metabolomics in pediatric NAFLD patients,Homo sapiens,Human
+ST002289,Heart,heart,Full mwTab record,Map of microbially induced metabolic changes across diverse body sites in mice - Bacterial culture data,Several mouse commensals,Non-human
+ST002338,Heart,heart,Full mwTab record,Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach,Homo sapiens,Human
+ST002345,Heart,heart,Full mwTab record,Stress-Induced Mucosal Layer Disruption Drives Gut Dysbiosis and Depressive-like Behaviors,Mus musculus,Non-human
+ST002403,Heart,heart,Full mwTab record,Deep multi-omic profiling reveals extensive mitochondrial remodeling driven by glycemia in early diabetic kidney disease (Mitochondria),Rattus norvegicus,Non-human
+ST002432,Heart,heart,Full mwTab record,Metabolic impacts of metformin to seasonal influenza vaccination: a pilot study of drug interaction with the immune response,Homo sapiens,Human
+ST002434,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record; Sample source,Metabolomics analysis of heart from CHCHD10S59L/+ KI mice,Mus musculus,Non-human
+ST002435,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Metabolomics analysis of plasma from CHCHD10S59L/+ KI mice,Mus musculus,Non-human
+ST002437,Heart,NA,Sample source,Metabolomic analysis in wildtype and Isg15 knockout mice after sham or transverse aortic constriction surgery,Mus musculus,Non-human
+ST002474,Heart,cardiomyocyte; heart,Full mwTab record; Sample source,Retinol Dehydrogenase 10 Reduction Mediated Retinol Metabolism Disorder Promotes Diabetic Cardiomyopathy in Male Mice.,Mus musculus,Non-human
+ST002498,Heart,heart,Full mwTab record,Plasma Metabolomics Profiling of 580 Patients from the Weill Cornell Medicine Early Detection Research Network Prostate Cancer Cohort,Homo sapiens,Human
+ST002568,Heart,heart,Full mwTab record,Assessment of metabolic changes in different animal models of maladaptive right ventricular hypertrophy in chronic pulmonary hypertension by lipidomics and HILIC,Sus scrofa,Non-human
+ST002569,Heart,heart,Full mwTab record; Sample source,Lipidomic analysis in very-long chain acyl-CoA dehydrogenase null mice,Mus musculus,Non-human
+ST002598,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Amines",Rattus norvegicus,Non-human
+ST002599,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Ethanolamides",Rattus norvegicus,Non-human
+ST002600,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Keto Acids",Rattus norvegicus,Non-human
+ST002601,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Nucleotides",Rattus norvegicus,Non-human
+ST002602,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Oxylipins",Rattus norvegicus,Non-human
+ST002603,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Tricarboxylic Acid Cycle",Rattus norvegicus,Non-human
+ST002649,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted HILIC-Positive",Rattus norvegicus,Non-human
+ST002650,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Ion-Pair Negative",Rattus norvegicus,Non-human
+ST002651,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Lipidomics, Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002652,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Lipidomics, Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002653,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Untargeted Reversed-Phase Positive",Rattus norvegicus,Non-human
+ST002661,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Heart - Targeted Acyl-CoA",Rattus norvegicus,Non-human
+ST002697,Heart,heart,Full mwTab record,Employing Hindlimb Unloading Model for The Identification of Serum Biomarkers Associated with Cardiovascular and Skeletal Muscle Deconditioning.,Mus musculus,Non-human
+ST002716,Heart,heart; myocardium,Full mwTab record; Sample source,"Ventricle-specific myocardial protein and metabolite characterisation in healthy humans, with differential regulation in end-stage cardiomyopathies (Part 1)",Homo sapiens,Human
+ST002717,Heart,heart; myocardium,Full mwTab record; Sample source,"Ventricle-specific myocardial protein and metabolite characterisation in healthy humans, with differential regulation in end-stage cardiomyopathies (Part 2)",Homo sapiens,Human
+ST002732,Heart,heart,Full mwTab record,Impaired metabolism predicts coronary artery calcification in women with systemic lupus erythematosus,Homo sapiens,Human
+ST002736,Heart,cardiomyocyte; heart; myocardium,Full mwTab record; Sample source,Assessing mitochondrial bioenergetics in coronary artery disease: A translational multiomic tissue study in humans (The AMBITION study).,Homo sapiens,Human
+ST002768,Heart,heart,Full mwTab record,Dysregulation of neural activity and microglia function following exposure to the global environmental contaminant perfluorooctane sulfonate (PFOS),Danio rerio,Non-human
+ST002787,Heart,heart,Full mwTab record,Metabolomic analysis of gut metabolites in colorectal cancer patients: correlation with disease development and outcome,Homo sapiens,Human
+ST002797,Heart,heart,Full mwTab record,Fetal metabolic adaptations to cardiovascular stress in twin-twin transfusion syndrome,Homo sapiens,Human
+ST002801,Heart,heart,Full mwTab record; Sample source,Investigation of metabolism in hypertrophic cardiomyopathy,Mus musculus,Non-human
+ST002802,Heart,heart,Full mwTab record,Nontargeted Serum Metabolomic Profiling of FXR-null and Wild-type Mice,Mus musculus,Non-human
+ST002805,Heart,cardiac fibroblast; cardiac fibroblasts,Full mwTab record,IL-1β-mediated adaptive re-programming of endogenous human cardiac fibroblasts to cells with immune features during fibrotic remodeling,Homo sapiens,Human
+ST002813,Heart,heart,Full mwTab record; Sample source,Effects of acute cold exposure on mouse metabolome,Mus musculus,Non-human
+ST002814,Heart,heart,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy,Mus musculus,Non-human
+ST002815,Heart,heart,Full mwTab record; Sample source,Investigation of metabolism in hypertrophic cardiomyopathy - HILIC,Mus musculus,Non-human
+ST002817,Heart,heart,Full mwTab record; Sample source,Investigation of metabolism in hypertrophic cardiomyopathy - Lipidomics,Mus musculus,Non-human
+ST002822,Heart,heart,Full mwTab record; Sample source,Effect of ERR Agonist in Mouse Heart Post Pressure Overload,Mus musculus,Non-human
+ST002832,Heart,heart,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- HILIC,Bacteroides thetaiotaomicron,Non-human
+ST002833,Heart,heart,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- 2022-C18,Bacteroides thetaiotaomicron,Non-human
+ST002834,Heart,heart,Full mwTab record,Resource competition predicts assembly of in vitro gut bacterial communities- 2021-C18,Bacteroides thetaiotaomicron,Non-human
+ST002861,Heart,heart,Full mwTab record,Gut Microbiota-associated Metabolites Affected the Susceptibility to Heart Health Abnormality in Young Migrants at High-altitude-Human Serum Metabolomics,Homo sapiens,Human
+ST002862,Heart,heart,Full mwTab record,Gut Microbiota-associated Metabolites Affected the Susceptibility to Heart Health Abnormality in Young Migrants at High-altitude-Human Faeces Metabolomics,Homo sapiens,Human
+ST002872,Heart,heart,Full mwTab record; Sample source,Comparative multi-omics analyses of cardiac mitochondrial stress in three mouse models of frataxin deficiency,Mus musculus,Non-human
+ST002878,Heart,heart,Full mwTab record,Atlas of fetal metabolism during mid-to-late gestation and diabetic pregnancy. Dynamic Labelling experiment.,Mus musculus,Non-human
+ST002891,Heart,heart,Full mwTab record,Glutamine metabolism improves left ventricular function but not macrophage-mediated inflammation following myocardial infarction,Mus musculus,Non-human
+ST002916,Heart,heart,Full mwTab record; Sample source,"MoTrPAC: Endurance exercise training study in young adult rats, Rat Heart Powder - Untargeted Reversed-Phase Negative",Rattus norvegicus,Non-human
+ST002938,Heart,heart,Full mwTab record,"Role of PI3K in Atrial Myopathy: Insights from Transgenic Mouse Models and Identification of a Dysregulated PI3K Lipid Profile in Individuals with Atrial Fibrillation - part 1 of 2, human plasma",Homo sapiens,Human
+ST002939,Heart,heart,Full mwTab record,"Role of PI3K in Atrial Myopathy: Insights from Transgenic Mouse Models and Identification of a Dysregulated PI3K Lipid Profile in Individuals with Atrial Fibrillation - Part 2 of 2, Mus musculus",Mus musculus,Non-human
+ST002950,Heart,heart,Full mwTab record; Sample source,Investigate the impact of feeding time on the hexosamine biosynthetic pathway (HBP) in the mouse liver and heart using targeted metabolomics: biogenic amines,Mus musculus,Non-human
+ST002952,Heart,heart,Full mwTab record; Sample source,Investigate the impact of feeding time on the hexosamine biosynthetic pathway (HBP) in the mouse liver and heart using targeted metabolomics: primary metabolism,Mus musculus,Non-human
+ST002985,Heart,heart,Full mwTab record,Polar metabolomics of in vitro digestions of commercial cow's milk formula.,Homo sapiens,Human
+ST003030,Heart,cardiomyocyte; cardiomyocytes; heart; myocardium,Full mwTab record; Sample source,A small molecule macrophage migration inhibitory factor agonist ameliorates age-related myocardial intolerance to ischemia-reperfusion insults via metabolic regulation,Mus musculus,Non-human
+ST003057,Heart,heart,Full mwTab record; Sample source,Spatiotemporal mapping of lipid disturbance in heart injury - Part 1,Mus musculus,Non-human
+ST003058,Heart,heart,Full mwTab record,Spatiotemporal mapping of lipid disturbance in heart injury - Part 2,Mus musculus,Non-human
+ST003059,Heart,heart,Full mwTab record,Spatiotemporal mapping of lipid disturbance in heart injury - Part 3,Sus scrofa,Non-human
+ST003076,Heart,heart,Full mwTab record; Sample source,Data-dependent and -independent acquisition lipidomics analysis reveals the tissue-dependent effect of metformin on lipid metabolism,Mus musculus,Non-human
+ST003077,Heart,heart,Full mwTab record; Sample source,Data-dependent and -independent acquisition lipidomics analysis reveals the tissue-dependent effect of metformin on lipid metabolism (Adipose tissue measurements),Mus musculus,Non-human
+ST003104,Heart,heart,Full mwTab record; Sample source,Metabolomics studies on human cardiac samples,Homo sapiens,Human
+ST003125,Heart,heart,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Fetal liver,Mus musculus,Non-human
+ST003126,Heart,heart,Full mwTab record; Sample source,Effect of high fat diet on heart metabolome of CHCHD10 mutant mice,Mus musculus,Non-human
+ST003127,Heart,heart,Full mwTab record; Sample source,Effect of High Fat Diet on Heart Lipidome in CHCHD10 Mutant Mice,Mus musculus,Non-human
+ST003128,Heart,heart,Full mwTab record,Effect of high fat diet on serum lipidome and metabolome in CHCHD10 Mutant Mice,Mus musculus,Non-human
+ST003129,Heart,heart,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal liver,Mus musculus,Non-human
+ST003130,Heart,heart,Full mwTab record,Pulmonary maternal immune activation does not extend through the placenta but leads to fetal metabolic adaptation - Maternal blood,Mus musculus,Non-human
+ST003139,Heart,heart,Full mwTab record,Endothelial-Dependent Vascular Reactivity After Cardiopulmonary Bypass is Associated with Unique Metabolomic Signatures,Homo sapiens,Human
+ST003156,Heart,heart,Full mwTab record,Diet modulates the protective effects of dimethyl fumarate mediated by the immunometabolic neutrophil receptor HCA2 - Metabolomics,Mus musculus,Non-human
+ST003157,Heart,heart,Full mwTab record,Diet modulates the protective effects of dimethyl fumarate mediated by the immunometabolic neutrophil receptor HCA2 - Lipidomics,Mus musculus,Non-human
+ST003168,Heart,heart,Full mwTab record; Sample source,Lipidomic analysis of cryopreserved human cardiac tissue from young and ageing adults,Homo sapiens,Human
+ST003188,Heart,heart,Full mwTab record; Sample source,A metabolic atlas of mouse aging,Mus musculus,Non-human
+ST003197,Heart,heart,Full mwTab record; Sample source,UQ/RQ panel on wildtype mouse tissue,Mus musculus,Non-human
+ST003201,Heart,heart,Full mwTab record,Molecular signatures of xenograft colon cancer models treated with topotecan: A Mass Spectrometry-Based Study,Mus musculus,Non-human
+ST003222,Heart,cardiomyocyte; cardiomyocytes; heart; myocardium,Full mwTab record; Sample source,A small molecule macrophage migration inhibitory factor agonist ameliorates age-related myocardial intolerance to ischemia-reperfusion insults via metabolic regulation - Part 1,Mus musculus,Non-human
+ST003246,Heart,heart,Full mwTab record; Sample source,Effects of mitoregulin loss on cardiac and mitochondrial lipids in aged male mice,Mus musculus,Non-human
+ST003247,Heart,heart,Full mwTab record; Sample source,Effects of mitoregulin loss in aged female mice,Mus musculus,Non-human
+ST003248,Heart,heart,Full mwTab record,Effects of acute mitoregulin loss on cardiac mitochondrial lipids in mice,Mus musculus,Non-human
+ST003252,Heart,heart,Full mwTab record; Sample source,Metabolomics studies on mouse cardiac samples on a Western diet,Mus musculus,Non-human
+ST003274,Heart,heart; myocardium,Full mwTab record; Sample source,Metabolomics analysis within healthy donors and end-stage heart failure with a focus on ischaemic cardiomyopathy with diabetes,Homo sapiens,Human
+ST003275,Heart,heart; myocardium,Full mwTab record; Sample source,Lipidomics analysis within healthy donors and end-stage heart failure with a focus on ischaemic cardiomyopathy with diabetes,Homo sapiens,Human
+ST003347,Heart,heart,Full mwTab record,ADSL deficiency drives mitochondrial dysfunction and ERK2 dysregulation in a linear genotype to phenotype correlation,Homo sapiens,Human
+ST003348,Heart,heart,Full mwTab record,An integrated LC-MS analysis of the biometric characteristics of different time cohorts of race walkers - untargeted,Homo sapiens,Human
+ST003400,Heart,heart,Full mwTab record; Sample source,A Study on the Mechanism of Perinatal BPS Exposure Promoting Obesity Based on Metabolomics and Microbiomics,Mus musculus,Non-human
+ST003413,Heart,heart,Full mwTab record,LampreyDB: a spatial metabolomics dataset for lampreys,Lethenteron camtschaticum,Non-human
+ST003436,Heart,heart,Full mwTab record,Pharmacokinetics of Fasnall in NSG mice,Mus musculus,Non-human
+ST003457,Heart,heart,Full mwTab record,Metabolomics of mice heart to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part3 mice heart metabolite),Mus musculus,Non-human
+ST003458,Heart,heart,Full mwTab record,Metabolomics of mice kidney to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part4 mice kidney metabolite),Mus musculus,Non-human
+ST003464,Heart,heart,Full mwTab record,Lipidomics of mice heart to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part9 mice heart lipid),Mus musculus,Non-human
+ST003465,Heart,heart,Full mwTab record,Lipidomics of mice kidney to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part10 mice kidney lipid),Mus musculus,Non-human
+ST003466,Heart,heart,Full mwTab record,Lipidomics of mice liver to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part11 mice liver lipid),Mus musculus,Non-human
+ST003467,Heart,heart,Full mwTab record,Lipidomics of mice serum to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part12 mice serum lipid),Mus musculus,Non-human
+ST003468,Heart,heart,Full mwTab record,Lipidomics of mice spleen to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part13 mice spleen lipid),Mus musculus,Non-human
+ST003469,Heart,heart,Full mwTab record,Lipidomics of mice white adipose tissue to support understanding of early metabolic shift in presymptomatic sepsis patients. (Part14 mice white adipose tissue lipid),Mus musculus,Non-human
+ST003472,Heart,heart,Full mwTab record,"An Optimized Plasmalogen Dietary Supplement Remodels the Cardiac Lipidome and Proteome, Providing Greater Protection in a Male Mouse Model of Dilated Cardiomyopathy Over Females",Mus musculus,Non-human
+ST003482,Heart,heart,Full mwTab record,Tissue niche influences immune and metabolic profiles to Staphylococcus aureus biofilm infection (Intracellular data),Mus musculus,Non-human
+ST003483,Heart,heart,Full mwTab record,Tissue niche influences immune and metabolic profiles to Staphylococcus aureus biofilm infection (Extracellular data),Mus musculus,Non-human
+ST003499,Heart,heart,Full mwTab record,Metabolic analysis of ADSL deficiency patients' EBV-LCLs.,Homo sapiens,Human
+ST003504,Heart,heart,Full mwTab record,Methionine-SAM metabolism-dependent ubiquinone synthesis is crucial for ROS accumulation in ferroptosis induction,Homo sapiens,Human
+ST003507,Heart,heart; myocardium,Full mwTab record,A NRF2/β3-adrenoreceptor axis drives a sustained antioxidant and metabolic rewiring through the pentose-phosphate pathway to alleviate cardiac stress,Mus musculus,Non-human
+ST003519,Heart,heart,Full mwTab record,Effect of insluin on metabolism of ex vivo ischemia heart,Rattus norvegicus,Non-human
+ST003524,Heart,heart,Full mwTab record,Arachidonic acid fuels inflammation by unlocking 5-LOX in macrophages after myocardial infarction,Homo sapiens,Human
+ST003534,Heart,heart,Full mwTab record,Metabolomic analysis of altered arachidonic acid metabolism in mouse heart tissue after myocardial infarction,Mus musculus,Non-human
+ST003555,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Mitochondrial dysfunction is a driver of cardiac complications in PGM1-CDG with implications for therapy,Homo sapiens,Human
+ST003575,Heart,heart,Full mwTab record,Lipidomic Profiling of a Preclinical Model of Streptozotocin induced Diabetic Cardiomyopathy,Mus musculus,Non-human
+ST003647,Heart,heart,Full mwTab record,Targeted mass spec-based metabolomic and clinical analyte analyses of liver and plasma samples from rats with and without hepatic knockdown of ChREBP expression.,Rattus norvegicus,Non-human
+ST003662,Heart,heart,Full mwTab record,Metabolome trajectory of exercise physiology- a comprehensive study of healthy male and female athletes,Homo sapiens,Human
+ST003686,Heart,heart,Full mwTab record,Characterization of the transpulmonary metabolome at the intersection of pulmonary vascular disease and exercise,Homo sapiens,Human
+ST003688,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Role of pyruvate dehydrogenase kinase 1 (PDK1) in lipid metabolism in H9c2 cardiomyocyte cells.,Rattus norvegicus,Non-human
+ST003689,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Role of pyruvate dehydrogenase kinase 1 (PDK1) in glucose metabolism in H9c2 cardiomyocyte cells,Rattus norvegicus,Non-human
+ST003698,Heart,heart,Full mwTab record,"Impact of High Fat diet-induced metabolic dysfunction-associated steatotic liver disease (MASLD) on Heart, Kidney and Skeletal Muscle Metabolomes in Wild-type Mice",Mus musculus,Non-human
+ST003719,Heart,heart,Full mwTab record,Differential network analysis integrates pathway mapping to characterize dynamic metabolic changes in the progression of diabetic complications,Rattus norvegicus,Non-human
+ST003742,Heart,heart,Full mwTab record,Lipidomics and tricarboxylic acid cycle study in WT and RXR knockout mice,Mus musculus,Non-human
+ST003743,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Hepato-cardiac interorgan communication controls cardiac hypertrophy via combined endocrine-autocrine FGF21 signaling.,Mus musculus,Non-human
+ST003750,Heart,heart,Full mwTab record,Investigating mouse serum metabolites after fecal transplant from young and estropausal female mice,Mus musculus,Non-human
+ST003774,Heart,heart,Full mwTab record,"Lipidomic analysis of R10 media, ovarian cancer ascites, delipidated ovarian cancer ascites, non-malignant ascites, and supernatants of ascites or R10 media incubated with T cells",Homo sapiens,Human
+ST003781,Heart,heart,Full mwTab record,Metabolomics Study in Turbot on Susceptibility to Bacterial Infections,Scophthalmus maximus,Non-human
+ST003791,Heart,heart,Full mwTab record,Associations between lipoprotein subclasses and cardiovascular health in ageing,Homo sapiens,Human
+ST003799,Heart,heart,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 2.,Dorea longicatena,Non-human
+ST003851,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Lipidomic signatures of hepato-cardiac FGF21 signaling in pressure overload- induced cardiac hypertrophy,Mus musculus,Non-human
+ST003868,Heart,heart,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003871,Heart,heart,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds - Study 2,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003873,Heart,heart,Full mwTab record,Commensal Human Gut Microbes Produce Unique Patterns of Neuro-active Compounds - Study 3,Bacteroides fragilis; Blautia producta; Clostridium symbiosum; Escherichia coli Nissle; Enterococcus faecalis Symbioflor; Lactococcus lactis; Prevotella copri; Streptococcus thermophilus,Non-human
+ST003895,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Postprandial Plasma Metabolomic Changes in 24 Metabolically Healthy Individuals Following Ingestion of Four Different Isocaloric Macronutrients,Homo sapiens,Human
+ST003896,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Postprandial Plasma Metabolomic Changes in 147 Individuals Following Ingestion of a Standard Mixed Meal,Homo sapiens,Human
+ST003910,Heart,heart,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 3.,"Bifidobacterium longum, Clostridium sporogenes, Clostridium innocuum, Escherichia coli BL21(DE3), Streptococcus infantis, Streptococcus parasanguinis",Non-human
+ST003911,Heart,heart,Full mwTab record,Molecular fingerprint inference reveals bioactive lipids and microbial metabolites in colitis. Study 4,"Eggerthella lenta, Fusobacterium nucleatum",Non-human
+ST003912,Heart,heart,Full mwTab record,TANGO2 binds crystallin alpha B and its loss causes desminopathy,Homo sapiens,Human
+ST003928,Heart,heart,Full mwTab record,Untargeted metabolomics links imidazole propionate and atherosclerosis,Mus musculus,Non-human
+ST003935,Heart,heart,Full mwTab record,Energy metabolism under stress: late-stage Leigh syndrome reveals profound cardiometabolic perturbations in Ndufs4 KO mice,Mus musculus,Non-human
+ST003937,Heart,heart,Full mwTab record,"Post-transfusion recovery, quality and metabolism of short and long-term stored platelets during controlled inflammation",Homo sapiens,Human
+ST003941,Heart,heart,Full mwTab record,Lipidomic analysis of Bacteroides thetaiotaomicron WT vs SPT KO (sphingolipid-deficient) outer membrane vesicles (OMVs) and whole cells.,Bacteroides thetaiotaomicron,Non-human
+ST003982,Heart,heart,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Liver, Plasma, Skeletal muscle",Mus musculus,Non-human
+ST003983,Heart,heart,Full mwTab record,"Mitochondrial pyruvate metabolism is disturbed and contributes to hyperlactatemia and lethality in sepsis - Lung, Heart, Spleen, Kidney, RBC",Mus musculus,Non-human
+ST004007,Heart,heart,Full mwTab record,Cardiac metabolic remodeling in septic mice lacking adipocyte ATGL,Mus musculus,Non-human
+ST004009,Heart,heart,Full mwTab record,Brain metabolic profile remains stable despite adipocyte ATGL deficiency during sepsis,Mus musculus,Non-human
+ST004031,Heart,heart,Full mwTab record,Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk,Mus musculus,Non-human
+ST004034,Heart,heart,Full mwTab record,A Multi-Tissue Lipidome and Adipose Proteome Atlas Reveals Perinatal Bisphenol S Exposure Primes Offspring for High-Fat Diet-Induced Obesity and Insulin Resistance,Mus musculus,Non-human
+ST004051,Heart,heart,Full mwTab record,Synergistic action of specialized metabolites from divergent biosynthesis in human oral microbiome,Streptococcus mutans,Non-human
+ST004067,Heart,heart,Full mwTab record,Development of Novel Pancreatic Cancer Diagnostic Biomarkers via Lipidomic Profiling - Untargeted metabolomics in mice plasma,Mus musculus,Non-human
+ST004074,Heart,heart,Full mwTab record,Metabolite Pools in Adult Zebrafish Treated with Antimicrobials or Control,Danio rerio,Non-human
+ST004087,Heart,heart,Full mwTab record,Bioaccumulation and degradation of drugs in stool-derived communities,NA,Unknown
+ST004112,Heart,heart,Full mwTab record,Nutrient competition predicts gut microbiome restructuring under drug perturbations,Bacteroides thetaiotaomicron,Non-human
+ST004161,Heart,heart,Full mwTab record,"Distinct plasma metabolomic alterations are associated with physical function, weight loss, and muscle mass in men with cancer",Homo sapiens,Human
+ST004166,Heart,heart,Full mwTab record,"Distinct skeletal muscle metabolomic alterations are associated with physical function, weight loss, and muscle mass in men with cancer",Homo sapiens,Human
+ST004202,Heart,heart,Full mwTab record,Targeted lipidomics of PHACTR1 overexpressing and knockdown HT1080 stable cell lines,Homo sapiens,Human
+ST004231,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Metabolomic studies of H9c2 cells samples,Rattus norvegicus,Non-human
+ST004264,Heart,heart,Full mwTab record,Dynamic metabolic and molecular changes during seasonal shrinking in Sorex araneus,Sorex araneus,Non-human
+ST004278,Heart,heart,Full mwTab record,Investigating the immediate metabolic effects of acute alpha-ketoglutarate supplementation in mice,Mus musculus,Non-human
+ST004323,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Human Hearts intrinsically increase cardiomyocyte mitosis following myocardial infarction,Homo sapiens,Human
+ST004328,Heart,heart,Full mwTab record,Recipient Plasma Metabolomics as a Predictor of Heart Transplant Severe Primary Graft Dysfunction,Homo sapiens,Human
+ST004346,Heart,heart,Full mwTab record,Quantifying phosphatidylcholine species associated with T cell dysfunction in ovarian cancer ascites,Homo sapiens,Human
+ST004350,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,The metabolic effects of succinylation and desuccinylation of HADHB at lysine 292,Rattus norvegicus,Non-human
+ST004357,Heart,cardiomyocyte; heart,Full mwTab record,Metabolic Impact of Cardiomyocyte-Specific Nuclear Receptor Subfamily 4 Group A Member 2 (NR4A2) Induction on the Mouse Heart,Mus musculus,Non-human
+ST004412,Heart,heart,Full mwTab record,Plasma lipidomics characterization of mouse models of Down syndrome Dp16 and Dp16-2xIfnrs versus WT mice,Mus musculus,Non-human
+ST004413,Heart,heart,Full mwTab record,Plasma metabolomics characterization of mouse models of Down syndrome Dp16 and Dp16-2xIfnrs versus WT mice,Mus musculus,Non-human
+ST004414,Heart,heart,Full mwTab record,Plasma metabolomics characterization of the impact of high fat diet on the Down syndrome mouse model Dp16 versus WT mice,Mus musculus,Non-human
+ST004438,Heart,heart,Full mwTab record,Quantitative LC-MS analysis of NAD pathway metabolites in mouse plasma,Mus musculus,Non-human
+ST004439,Heart,heart,Full mwTab record,Quantitative LC-MS analysis of NAR in mouse plasma,Mus musculus,Non-human
+ST004443,Heart,heart,Full mwTab record,Profiling the small intestinal microbiota in vitro using 4 donors,Human gut microbiome,Human
+ST004445,Heart,heart,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation,Mus musculus,Non-human
+ST004531,Heart,cardiomyocyte; heart,Full mwTab record,Ex Vivo Hypothermic Perfusion Enables 48-Hour Heart Preservation and Bench-Top Functional Recovery via Normothermic Reperfusion in a Porcine Model,Sus scrofa,Non-human
+ST004535,Heart,heart,Full mwTab record,Extracellular and Intracellular DCA derivatives level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004539,Heart,heart,Full mwTab record,Extracellular short-chain fatty acid level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004544,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Molecular and Cellular Adaptations to Extended Hypothermic Oxygenated Perfusion in Donation-After-Circulatory-Death Hearts in a Porcine Model,Sus scrofa,Non-human
+ST004548,Heart,heart,Full mwTab record,Extracellular amino acid level alteration,"Bacteroides thetaiotaomicron,Collinsella aerofaciens",Non-human
+ST004552,Heart,heart,Full mwTab record,Analysis Of Polar Metabolites By IC and HILIC-HRMS,Mus musculus,Non-human
+ST004560,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Heart),Mus musculus,Non-human
+ST004561,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Brain),Mus musculus,Non-human
+ST004562,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Intestine),Mus musculus,Non-human
+ST004564,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Liver),Mus musculus,Non-human
+ST004565,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Kidney),Mus musculus,Non-human
+ST004566,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Lung),Mus musculus,Non-human
+ST004567,Heart,heart,Full mwTab record,Metabolic Remodeling Patterns in Mice under Low-pressure and Hypoxic Conditions and β-nicotinamide mononucleotide intervention Study (Serum),Mus musculus,Non-human
+ST004575,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,13C3-Homocarnitine Isotope Tracing in AC16 Cells,Homo sapiens,Human
+ST004577,Heart,heart,Full mwTab record,"Measurement of acyl-homocarnitines, acyl-carnitines, and related species in mouse heart tissue",Mus musculus,Non-human
+ST004592,Heart,heart,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Kidney,Mus musculus,Non-human
+ST004593,Heart,heart,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Liver,Mus musculus,Non-human
+ST004594,Heart,heart,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Plasma,Mus musculus,Non-human
+ST004595,Heart,heart,Full mwTab record,Acyl-CoA–binding protein (ACBP): a poor-prognosis biomarker in sepsis and a target for disease mitigation - Spleen,Mus musculus,Non-human
+ST004709,Heart,heart,Full mwTab record,Role of tetrapeptide motifs PPXY motifs of alpha arrestin in cardiac metabolism,Mus musculus,Non-human
+ST004713,Heart,heart,Full mwTab record,Pregnancy precipitates metabolic imbalance and accelerates death in an animal model of mitochondrial cardiomyopathy,Mus musculus,Non-human
+ST004739,Heart,myocardium,Full mwTab record,GC/MS-based metabolomic analysis of lymphatic endothelial cells treated with epicardial adipose tissue–conditioned media from atrial fibrillation patients,Homo sapiens,Human
+ST004752,Heart,heart,Full mwTab record,Crop-specific vs. generalized effects of biostimulants - Untargeted Metabolomics for Cucumber,Cucumis sativus,Non-human
+ST004753,Heart,heart,Full mwTab record,Crop-specific vs. generalized effects of biostimulants - Untargeted Metabolomics for Pepper,Capsicum annuum,Non-human
+ST004754,Heart,heart,Full mwTab record,Crop-specific vs. generalized effects of biostimulants - Untargeted Metabolomics for Tomato,Solanum lycopersicum,Non-human
+ST004757,Heart,heart,Full mwTab record,Varicocele induces dysbiosis in the epididymis and impairs sperm motility via polyamine synthesis,Homo sapiens,Human
+ST004781,Heart,heart,Full mwTab record,Amino Acids in Mapping neuro-vascular unit communications reveals distinct angiogenic programs across developing brain regions,Mus musculus,Non-human
+ST004790,Heart,cardiac fibroblast; cardiac fibroblasts,Full mwTab record,TGFβ-activated kinase 1 signaling controls acquisition of the inflammatory fibroblast phenotype and regulates cardiac remodeling after myocardial infarction,Mus musculus,Non-human
+ST004792,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Metabolic Changes Induced by Berberine Pretreatment and Subsequent FMT in Antibiotic–PRRSV Damaged Piglets,Sus scrofa,Non-human
+ST004837,Heart,heart,Full mwTab record,Qihuang Jianpi Zishen decoction ameliorates lupus nephritis by reshaping an Akkermansia–HK3–lactate immunometabolic axis: a multi-omics study in MRL/lpr mice,Mus musculus,Non-human
+ST004871,Heart,heart,Full mwTab record,Chronic inflammation in Huntington disease in brain,Mus musculus,Non-human
+ST004889,Heart,cardiomyocyte; heart,Full mwTab record,Untargeted metabolomic profiling of cardiac tissues from adult inducible cardiomyocyte-specific ASB2 knockout mice,Mus musculus,Non-human
+ST004906,Heart,heart,Full mwTab record,Repairing Atp10D in C57Bl/6J mice restores protein expression but does not mitigate metabolic stress from high fat diet,Mus musculus,Non-human
+ST004931,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Untargeted LC-MS Salivary Metabolomics Reveals HIV/AIDS-Associated Metabolic Alterations Linked to Oral Fungal Dysbiosis,Homo sapiens,Human
+ST004938,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Generation of human cardiomyocytes with adult-like metabolism by a chemically defined medium for mitochondrial disease modeling,Homo sapiens,Human
+ST004945,Heart,heart,Full mwTab record,Discovery of Serum Biomarkers for Early Detection of Rabies Virus Infection Using Global Metabolic Profiling,Mus musculus,Non-human
+ST004946,Heart,cardiomyocyte; cardiomyocytes,Full mwTab record,Untargeted LC-MS metabolomics of serum and intestinal luminal contents from db/db and wild-type mice,Mus musculus,Non-human
+ST004992,Heart,heart,Full mwTab record,"Cecum data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST004994,Heart,heart,Full mwTab record,"Plasma data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST005014,Heart,cardiomyocyte; cardiomyocytes; heart; myocardium,Full mwTab record,Platelet-Engineered AAV Gene Therapy Targets Myocardial CD36 and Reprograms Fatty Acid Metabolism for Heart Regeneration and Repair,Rattus norvegicus,Non-human
+ST005022,Heart,heart,Full mwTab record,"Urine data of project ""Organ-Specific Transcriptional and Metabolic Remodelling During Late Mouse Adolescence""",Mus musculus,Non-human
+ST005033,Heart,cardiac fibroblast; cardiac fibroblasts,Full mwTab record,Gfpt2 Regulates Fibroblast Activation by Glutathione Metabolism,Mus musculus,Non-human
+ST005062,Heart,cardiomyocyte; heart,Full mwTab record,Myocardial lipidomics in a mouse ischemia-reperfusion model: platelet-mediated CD36 knockdown (Plt-AAV-CD36KD) versus free AAV and control,Mus musculus,Non-human
+ST005181,Heart,heart,Full mwTab record,Microbiota-mediated naringenin release limits postoperative acute gastrointestinal injury by suppressing ferroptosis,Homo sapiens,Human
+ST005210,Heart,heart; myocardium,Full mwTab record,Targeted and untargeted metabolomics and lipidomics of paired epicardial adipose tissue and left ventricular myocardium from 47 human donor hearts,Homo sapiens,Human
+ST005256,Heart,heart,Full mwTab record,Fine-Tuning Eat-me Signal by Phosphatidylserine Unsaturation Safeguards Murine Erythroid Differentiation,"Mus musculus, Homo sapiens",Human
+ST005266,Heart,cardiac fibroblast; cardiac fibroblasts; heart,Full mwTab record,13C6-Glucose labeled stable-isotope resolved metabolomics (SIRM) for cardiac myofibroblast differentiation and function,Mus musculus,Non-human
+ST005296,Heart,heart; myocardium,Full mwTab record,Diosgenin sustains cardiac fatty acid metabolism via directly stablizing HSP90 to protect heart,Mus musculus,Non-human
+ST005352,Heart,heart,Full mwTab record,Multi-organ multi-omics reveals ferroptosis and metabolic reprogramming in pro-inflammatory diet-induced cardiovascular-kidney-metabolic syndrome,Mus musculus,Non-human
+ST005380,Heart,cardiomyocyte; cardiomyocytes; heart,Full mwTab record,Untargeted metabolomics analysis of fecal samples from diabetic cardiomyopathy mice to investigate the mechanism underlying the protective effect of exercise,Mus musculus,Non-human
+ST005390,Heart,heart,Full mwTab record,Serum metabolome response to 12 months of aerobic exercise in IgA nephropathy: a randomized controlled trial,Homo sapiens,Human
