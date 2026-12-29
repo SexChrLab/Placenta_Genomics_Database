@@ -12,7 +12,7 @@
 # Last edited: 12-11-2026
 # ------------------------------------------------------------------------------
 
-# GEO searches last downloaded: 07-30-2026
+# GEO searches last downloaded: 11-24-2026
 
 # Placenta search terms:
 ## ("placenta"[MeSH Terms] OR placenta[All Fields]) OR ("trophoblasts"[MeSH Terms] OR
