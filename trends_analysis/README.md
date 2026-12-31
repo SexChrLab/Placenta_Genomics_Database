@@ -4,9 +4,6 @@ This directory contains code, figures, and supplementary material for analyzing 
 
 ```
 .
-├── geo_completed_sheet.xlsx                      # input data (GEO)
-├── Final_repository_metadata_combined_dbs.xlsx   # input data (other repositories)
-├── Additional_db_ai_answers.xlsx                 # input data (AI answers for other repositories)
 ├── code/
 │   ├── *.R                                       # one script per figure panel
 │   └── files_used_in_code/                       # lookup tables and other files used by the scripts
@@ -19,10 +16,6 @@ This directory contains code, figures, and supplementary material for analyzing 
 ## Input data
 
 Most scripts read the spreadsheets from the top level of this directory. Each script sets the working directory with a `setwd()` line at the top (under the comment "Change to the folder containing the data files"). Change it to the location of this `trends_analysis` folder on your computer.
-
-* *geo_completed_sheet.xlsx* (GEO entries, "Answers" sheet; last downloaded 11-04-2026)
-* *Final_repository_metadata_combined_dbs.xlsx* (entries from the other repositories, one sheet per repository; last downloaded 11-06-2026)
-* *Additional_db_ai_answers.xlsx* (AI answers for the papers linked to entries in the other repositories, one sheet per repository; last downloaded 12-21-2026)
 
 The tissue comparison (`placenta_vs_other_tissues.R`) uses its own search results, which are in `code/files_used_in_code/` (see below).
 
