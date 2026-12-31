@@ -1,0 +1,23 @@
+# Local inputs, release builds and private suggestion queues
+/private/
+/data/repositories*.json
+/instance/
+/dist/
+/build/
+*.db
+*.db-*
+*.sqlite*
+*.xls*
+*.zip
+*.log
+
+# Local configuration and tools
+.env
+.env.*
+*.pem
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store

@@ -1,0 +1,192 @@
+/* The introduction and contact stay put as the reader changes figures. */
+.about {
+    max-width: 1136px;
+    padding-bottom: 42px;
+    --spread: 43% minmax(0, 1fr);
+    --spread-gap: 5%;
+}
+.collection {
+    display: grid;
+    grid-template-columns: var(--spread);
+    grid-template-rows: auto 1fr;
+    grid-template-areas: "intro viewer" "contact viewer";
+    column-gap: var(--spread-gap);
+    align-items: start;
+    padding-top: clamp(36px, 4vw, 64px);
+}
+.collection > header { grid-area: intro; }
+.collection header p {
+    margin-top: 15px;
+    font-size: var(--lead);
+    line-height: var(--reading-height);
+    color: #334859;
+    text-wrap: pretty;
+}
+.collection header p a { font-weight: 500; }
+#contact { grid-area: contact; margin-top: clamp(30px, 3vw, 44px); scroll-margin-top: 30px; }
+#contact address { margin-top: 10px; font-style: normal; font-size: var(--body); line-height: var(--reading-height); }
+#contact span { font-size: var(--ui); color: var(--muted); }
+.reading p a { color: #145d80; text-decoration: underline; text-decoration-color: #b1c7d3; text-underline-offset: .16em; }
+.reading p a:hover { text-decoration-color: currentColor; }
+.plate { margin: 0 auto; max-width: 590px; }
+.specimen { position:relative; font-size: var(--body); }
+.specimen svg { width:100%; display:block; overflow:visible; }
+.specimen svg a { fill:var(--pigment); }
+.specimen path { stroke:#8599a5; stroke-width:1; vector-effect:non-scaling-stroke; fill:none; pointer-events:none; }
+.specimen circle { stroke:transparent; stroke-width:3px; pointer-events:all; }
+.specimen svg a.faded,.evidence-only .specimen circle:not(.linked) { fill:#e3e9ed; }
+.specimen-key { position:absolute; display:flex; align-items:baseline; flex-direction:column; color:var(--navy); font-weight: 500; line-height:1.15; transform:translateY(-50%); padding:5px; text-align:left; }
+.specimen-key span { color:var(--muted); font-variant-numeric:tabular-nums; font-weight: 400; margin-top:4px; font-size:1em; }
+.specimen-key.human,.specimen-key.mixed { align-items:end; text-align:right; }
+.specimen-key.human { right:80.6%; top:19.6%; }
+.specimen-key.mouse { left:80.7%; top:25%; }
+.specimen-key.mixed { right:57.5%; top:90.5%; }
+.specimen-key.other { left:74.7%; top:73.5%; }
+.specimen-key.highlight { color:var(--blue); text-decoration:underline; }
+.plate figcaption { color:var(--muted); display:flex; justify-content:center; align-items:center; font-size: var(--meta); gap:4px 18px; flex-wrap:wrap; margin-top:4px; }
+.plate label { display:flex; align-items:center; gap:7px; color:var(--blue); min-height:34px; }
+.plate label:hover { text-decoration:underline; }
+.plate input { margin:0; accent-color:var(--navy); width:15px; height:15px; }
+
+/* The two interactive views share the space next to the introduction. */
+.figures { grid-area: viewer; min-width: 0; scroll-margin-top: 24px; }
+#figure-nav {
+    display: flex;
+    max-width: 100%;
+    width: fit-content;
+    margin: 0 auto 24px;
+    padding: 4px;
+    background: #edf1f5;
+    border-radius: 13px;
+    color: var(--muted);
+    font-size: var(--meta);
+}
+#figure-nav a { display: flex; align-items: center; justify-content: center; min-height: 36px; border-radius: 10px; padding: 5px 18px; text-align: center; color: #455365; }
+#figure-nav a:hover { text-decoration: none; color: var(--blue); }
+#figure-nav a[aria-current] { font-weight: 600; color: var(--ink); background: white; box-shadow: 0 1px 4px #152c4d1a; }
+#figure-2 { padding-top: 16px; }
+.figure-head, .year-reading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 18px; }
+.figure-head { min-height: 40px; }
+.figure-content { min-width: 0; font-size: var(--body); font-variant-numeric: tabular-nums; }
+.figure-content h3, .reading h3 { font-size: var(--lead); }
+.figure-content button { color: var(--blue); min-height: 37px; text-underline-offset: .2em; }
+.figure-content button:disabled { color: var(--muted); cursor: default; }
+.figure-content button:enabled:hover { text-decoration: underline; }
+.figure-content .open-rows { font-weight: 600; }
+.figure-content .caption { font-size: var(--ui); line-height: 1.42; color: var(--muted); max-width: var(--measure); text-wrap: pretty; }
+.figure-content .caption { margin-top: 14px; }
+.pick { display: inline-flex; align-items: center; position: relative; max-width: 100%; color: var(--blue); }
+.pick select { width: 100%; min-width: 0; min-height: 40px; padding: 5px 22px 5px 0; border: 0; border-radius: 0; font: inherit; color: inherit; background: none; appearance: none; cursor: pointer; }
+.pick select:hover { text-decoration: underline; text-underline-offset: .2em; }
+.pick .chevron { position: absolute; right: 1px; width: 13px; pointer-events: none; transform: rotate(90deg); }
+@supports (field-sizing:content) { .pick select { field-sizing: content; width: auto; max-width: 100%; } }
+
+/* Each year has a full-height target. Keyboard users can also select by year. */
+#year-bars { display: grid; grid-template-columns: repeat(24, minmax(0,1fr)); margin: 30px 10px 36px; height: 157px; }
+#year-bars button { height: 100%; display: flex; align-items: end; justify-content: center; position: relative; }
+#year-bars i { width: 72%; height: var(--size); background: #548a89; }
+#year-bars button:enabled i { min-height: 2px; }
+#year-bars small, #year-bars span { position: absolute; font-size: var(--caption); line-height: 1.2; }
+#year-bars small { top: calc(100% + 8px); color: var(--muted); }
+#year-bars span { bottom: calc(var(--size) + 5px); visibility: hidden; font-weight: 600; color: var(--navy); }
+#year-bars [aria-pressed=true] i { background: var(--navy); }
+#year-bars [aria-pressed=true] span { visibility: visible; }
+#year-bars button:enabled:hover i { background: var(--coral); }
+#year-bars:has(button:enabled:hover) button span { visibility: hidden; }
+#year-bars button:enabled:hover span { visibility: visible; }
+#year-bars button:enabled:hover span::before,
+#year-bars button:focus-visible span::before { content: attr(data-date) " · "; font-weight: 400; }
+#year-bars span { white-space: nowrap; pointer-events: none; }
+#year-bars button:first-child span { left: -8px; }
+#year-bars button:last-child span { right: -8px; }
+.year-reading .pick { font-weight: 600; }
+#annual-samples { font-size: var(--meta); color: var(--muted); margin-right: auto; }
+
+/* Keep the caption beside its plate on wide pages and below it on mobile. */
+#originals {
+    display: grid;
+    grid-template-columns: var(--spread);
+    column-gap: var(--spread-gap);
+    align-items: center;
+    margin-top: clamp(52px, 5vw, 80px);
+    scroll-margin-top: 24px;
+}
+#originals figure {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: var(--spread);
+    column-gap: var(--spread-gap);
+    align-items: start;
+}
+#originals figure > a { grid-area: 1 / 2; }
+#originals .caption { grid-area: 1 / 1; max-width: 42ch; font-size: var(--body); line-height: var(--reading-height); }
+#originals .caption a { display: block; width: fit-content; padding-block: 10px; }
+#originals figure, #originals img { min-width: 0; }
+/* The title wraps on narrow screens while the two arrow targets stay in place. */
+#original-controls { display: grid; grid-template-columns: minmax(0,1fr) 44px 44px; gap: 6px; align-items: center; }
+#original-controls .pick { justify-self: start; padding-right: 22px; min-height: 44px; line-height: 1.3; margin-right: 4px; }
+#original-controls select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+#original-controls .pick:has(:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
+#original-controls .pick:hover #original-name { text-decoration: underline; text-underline-offset: .2em; }
+#original-controls button { display: grid; place-items: center; width: 44px; height: 44px; color: var(--navy); border-radius: 50%; }
+#original-controls button:hover, #original-controls button:active { background: var(--wash); color: var(--blue); }
+#original-controls .arrow { width: 21px; height: 18px; }
+#original-prev .arrow { transform: rotate(180deg); }
+#originals img { display: block; margin-block: 18px; max-width: 100%; height: auto; aspect-ratio: auto 17/22; }
+#originals figure:not([hidden]) ~ figure:not([hidden]) { margin-top: 30px; }
+#figure-matches { margin-top: 34px; scroll-margin-top: 20px; }
+#figure-matches .caption { margin-top: 0; }
+#match-rows { margin: 16px 0 0; padding: 0; list-style: none; }
+#match-rows a { display: block; padding-block: 10px; line-height: 1.32; overflow-wrap: anywhere; color: var(--ink); }
+#match-rows small { display: block; margin-top: 4px; font-size: var(--meta); color: var(--blue); }
+
+.reading { max-width: var(--measure); font-size: var(--lead); margin: 76px auto 0; line-height: var(--reading-height); }
+.reading, .reading [id] { scroll-margin-top: 35px; }
+.reading p { margin-top: 13px; text-wrap: pretty; }
+.reading h3 { margin-top: 26px; }
+
+@media (max-width: 980px) {
+    .about { --spread-gap: 4%; }
+    .collection header p { font-size: var(--body); }
+    .specimen-key.other { max-width: 26%; }
+    .plate figcaption, .specimen-key { font-size: var(--caption); }
+}
+@media (max-width: 820px) {
+    .about { max-width: 620px; }
+    .collection { display: block; padding-top: 26px; }
+    .figures { margin-top: 26px; }
+    #figure-nav { margin-bottom: 14px; }
+    #figure-2 { padding-top: 0; }
+    #contact { margin-top: 42px; }
+    #originals, #originals figure { display: block; }
+    #original-controls { margin-top: 14px; }
+    #originals .caption { max-width: var(--measure); }
+    #originals img { margin-top: 10px; }
+    .plate { max-width: 480px; }
+    .plate figcaption { margin-top: 6px; gap: 0 14px; }
+    .figure-content { font-size: var(--ui); }
+    .figure-content h3 { font-size: var(--body); }
+    .figure-head { gap: 0 15px; }
+    .reading { font-size: var(--body); }
+}
+@media (max-width: 540px) {
+    #figure-nav a { padding-inline: 12px; font-size: var(--caption); }
+    #contact address { font-size: var(--ui); }
+    .plate figcaption { gap: 0 10px; }
+    .specimen-key { font-size: var(--caption); padding: 3px; }
+    .specimen-key.other { max-width: 25%; }
+    #year-bars { margin-inline: 13px; height: 130px; }
+    #year-bars small { font-size: var(--caption); }
+    #year-bars button:nth-child(2) span { left: -10px; }
+    #year-bars button:nth-last-child(2) span { right: -10px; }
+    .year-reading { gap: 0 10px; }
+    #annual-samples:not(:empty) { flex-basis: 100%; order: 1; }
+    .figure-content .caption { font-size: var(--meta); }
+}
+@media (max-width: 365px) {
+    #year-bars button:nth-child(4) small { visibility: hidden; }
+    #figure-nav a { padding-inline: 10px; }
+    .plate figcaption { gap: 0 6px; }
+    .plate label { gap: 4px; }
+    .plate input { width: 13px; height: 13px; }
+}

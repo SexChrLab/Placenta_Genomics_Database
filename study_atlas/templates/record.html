@@ -1,0 +1,130 @@
+{% macro long_text(value, excerpt, action='Read more') -%}
+<details class="long-text">
+    <summary><span>{{ excerpt }}</span> <b>{{ action }}</b><b>Show less</b></summary>
+    <p>{{ value }}</p>
+</details>
+{%- endmacro %}
+
+{% macro fields(items) %}
+{% set rows = namespace(missing=[]) %}
+<dl class="field-list">
+    {% for label, value in items %}
+    {% set text = value|answer %}
+    {% if text == 'Not reported' %}
+    {% set rows.missing = rows.missing + [label] %}
+    {% else %}
+    <div>
+        <dt>{{ label }}</dt>
+        <dd>{% if text|length > 240 %}{{ long_text(text, text|truncate(130), 'Show all') }}{% else %}{{ text }}{% endif %}</dd>
+    </div>
+    {% endif %}
+    {% endfor %}
+</dl>
+{% if rows.missing %}
+<details class="unreported">
+    <summary>{{ rows.missing|length }} {{ 'field' if rows.missing|length == 1 else 'fields' }} not reported</summary>
+    <ul>{% for label in rows.missing %}<li>{{ label }}</li>{% endfor %}</ul>
+</details>
+{% endif %}
+{% endmacro %}
+
+{# Only group questions asking whether a variable was reported. A negative
+   answer about the study itself (e.g. delivery before collection) stays literal. #}
+{% macro reporting(items, source='summary') %}
+{% set groups = {'Yes': [], 'No': []} %}
+{% for row in items %}
+    {% if source == 'geo' %}
+        {% set key, item = row %}
+        {% set status = item.answers|first if item.answers|length == 1 else 'Answers differ' %}
+    {% elif source == 'dataset' %}
+        {% set key, item, status = row.question, row, row.answer %}
+    {% else %}
+        {% set key, item = row %}
+        {% set status = item %}
+    {% endif %}
+    {% set _ = groups.setdefault(status or 'No answer', []).append((key, item)) %}
+{% endfor %}
+<dl class="field-list reporting{% if source != 'summary' %} reporting-notes{% endif %}">
+    {% for status, records in groups.items() if records %}
+    <div>
+        <dt>{{ {'Yes': 'Reported', 'No': 'Not reported'}.get(status, status) }}</dt>
+        <dd>
+            {% if source == 'summary' %}
+                {%- for label, value in records -%}
+                    {% if loop.first %}{{ label }}{% else %}, {{ label[0]|lower }}{{ label[1:] }}{% endif %}
+                {%- endfor -%}
+            {% else %}
+                {% for question, item in records %}
+                    {{ caller(question, item) }}
+                {% endfor %}
+            {% endif %}
+        </dd>
+    </div>
+    {% endfor %}
+</dl>
+{% endmacro %}
+
+{% macro note_label(label, grouped) -%}
+    {%- if grouped -%}
+        {{ label|replace(' provided', '')|replace(' Provided', '')
+            |replace('Gestational Age', 'Gestational age')|replace('Sex of Offspring', 'Offspring sex')
+            |replace(' Height', ' height')|replace(' Weight', ' weight')|replace(' Pre-pregnancy', ' pre-pregnancy') }}
+    {%- else -%}{{ label }}{%- endif -%}
+{%- endmacro %}
+
+{% macro prose(title, value) %}
+{% if value %}
+<section class="prose">
+    <h2>{{ title }}</h2>
+    {% if value|length > 385 %}
+    {{ long_text(value, value|reading_excerpt) }}
+    {% else %}<p>{{ value }}</p>{% endif %}
+</section>
+{% endif %}
+{% endmacro %}
+
+{% macro chapter(key, title, preview) %}
+<details class="chapter" id="{{ key }}">
+    <summary><strong>{{ title }}</strong><span>{{ preview|truncate(64, false, "…") }}</span></summary>
+    <div class="chapter-body">{{ caller() }}</div>
+</details>
+{% endmacro %}
+
+{% macro name_links(value, index, authors=false) -%}
+{% for part, is_name in value|name_parts(authors) -%}
+{% if is_name %}<a class="person-search" href="{{ index }}?q=name%3A{{ part|urlencode }}" title="Find studies by {{ part }}">{{ part }}</a>{% else %}{{ part }}{% endif %}
+{%- endfor %}
+{%- endmacro %}
+
+{% macro mail_list(addresses, index, verified=true) -%}
+{% for item in addresses -%}
+<span class="contact-email">{% if item.name %}{{ name_links(item.name, index) }} · {% endif %}{% if verified %}<a href="mailto:{{ item.email }}">{{ item.email }}</a>{% else %}{{ item.email }}{% endif %}</span>
+{%- endfor %}
+{%- endmacro %}
+
+{% macro contact_fields(people, country, source, url, index) %}
+<dl class="field-list study-contacts">
+    {% if people.name or people.emails %}
+    <div><dt>{{ people.role }}</dt><dd>{{ name_links(people.name, index) }}{{ mail_list(people.emails, index) }}</dd></div>
+    {% endif %}
+    {% if people.organization %}
+    <div><dt>Organization</dt><dd>{{ people.organization }}</dd></div>
+    {% endif %}
+    {% if country|display('') %}
+    <div><dt>{{ 'Submitter country' if source == 'GEO' else 'Affiliation country' }}</dt><dd>{{ country }}</dd></div>
+    {% endif %}
+    {% if people.pubmed %}
+    <div><dt>PubMed authors</dt><dd>{{ mail_list(people.pubmed, index) }}</dd></div>
+    {% endif %}
+    {% if people.author or people.paper_emails %}
+    <div><dt>{{ 'Paper contact' if people.paper_emails else 'Paper author' }}</dt><dd>{{ name_links(people.author, index, true) }}{{ mail_list(people.paper_emails, index, 'email' not in people.checks) }}
+        {%- if people.checks %}<small>Check the {{ people.checks|join(' and ') }} in the paper. The review could not verify it.</small>
+        {%- elif not people.paper_emails %}<small>The review lists an author without a correspondence address.</small>
+        {%- endif -%}
+    </dd></div>
+    {% endif %}
+    {% if not (people.emails or people.paper_emails or people.pubmed) %}
+    <div><dt>Contact details</dt><dd>No email listed. <a href="{{ url }}" target="_blank" rel="noopener">Check {{ source }}</a></dd></div>
+    {% endif %}
+</dl>
+{% endmacro %}

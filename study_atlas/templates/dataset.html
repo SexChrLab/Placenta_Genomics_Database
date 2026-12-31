@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% from "record.html" import fields, prose, chapter, reporting, note_label, contact_fields %}
+{% block title %}{{ dataset.accession }} · Placenta Study Atlas{% endblock %}
+{% block description %}{{ dataset.title }}{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ root }}static/datasets.css?v=atlas-20">
+<link rel="stylesheet" href="{{ root }}static/record.css?v=atlas-21">
+{% endblock %}
+
+{% macro source(title, url, label) -%}
+<a class="external" href="{{ url }}" title="{{ label }}" target="_blank" rel="noopener">{{ title }}<span class="visually-hidden"> {{ label }}</span> {{ arrow() }}</a>
+{%- endmacro %}
+
+{% macro answer(item, grouped=false) %}
+<details class="evidence-note{% if item.answer|length < 16 %} short-answer{% endif %}">
+    <summary>
+        <strong>{{ note_label(item.label, grouped) }}{% if item.check %} <small>Check source</small>{% endif %}</strong>
+        <span{% if grouped %} class="visually-hidden"{% endif %}>{{ item.answer }}</span>
+    </summary>
+    {% for note in item.evidence %}
+        {% if note.quote %}<blockquote>{{ note.quote }}</blockquote>{% endif %}
+        <footer>
+            <span>{{ note.verification }}</span>
+            {% if note.paper.isdigit() %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ note.paper }}/">PMID {{ note.paper }}</a>
+            {% elif note.paper.startswith('10.') %}<a href="https://doi.org/{{ note.paper|urlencode }}">{{ note.paper }}</a>
+            {% elif note.paper %}<span>{{ note.paper }}</span>{% endif %}
+            {% if note.source %}<span>{{ note.source }}</span>{% endif %}
+            {% if note.location %}<span>{{ note.location }}</span>{% endif %}
+        </footer>
+    {% endfor %}
+</details>
+{% endmacro %}
+
+{% block main %}
+{% set organism = dataset.organism %}
+{% set people = dataset|study_contacts %}
+{% set show_topic = dataset.topic and dataset.description|length < 90 %}
+{% set multiple = dataset.publications|length > [dataset.pmid,dataset.pmcid,dataset.doi]|select|list|length %}
+<article class="wrap record dataset-record" data-key="{{ dataset.key }}">
+    <nav class="record-nav" aria-label="Dataset navigation">
+        <a class="back-link" href="{{ root }}datasets{{ ext }}{% if position >= 25 %}?page={{ position // 25 + 1 }}{% endif %}#{{ dataset.key }}">{{ chevron() }} Back to datasets</a>
+        <div class="neighbors">
+            <a class="previous" {% if previous %}href="{{ root }}dataset/{{ previous.key }}{{ ext }}"{% else %}hidden{% endif %}>{{ chevron() }} Previous<span> dataset</span></a>
+            <a class="next" {% if following %}href="{{ root }}dataset/{{ following.key }}{{ ext }}"{% else %}hidden{% endif %}>Next<span> dataset</span> {{ chevron() }}</a>
+        </div>
+    </nav>
+    <header class="record-title">
+        <div class="record-meta">
+            <div class="study-id" data-species="{{ 'Multiple species' if ';' in organism else (organism.split(' (')[0] or 'Unrecorded') }}">
+                <span class="accession">{{ dataset.accession }}</span>
+                {% if organism %}<i class="organism">{{ organism }}</i>{% endif %}
+            </div>
+            <div class="result-meta">
+                {% if dataset.sample_size %}<span>{{ dataset.sample_size }} placental sample{{ '' if dataset.sample_size|string == '1' else 's' }}</span>{% endif %}
+                {% if dataset.data_type and dataset.data_type|length < 55 %}<span>{{ dataset.data_type }}</span>{% endif %}
+            </div>
+        </div>
+        <h1>{{ dataset.title }}</h1>
+        <nav class="record-sources" aria-label="Original sources">
+            {{ source(dataset.database, dataset.url, dataset.accession) }}
+            {% if dataset.pmid %}{{ source('PubMed', 'https://pubmed.ncbi.nlm.nih.gov/' ~ dataset.pmid ~ '/', dataset.pmid) }}{% endif %}
+            {% if dataset.pmcid %}{{ source('PubMed Central', 'https://pmc.ncbi.nlm.nih.gov/articles/' ~ dataset.pmcid ~ '/', dataset.pmcid) }}{% endif %}
+            {% if dataset.doi %}{{ source('DOI', 'https://doi.org/' ~ dataset.doi|urlencode, dataset.doi) }}{% endif %}
+        </nav>
+    </header>
+    <div class="record-content">
+        <div class="overview">
+            {% if show_topic %}
+                {{ prose('Publication topic', dataset.topic) }}
+                {% if sections['Study and sampling'][0].check %}<p class="check-note">Check this summary against the original publication.</p>{% endif %}
+            {% else %}
+                {{ prose('Assay' if dataset.description|length < 90 else 'Dataset description', dataset.description) }}
+            {% endif %}
+            {% if dataset.instrument %}<p class="dataset-instrument"><span>Instrument</span> {{ dataset.instrument }}</p>{% endif %}
+        </div>
+        {% call chapter('repository-details', 'Repository and contacts', people.summary or dataset.database) %}
+            {{ contact_fields(people, dataset.metadata.get('Affiliation country'), dataset.database, dataset.url, root ~ 'datasets' ~ ext) }}
+            {% if show_topic %}{{ prose('Assay', dataset.description) }}{% endif %}
+            {% if dataset.data_type %}{{ fields([('Data type',dataset.data_type)]) }}{% endif %}
+            {{ fields(short_fields) }}
+            {% for label, value in dataset.metadata.items() if value|length > 180 and label not in ('Organization', 'Affiliation country') %}
+                {{ prose(label, value) }}
+            {% endfor %}
+            {% if multiple %}
+            <h2>All publication identifiers</h2>
+            <nav class="record-sources" aria-label="Publication identifiers">
+                {% for ref in dataset.publications %}{{ source(ref.label, ref.url, '') }}{% endfor %}
+            </nav>
+            {% endif %}
+        {% endcall %}
+
+        <section id="annotations">
+            <h2>Paper annotations</h2>
+            {% if sections %}
+            <p class="muted">The December 2026 review used AI to extract answers. “Not reported” means the review found no mention of that detail. Open a question to see the source notes and any available excerpts.</p>
+            {% else %}
+            <p class="muted">{% if dataset.status == 'No publication listed' %}The repository record lists no associated publication.{% else %}The December 2026 review had no usable text from the listed publications.{% endif %}</p>
+            {% endif %}
+            {% if dataset.omitted %}
+            <details class="unreported missing-sources">
+                <summary>{% if sections %}Partial coverage · {% endif %}{{ dataset.omitted|length }} {{ 'source' if dataset.omitted|length == 1 else 'sources' }} omitted</summary>
+                <ul>{% for missing in dataset.omitted %}<li>{{ missing }}</li>{% endfor %}</ul>
+            </details>
+            {% endif %}
+            {% for heading, items in sections.items() %}
+            {% call chapter('questions-' ~ loop.index, heading, previews.get(heading) or items|length ~ ' questions') %}
+                {% if heading in ('Pregnancy and offspring', 'Parents and ancestry') %}
+                    {% call(question, item) reporting(items, 'dataset') %}
+                        {{ answer(item, true) }}
+                    {% endcall %}
+                {% else %}
+                    {% for item in items %}{{ answer(item) }}{% endfor %}
+                {% endif %}
+            {% endcall %}
+            {% endfor %}
+        </section>
+    </div>
+</article>
+{% endblock %}
+{% block scripts %}
+<script src="{{ root }}static/entry.js?v=atlas-21" defer></script>
+<script src="{{ root }}static/datasets.js?v=atlas-22" defer></script>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% macro year_range(first, last, start=None, end=None, label='Submission year', form='repositoryFilters', note='') -%}
+{% set first, last = first|int, last|int %}
+{% set low = [first, [start|int, last]|min]|max if start else first %}
+{% set high = [first, [end|int, last]|min]|max if end else last %}
+{% set low, high = [low, high]|sort %}
+<details class="filter-section year-filter" id="year-filter" data-first="{{ first }}" data-last="{{ last }}"{% if low > first or high < last %} open{% endif %}>
+    <summary>{{ label }}</summary>
+    <div class="year-slider" hidden>
+        <div class="year-track"></div>
+        <input type="range" aria-label="Start year" min="{{ first }}" max="{{ high }}" value="{{ low }}">
+        <input type="range" aria-label="End year" min="{{ low }}" max="{{ last }}" value="{{ high }}">
+    </div>
+    <div class="year-fields">
+        {% for name, title, value in [('from_year', 'From', low), ('to_year', 'To', high)] %}
+        <label>{{ title }}
+            <select form="{{ form }}" name="{{ name }}" aria-label="{{ title }} year">
+                {% for year in range(first, last + 1) -%}
+                <option value="{{ year }}"{% if year == value %} selected{% endif %}>{{ year }}</option>
+                {% endfor %}
+            </select>
+        </label>
+        {% endfor %}
+    </div>
+    {% if note %}<p class="year-note">{{ note }}</p>{% endif %}
+</details>
+{%- endmacro %}

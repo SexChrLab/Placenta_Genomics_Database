@@ -1,0 +1,341 @@
+database,dataset_id,paper_keys,status,coverage,omitted_sources
+MassIVE,MSV000098596,,No publication listed,Not submitted,
+MassIVE,MSV000086385,31592669,No usable paper input,Not submitted,31592669 | Main text
+MassIVE,MSV000098334,,No publication listed,Not submitted,
+MassIVE,MSV000083000,29500430,Answered,All listed sources included,
+MassIVE,MSV000080693,26947931,Answered,All listed sources included,
+MassIVE,MSV000083950,23252913; 23362793,No usable paper input,Not submitted,23252913 | Main text; 23362793 | Main text
+MassIVE,MSV000084274,31675489,Answered,All listed sources included,
+MassIVE,MSV000085301,,No publication listed,Not submitted,
+MassIVE,MSV000086177,,No publication listed,Not submitted,
+MassIVE,MSV000091415,,No publication listed,Not submitted,
+MassIVE,MSV000093512,,No publication listed,Not submitted,
+MassIVE,MSV000093683,,No publication listed,Not submitted,
+MassIVE,MSV000095456,,No publication listed,Not submitted,
+MassIVE,MSV000095571,,No publication listed,Not submitted,
+MassIVE,MSV000096320,,No publication listed,Not submitted,
+MassIVE,MSV000097626,,No publication listed,Not submitted,
+MassIVE,MSV000097887,,No publication listed,Not submitted,
+MassIVE,MSV000100811,,No publication listed,Not submitted,
+MassIVE,MSV000082849,30986076,Answered,Partial,30986076 | NIHMS1024074-supplement-Supplementary_Tables.xlsx; 30986076 | pr8b00970_si_002.xlsx
+MassIVE,MSV000082860,,No publication listed,Not submitted,
+MassIVE,MSV000083135,,No publication listed,Not submitted,
+MassIVE,MSV000083199,31301205,Answered,Partial,31301205 | pmic-19-na-s001.zip
+MassIVE,MSV000083229,,No publication listed,Not submitted,
+MassIVE,MSV000084533,,No publication listed,Not submitted,
+MassIVE,MSV000084677,,No publication listed,Not submitted,
+MassIVE,MSV000085274,,No publication listed,Not submitted,
+MassIVE,MSV000085751,,No publication listed,Not submitted,
+MassIVE,MSV000085995,,No publication listed,Not submitted,
+MassIVE,MSV000086600,32328038,Answered,All listed sources included,
+MassIVE,MSV000086888,35292627,Answered,Partial,35292627 | 41467_2022_28663_moesm3_esm.avi; 35292627 | 41467_2022_28663_moesm4_esm.avi
+MassIVE,MSV000086970,34121116,Answered,All listed sources included,
+MassIVE,MSV000087870,37385330,Answered,Partial,37385330 | nihms1961402-supplement-supp_figure_mmc3.jpg; 37385330 | nihms1961402-supplement-supp_figure_mmc3_high_res.jpg; 37385330 | nihms1961402-supplement-supp_figure_mmc4.jpg; 37385330 | nihms1961402-supplement-supp_figure_mmc4_high_res.jpg; 37385330 | nihms1961402-supplement-table_s1.xlsx; 37385330 | nihms1961402-supplement-table_s2.csv; 37385330 | mmc1.xlsx
+MassIVE,MSV000088572,35189928,Answered,All listed sources included,
+MassIVE,MSV000088677,35292627,Answered,Partial,35292627 | 41467_2022_28663_moesm3_esm.avi; 35292627 | 41467_2022_28663_moesm4_esm.avi
+MassIVE,MSV000089080,,No publication listed,Not submitted,
+MassIVE,MSV000089260,,No publication listed,Not submitted,
+MassIVE,MSV000092346,,No publication listed,Not submitted,
+MassIVE,MSV000092349,,No publication listed,Not submitted,
+MassIVE,MSV000092388,,No publication listed,Not submitted,
+MassIVE,MSV000094508,,No publication listed,Not submitted,
+MassIVE,MSV000094962,39662110,Answered,All listed sources included,
+MassIVE,MSV000096079,,No publication listed,Not submitted,
+dbGaP,phs000103.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs000353.v1.p1,17805208; 17855807; 18787502; 19336370; 21145756,Answered,Partial,17805208 | Supplement list; 17855807 | Supplement list; 18787502 | Supplement list; 19336370 | Supplement list; 21145756 | Supplement list
+dbGaP,phs000735.v1.p1,24848255,Answered,All listed sources included,
+dbGaP,phs000791.v2.p1,20195257; 20852635; 22127213; 22495314; 22682255; 22960372; 23033340; 23255151; 23629413; 23708189; 23804400; 23804401; 23877302; 24728854,Answered,Partial,22127213 | nihms428121-supplement-supplementary_text.docx; 22960372 | Supplement list; 23033340 | Supplement list; 23255151 | Supplement list; 23804400 | Supplement list; 23804401 | Supplement list; 22495314 | 41586_2012_BFnature10933_MOESM259_ESM.zip; 22495314 | NIHMS393264-supplement-Supplementary_Data.zip
+dbGaP,phs000836.v7.p1,27881084,Answered,All listed sources included,
+dbGaP,phs000846.v1.p1,25886572,Answered,All listed sources included,
+dbGaP,phs000885.v1.p1,23540693; 24819516; 26510915,Answered,Partial,26510915 | Supplement list; 24819516 | 41467_2014_BFncomms4850_MOESM398_ESM.xls; 24819516 | 41467_2014_BFncomms4850_MOESM393_ESM.xls; 23540693 | mmc3.xlsx
+dbGaP,phs001178.v1.p1,1717; 20301589; 25970709,Answered,Partial,1717 | Main text; 20301589 | Supplement list; 25970709 | Main text
+dbGaP,phs001317.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs001320.v1.p1,29908643,No usable paper input,Not submitted,29908643 | Main text
+dbGaP,phs001498.v3.p2,25037579; 30232389; 34327846; 36620476; 38660759,Answered,All listed sources included,
+dbGaP,phs001535.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs001693.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs001717.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs001782.v2.p1,31639821; 34009305,Answered,Partial,34009305 | Supplement list
+dbGaP,phs001886.v6.p1,25124429; 31829938; 32662421; 35042863; 35260533; 38198568,Answered,Partial,25124429 | Supplement list; 32662421 | Publication and supplements; 35260533 | jciinsight-7-153921-s259.xlsx; 38198568 | NIHMS1983668-supplement-Data_File_S5.xlsx; 35260533 | jciinsight-7-153921-s254.xlsx; 31829938 | elife-52004-supp4.xls
+dbGaP,phs001937.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs002016.v1.p1,32864636,Answered,Partial,32864636 | mmc5.xlsx
+dbGaP,phs002075.v1.p1,16738145; 18514815; 20098735; 20652281; 23466142; 27583391; 31722942; 3684969,Answered,Partial,16738145 | Supplement list; 18514815 | Main text; 20652281 | Main text; 23466142 | Main text; 27583391 | Main text; 3684969 | Main text; 20098735 | pone.0008768.s004.xls
+dbGaP,phs002240.v1.p1,10.1101/785105,Answered,Partial,10.1101/785105 | Supplement list
+dbGaP,phs002905.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs003122.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs003151.v1.p1,26842272,Answered,Partial,26842272 | Supplement list
+dbGaP,phs003182.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs003619.v1.p1,34478338; 35653832; 35868418; 36584637; 36689866; 36695872; 37164652; 37216796; 38212375,Answered,Partial,35868418 | nihms1831951-supplement-1.eps; 35868418 | nihms1831951-supplement-2.eps; 35868418 | nihms1831951-supplement-3.eps; 35868418 | nihms1831951-supplement-4.eps; 36689866 | nihms1888772-supplement-figures4.eps; 37164652 | Supplement list; 37216796 | nihms1904237-supplement-1.docx; 37216796 | nihms1904237-supplement-2.docx; 36695872 | 204_2023_3444_MOESM3_ESM.xlsx; 37164652 | Supplementary Table 1_DMD.xlsx; 38212375 | 41380_2023_2403_MOESM3_ESM.xlsx
+dbGaP,phs003620.v1.p1,34478338; 35653832; 35868418; 36584637; 36689866; 36695872; 37164652; 37216796; 38212375,Answered,Partial,35868418 | nihms1831951-supplement-1.eps; 35868418 | nihms1831951-supplement-2.eps; 35868418 | nihms1831951-supplement-3.eps; 35868418 | nihms1831951-supplement-4.eps; 36689866 | nihms1888772-supplement-figures4.eps; 37164652 | Supplement list; 37216796 | nihms1904237-supplement-1.docx; 37216796 | nihms1904237-supplement-2.docx; 36695872 | 204_2023_3444_MOESM3_ESM.xlsx; 37164652 | Supplementary Table 1_DMD.xlsx; 38212375 | 41380_2023_2403_MOESM3_ESM.xlsx
+dbGaP,phs003971.v1.p1,,No publication listed,Not submitted,
+dbGaP,phs004305.v1.p1,,No publication listed,Not submitted,
+MetaboLights,MTBLS426,28641979,Answered,All listed sources included,
+MetaboLights,MTBLS666,30618166,No usable paper input,Not submitted,30618166 | Main text
+MetaboLights,MTBLS1629,38693261,Answered,All listed sources included,
+MetaboLights,MTBLS2148,34103526,Answered,All listed sources included,
+MetaboLights,MTBLS3091,41272439,Answered,All listed sources included,
+MetaboLights,MTBLS3345,37367877,Answered,All listed sources included,
+MetaboLights,MTBLS8621,,No publication listed,Not submitted,
+MetaboLights,MTBLS10266,,No publication listed,Not submitted,
+MetaboLights,MTBLS12316,,No publication listed,Not submitted,
+MetaboLights,MTBLS12552,,No publication listed,Not submitted,
+MetaboLights,MTBLS12560,,No publication listed,Not submitted,
+MetaboLights,MTBLS12695,,No publication listed,Not submitted,
+MetaboLights,MTBLS12696,,No publication listed,Not submitted,
+MetaboLights,MTBLS12795,,No publication listed,Not submitted,
+MetaboLights,MTBLS12796,,No publication listed,Not submitted,
+MetaboLights,MTBLS13103,,No publication listed,Not submitted,
+MetaboLights,MTBLS14423,,No publication listed,Not submitted,
+MetaboLights,MTBLS14946,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000120,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000122,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000405,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000415,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000686,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000748,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000751,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000855,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001038,29360753,Answered,All listed sources included,
+Metabolomics Workbench,ST001106,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001107,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001108,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001109,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001310,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001335,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001398,31951115,Answered,All listed sources included,
+Metabolomics Workbench,ST001448,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001692,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002134,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002135,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002151,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002441,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002797,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002814,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002878,,No publication listed,Not submitted,
+Metabolomics Workbench,ST002937,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003115,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003116,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003125,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003129,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003130,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003211,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003213,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003324,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003325,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003616,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003855,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003940,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003952,,No publication listed,Not submitted,
+Metabolomics Workbench,ST004185,,No publication listed,Not submitted,
+Metabolomics Workbench,ST004226,,No publication listed,Not submitted,
+Metabolomics Workbench,ST004282,,No publication listed,Not submitted,
+Metabolomics Workbench,ST004654,,No publication listed,Not submitted,
+Metabolomics Workbench,ST000445,,No publication listed,Not submitted,
+Metabolomics Workbench,ST001898,,No publication listed,Not submitted,
+Metabolomics Workbench,ST003542,,No publication listed,Not submitted,
+PRIDE,PXD080006,10.1021/acs.chemrestox.6c00191,Answered,All listed sources included,
+PRIDE,PXD079474,42596579,Answered,All listed sources included,
+PRIDE,PXD077489,,No publication listed,Not submitted,
+PRIDE,PXD076503,42345196,Answered,All listed sources included,
+PRIDE,PXD075393,,No publication listed,Not submitted,
+PRIDE,PXD075276,,No publication listed,Not submitted,
+PRIDE,PXD074780,10.1021/acs.chemrestox.6c00191,Answered,All listed sources included,
+PRIDE,PXD073804,42552612,Answered,All listed sources included,
+PRIDE,PXD072875,41624166,Answered,All listed sources included,
+PRIDE,PXD071811,41556081,Answered,Partial,41556081 | acel-25-e70352-s002.xlsx
+PRIDE,PXD071497,10.1038/s41419-026-08650-z,Answered,All listed sources included,
+PRIDE,PXD071192,41379876,Answered,All listed sources included,
+PRIDE,PXD070632,41303659,Answered,All listed sources included,
+PRIDE,PXD069219,41187081,Answered,All listed sources included,
+PRIDE,PXD069074,41406940,Answered,Partial,41406940 | mmc3.xlsx
+PRIDE,PXD068866,42008225,Answered,All listed sources included,
+PRIDE,PXD068733,41788817,Answered,All listed sources included,
+PRIDE,PXD068503,41621861,Answered,All listed sources included,
+PRIDE,PXD067948,10.1093/biolre/ioaf263,Answered,Partial,10.1093/biolre/ioaf263 | pdi_paper_supplementary_tables_ioaf263.xlsx
+PRIDE,PXD067538,10.1038/s41467-025-63806-3,Answered,Partial,10.1038/s41467-025-63806-3 | 41467_2025_63806_moesm1_esm.pdf
+PRIDE,PXD066032,10.1038/s43856-025-01103-2,Answered,All listed sources included,
+PRIDE,PXD065789,41437274,Answered,All listed sources included,
+PRIDE,PXD065794,,No publication listed,Not submitted,
+PRIDE,PXD065752,41437274,Answered,All listed sources included,
+PRIDE,PXD065490,41478154,No usable paper input,Not submitted,41478154 | Main text
+PRIDE,PXD065500,40778264,Answered,All listed sources included,
+PRIDE,PXD065451,41983059,Answered,Partial,41983059 | evcna-7-1-146-SupplementaryMaterials.zip
+PRIDE,PXD065017,40849295,Answered,All listed sources included,
+PRIDE,PXD064412,,No publication listed,Not submitted,
+PRIDE,PXD063772,,No publication listed,Not submitted,
+PRIDE,PXD063586,10.1038/s41598-025-16909-2,Answered,All listed sources included,
+PRIDE,PXD063404,10.1038/s41467-026-70437-9,No usable paper input,Not submitted,10.1038/s41467-026-70437-9 | Publication and supplements
+PRIDE,PXD063343,10.1038/s41467-026-70437-9,No usable paper input,Not submitted,10.1038/s41467-026-70437-9 | Publication and supplements
+PRIDE,PXD062326,41558810,No usable paper input,Not submitted,41558810 | Main text
+PRIDE,PXD061286,40166347,No usable paper input,Not submitted,40166347 | Publication and supplements
+PRIDE,PXD060921,41589124,No usable paper input,Not submitted,41589124 | Publication and supplements
+PRIDE,PXD059993,42253923,Answered,Partial,42253923 | MCO2-7-e70784-s002.xls
+PRIDE,PXD059725,10.1093/biolre/ioaf077,Answered,Partial,10.1093/biolre/ioaf077 | updated_supplementary_tables_ioaf077.xlsx
+PRIDE,PXD059395,39885209,Answered,Partial,39885209 | 41467_2025_56552_moesm4_esm.zip
+PRIDE,PXD059213,40789880,Answered,Partial,40789880 | 41598_2025_13918_moesm3_esm.jpg
+PRIDE,PXD057963,40500573,Answered,All listed sources included,
+PRIDE,PXD056796,40940337,Answered,Partial,40940337 | 41467_2025_62996_moesm3_esm.mp4; 40940337 | 41467_2025_62996_moesm4_esm.mp4; 40940337 | 41467_2025_62996_moesm5_esm.mp4
+PRIDE,PXD056566,40357704,Answered,Partial,40357704 | PMIC-25-e202400374-s002.xlsx
+PRIDE,PXD056380,39268985,Answered,All listed sources included,
+PRIDE,PXD056046,40298111,Answered,All listed sources included,
+PRIDE,PXD055623,10.1016/j.jprot.2024.105339,No usable paper input,Not submitted,10.1016/j.jprot.2024.105339 | Main text
+PRIDE,PXD055182,39321873,Answered,Partial,39321873 | mmc3.xlsx; 39321873 | mmc5.xlsx; 39321873 | mmc6.xlsx
+PRIDE,PXD055086,10.1021/acschembio.4c00443,Answered,Partial,10.1021/acschembio.4c00443 | NIHMS2055462-supplement-Excel_file_containing_analysis_of_MS-based_proteomics_data__related_to_Figures_2_and_S2.xlsx; 10.1021/acschembio.4c00443 | cb4c00443_si_002.xlsx
+PRIDE,PXD054348,40038668,Answered,Partial,40038668 | 12958_2025_1362_moesm11_esm.jpg; 40038668 | 12958_2025_1362_MOESM4_ESM.xlsx; 40038668 | 12958_2025_1362_MOESM2_ESM.xlsx; 40038668 | 12958_2025_1362_MOESM3_ESM.xlsx; 40038668 | 12958_2025_1362_MOESM1_ESM.xlsx
+PRIDE,PXD053739,39321873,Answered,Partial,39321873 | mmc3.xlsx; 39321873 | mmc5.xlsx; 39321873 | mmc6.xlsx
+PRIDE,PXD052445,10.3389/fcell.2024.1385712,Answered,All listed sources included,
+PRIDE,PXD052342,38965447,Answered,All listed sources included,
+PRIDE,PXD052106,10.3390/toxics12050348,Answered,All listed sources included,
+PRIDE,PXD052032,10.1021/acschembio.4c00443,Answered,Partial,10.1021/acschembio.4c00443 | NIHMS2055462-supplement-Excel_file_containing_analysis_of_MS-based_proteomics_data__related_to_Figures_2_and_S2.xlsx; 10.1021/acschembio.4c00443 | cb4c00443_si_002.xlsx
+PRIDE,PXD051974,39825080,Answered,All listed sources included,
+PRIDE,PXD051694,41350809,Answered,Partial,41350809 | 10020_2025_1344_moesm3_esm.pptx
+PRIDE,PXD051697,39152497,Answered,All listed sources included,
+PRIDE,PXD051516,10.1016/j.celrep.2024.114750,Answered,Partial,10.1016/j.celrep.2024.114750 | EMS202134-supplement-Supplementary_Material.zip
+PRIDE,PXD051236,41266492,Answered,All listed sources included,
+PRIDE,PXD051174,10.1021/acs.jproteome.4c00319,No usable paper input,Not submitted,10.1021/acs.jproteome.4c00319 | Main text
+PRIDE,PXD050237,38704457,Answered,All listed sources included,
+PRIDE,PXD050049,38594674,Answered,Partial,38594674 | 12964_2024_1567_moesm1_esm.zip
+PRIDE,PXD050024,39081929,Answered,All listed sources included,
+PRIDE,PXD048789,10.3389/fcell.2024.1382552,Answered,All listed sources included,
+PRIDE,PXD048494,38452349,Answered,Partial,38452349 | deae044_Supplementary_Table_S4.xlsx
+PRIDE,PXD048344,10.1002/prca.202400020,No usable paper input,Not submitted,10.1002/prca.202400020 | Main text
+PRIDE,PXD048340,10.1016/j.placenta.2024.06.005,No usable paper input,Not submitted,10.1016/j.placenta.2024.06.005 | Main text
+PRIDE,PXD048248,38341270,Answered,All listed sources included,
+PRIDE,PXD047766,38253038,Answered,Partial,38253038 | tutorial_video_cytovs_cwae005.mov; 38253038 | table_sii_cwae005.xlsx; 38253038 | table_sxii_cwae005.xlsx; 38253038 | all_sup_tables_cwae005.xlsx
+PRIDE,PXD047704,38427732,Answered,All listed sources included,
+PRIDE,PXD047445,38918475,Answered,Partial,38918475 | 41598_2024_65577_MOESM3_ESM.xlsx
+PRIDE,PXD047222,38427732,Answered,All listed sources included,
+PRIDE,PXD047037,10.1002/advs.202401060,Answered,All listed sources included,
+PRIDE,PXD045297,39028932,Answered,Partial,39028932 | crc-23-0549_table_s5_suppst5.xlsx; 39028932 | crc-23-0549_table_s6_suppst6.xlsx; 39028932 | crc-23-0549_table_s1_suppst1.xlsx; 39028932 | crc-23-0549_table_s4_suppst4.xlsx; 39028932 | crc-23-0549_table_s8_suppst8.xlsx; 39028932 | crc-23-0549_table_s2_suppst2.xlsx; 39028932 | crc-23-0549_table_s9_suppst9.xlsx
+PRIDE,PXD044330,39028932,Answered,Partial,39028932 | crc-23-0549_table_s5_suppst5.xlsx; 39028932 | crc-23-0549_table_s6_suppst6.xlsx; 39028932 | crc-23-0549_table_s1_suppst1.xlsx; 39028932 | crc-23-0549_table_s4_suppst4.xlsx; 39028932 | crc-23-0549_table_s8_suppst8.xlsx; 39028932 | crc-23-0549_table_s2_suppst2.xlsx; 39028932 | crc-23-0549_table_s9_suppst9.xlsx
+PRIDE,PXD043480,10.1021/acs.jproteome.4c00698,No usable paper input,Not submitted,10.1021/acs.jproteome.4c00698 | Main text
+PRIDE,PXD043483,39335340,Answered,All listed sources included,
+PRIDE,PXD042613,38570687,Answered,Partial,38570687 | 41586_2024_7283_moesm10_esm.mov; 38570687 | 41586_2024_7283_moesm3_esm.mov; 38570687 | 41586_2024_7283_moesm4_esm.mov; 38570687 | 41586_2024_7283_moesm5_esm.mov; 38570687 | 41586_2024_7283_moesm6_esm.mov; 38570687 | 41586_2024_7283_moesm7_esm.mov; 38570687 | 41586_2024_7283_moesm8_esm.mov; 38570687 | 41586_2024_7283_moesm9_esm.mov
+PRIDE,PXD042565,38468318,Answered,Partial,38468318 | 40104_2024_1002_MOESM1_ESM.xlsx
+PRIDE,PXD041917,37727901,No usable paper input,Not submitted,37727901 | Main text
+PRIDE,PXD041694,37834424,Answered,All listed sources included,
+PRIDE,PXD041325,38177284,Answered,Partial,38177284 | 41556_2023_1325_MOESM6_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM22_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM21_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM28_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM27_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM24_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM19_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM9_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM25_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM10_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM16_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM5_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM4_ESM.xlsx
+PRIDE,PXD037892,10.1038/s41467-023-38101-8,Answered,Partial,10.1038/s41467-023-38101-8 | 41467_2023_38101_MOESM3_ESM.xlsx; 10.1038/s41467-023-38101-8 | 41467_2023_38101_MOESM5_ESM.xlsx
+PRIDE,PXD041088,10.1186/s13287-023-03557-4,Answered,Partial,10.1186/s13287-023-03557-4 | 13287_2023_3557_MOESM1_ESM.xlsx
+PRIDE,PXD040311,37569298,Answered,All listed sources included,
+PRIDE,PXD039930,36864832,Answered,All listed sources included,
+PRIDE,PXD039719,37024684,Answered,Partial,37024684 | 41556_2023_1114_MOESM4_ESM.xlsx
+PRIDE,PXD039643,10.1002/prca.202300008,No usable paper input,Not submitted,10.1002/prca.202300008 | Main text
+PRIDE,PXD039611,37024684,Answered,Partial,37024684 | 41556_2023_1114_MOESM4_ESM.xlsx
+PRIDE,PXD039568,,No publication listed,Not submitted,
+PRIDE,PXD039402,38830841,Answered,Partial,38830841 | 41467_2024_48492_moesm4_esm.zip
+PRIDE,PXD039339,37316325,Answered,Partial,37316325 | LSA-2023-01972_TableS9.xlsx; 37316325 | LSA-2023-01972_TableS10.xlsx; 37316325 | LSA-2023-01972_TableS1.xlsx; 37316325 | LSA-2023-01972_TableS5.xlsx; 37316325 | LSA-2023-01972_TableS3.xlsx
+PRIDE,PXD038856,,No publication listed,Not submitted,
+PRIDE,PXD038133,36881336,Answered,Partial,36881336 | 12079_2023_736_MOESM2_ESM.xlsx
+PRIDE,PXD037388,36429055,Answered,All listed sources included,
+PRIDE,PXD036953,36302507,Answered,All listed sources included,
+PRIDE,PXD036535,36889440,Answered,Partial,36889440 | mmc3.xls; 36889440 | mmc2.csv
+PRIDE,PXD036368,36944665,Answered,All listed sources included,
+PRIDE,PXD036306,10.3389/fmed.2022.952827,Answered,All listed sources included,
+PRIDE,PXD036109,36968081,Answered,Partial,36968081 | mmc25.xlsx; 36968081 | mmc17.xlsx; 36968081 | mmc28.xlsx; 36968081 | mmc29.xlsx; 36968081 | mmc26.xlsx; 36968081 | mmc23.xlsx; 36968081 | mmc21.xlsx; 36968081 | mmc18.xlsx; 36968081 | mmc15.xlsx; 36968081 | mmc2.xlsx; 36968081 | mmc22.xlsx; 36968081 | mmc16.xlsx; 36968081 | mmc8.xlsx; 36968081 | mmc19.xlsx
+PRIDE,PXD035768,36445260,Answered,Partial,36445260 | pr2c00496_si_005.zip; 36445260 | pr2c00496_si_004.xlsx
+PRIDE,PXD035673,10.3390/molecules27175502,Answered,All listed sources included,
+PRIDE,PXD035202,35678669,Answered,Partial,35678669 | cimb-44-00140-s001.zip
+PRIDE,PXD035085,37153445,Answered,All listed sources included,
+PRIDE,PXD034963,10.1080/01652176.2023.2164908,Answered,All listed sources included,
+PRIDE,PXD034357,36821428,Answered,Partial,36821428 | gaad007_supplementary_data.zip
+PRIDE,PXD034108,36149860,Answered,All listed sources included,
+PRIDE,PXD033798,38177284,Answered,Partial,38177284 | 41556_2023_1325_MOESM6_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM22_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM21_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM28_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM27_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM24_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM19_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM9_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM25_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM10_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM16_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM5_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM4_ESM.xlsx
+PRIDE,PXD033750,38177284,Answered,Partial,38177284 | 41556_2023_1325_MOESM6_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM22_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM21_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM28_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM27_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM24_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM19_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM9_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM25_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM10_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM16_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM5_ESM.xlsx; 38177284 | 41556_2023_1325_MOESM4_ESM.xlsx
+PRIDE,PXD033289,35513694,No usable paper input,Not submitted,35513694 | Publication and supplements
+PRIDE,PXD033006,36505933,Answered,Partial,36505933 | mmc5.xlsx; 36505933 | mmc4.xlsx; 36505933 | mmc3.xlsx; 36505933 | mmc7.xlsx; 36505933 | mmc2.xlsx
+PRIDE,PXD032981,36097143,No usable paper input,Not submitted,36097143 | Main text
+PRIDE,PXD032792,35697783,Answered,Partial,35697783 | 41556_2022_932_MOESM4_ESM.xlsx
+PRIDE,PXD031845,35443134,Answered,All listed sources included,
+PRIDE,PXD031765,35814220,Answered,All listed sources included,
+PRIDE,PXD031795,35406725,Answered,Partial,35406725 | cells-11-01161-s001.zip
+PRIDE,PXD030342,,No publication listed,Not submitted,
+PRIDE,PXD030199,37628675,Answered,All listed sources included,
+PRIDE,PXD030200,37628675,Answered,All listed sources included,
+PRIDE,PXD029966,35236989,Answered,All listed sources included,
+PRIDE,PXD029146,36146834,No usable paper input,Not submitted,36146834 | Publication and supplements
+PRIDE,PXD028734,24391750,Answered,Partial,24391750 | Supplement list
+PRIDE,PXD028343,10.1038/s41598-021-02587-3,Answered,Partial,10.1038/s41598-021-02587-3 | 41598_2021_2587_MOESM2_ESM.xlsx
+PRIDE,PXD028162,35697783,Answered,Partial,35697783 | 41556_2022_932_MOESM4_ESM.xlsx
+PRIDE,PXD028111,35697783,Answered,Partial,35697783 | 41556_2022_932_MOESM4_ESM.xlsx
+PRIDE,PXD027581,36147480,Answered,Partial,36147480 | ijbsv18p5345s2.xlsx
+PRIDE,PXD027573,35797368,Answered,Partial,35797368 | pone.0270884.s014.sav; 35797368 | pone.0270884.s015.sav; 35797368 | pone.0270884.s016.sav; 35797368 | pone.0270884.s017.sav
+PRIDE,PXD027539,34616727,Answered,Partial,34616727 | Table_3.XLS; 34616727 | Table_1.XLS
+PRIDE,PXD027383,36149860,Answered,All listed sources included,
+PRIDE,PXD026858,34850819,No usable paper input,Not submitted,34850819 | Main text
+PRIDE,PXD026342,,No publication listed,Not submitted,
+PRIDE,PXD026243,,No publication listed,Not submitted,
+PRIDE,PXD025764,34582966,No usable paper input,Not submitted,34582966 | Main text
+PRIDE,PXD025711,34172827,Answered,Partial,34172827 | 42003_2021_2290_moesm4_esm.avi; 34172827 | 42003_2021_2290_moesm5_esm.avi; 34172827 | 42003_2021_2290_moesm6_esm.avi; 34172827 | 42003_2021_2290_moesm7_esm.avi; 34172827 | 42003_2021_2290_moesm8_esm.avi; 34172827 | 42003_2021_2290_moesm9_esm.avi
+PRIDE,PXD025390,40249643,Answered,Partial,40249643 | fsb2-39-e70556-s002.pptx; 40249643 | fsb2-39-e70556-s007.pptx; 40249643 | fsb2-39-e70556-s009.pptx
+PRIDE,PXD025006,34103657,Answered,All listed sources included,
+PRIDE,PXD024759,35678669,Answered,Partial,35678669 | cimb-44-00140-s001.zip
+PRIDE,PXD024154,34011972,No usable paper input,Not submitted,34011972 | Publication and supplements
+PRIDE,PXD023964,34264436,Answered,All listed sources included,
+PRIDE,PXD023849,34296254,No usable paper input,Not submitted,34296254 | Main text
+PRIDE,PXD023777,10.1002/prca.202100042,No usable paper input,Not submitted,10.1002/prca.202100042 | Main text
+PRIDE,PXD023454,33693820,Answered,Partial,33693820 | nxab005_supplemental_file.zip
+PRIDE,PXD021391,33172275,No usable paper input,Not submitted,33172275 | Main text
+PRIDE,PXD021873,33122198,No usable paper input,Not submitted,33122198 | Publication and supplements
+PRIDE,PXD020543,33898438,Answered,All listed sources included,
+PRIDE,PXD020438,32992125,Answered,Partial,32992125 | Supplement list
+PRIDE,PXD020329,33077789,Answered,All listed sources included,
+PRIDE,PXD020192,33107741,No usable paper input,Not submitted,33107741 | Main text
+PRIDE,PXD019391,33237582,No usable paper input,Not submitted,33237582 | Main text
+PRIDE,PXD019354,32942559,No usable paper input,Not submitted,32942559 | Publication and supplements
+PRIDE,PXD019331,32862708,Answered,Partial,32862708 | Supplement list
+PRIDE,PXD018999,34958949,Answered,Partial,34958949 | mmc3.xlsx
+PRIDE,PXD018302,33087697,Answered,Partial,33087697 | 41467_2020_19141_MOESM3_ESM.xlsx
+PRIDE,PXD018160,32907583,Answered,All listed sources included,
+PRIDE,PXD017195,32058040,Answered,All listed sources included,
+PRIDE,PXD015087,31919466,Answered,Partial,31919466 | 41467_2019_13973_MOESM4_ESM.xlsx
+PRIDE,PXD014572,35398993,Answered,All listed sources included,
+PRIDE,PXD010154,30777892,Answered,Partial,30777892 | 44320_2019_bfmsb188503_moesm4_esm.zip; 30777892 | 44320_2019_bfmsb188503_moesm7_esm.zip; 30777892 | 44320_2019_bfmsb188503_moesm9_esm.zip; 30777892 | msb-15-e8503-s004.zip; 30777892 | msb-15-e8503-s007.zip; 30777892 | msb-15-e8503-s009.zip; 30777892 | 44320_2019_BFMSB188503_MOESM5_ESM.zip; 30777892 | MSB-15-e8503-s005.zip; 30777892 | 44320_2019_BFMSB188503_MOESM6_ESM.zip; 30777892 | MSB-15-e8503-s006.zip; 30777892 | 44320_2019_BFMSB188503_MOESM8_ESM.zip; 30777892 | MSB-15-e8503-s008.zip; 30777892 | 44320_2019_BFMSB188503_MOESM3_ESM.zip; 30777892 | MSB-15-e8503-s003.zip; 30777892 | 44320_2019_BFMSB188503_MOESM10_ESM.zip; 30777892 | MSB-15-e8503-s010.zip
+PRIDE,PXD014300,32456206,Answered,All listed sources included,
+PRIDE,PXD014083,31592669,No usable paper input,Not submitted,31592669 | Main text
+PRIDE,PXD014019,31667643,Answered,All listed sources included,
+PRIDE,PXD012706,35191317,Answered,All listed sources included,
+PRIDE,PXD012478,30827932,Answered,All listed sources included,
+PRIDE,PXD012034,31772271,Answered,All listed sources included,
+PRIDE,PXD011783,31109997,Answered,Partial,31109997 | pnas.1811827116.sm01.avi; 31109997 | pnas.1811827116.sm02.avi; 31109997 | pnas.1811827116.sm03.avi; 31109997 | pnas.1811827116.sm04.avi; 31109997 | pnas.1811827116.sm05.avi; 31109997 | pnas.1811827116.sm06.avi; 31109997 | pnas.1811827116.sm07.avi; 31109997 | pnas.1811827116.sm08.avi; 31109997 | pnas.1811827116.sm09.avi; 31109997 | pnas.1811827116.sm10.avi; 31109997 | pnas.1811827116.sm11.avi; 31109997 | pnas.1811827116.sm12.avi; 31109997 | pnas.1811827116.sm13.avi; 31109997 | pnas.1811827116.sm14.avi
+PRIDE,PXD011722,30670847,No usable paper input,Not submitted,30670847 | Main text
+PRIDE,PXD011443,35256050,Answered,All listed sources included,
+PRIDE,PXD010899,30958262,Answered,Partial,30958262 | elife-41608-supp4.xlsx
+PRIDE,PXD010757,30425286,Answered,All listed sources included,
+PRIDE,PXD010630,30362765,No usable paper input,Not submitted,30362765 | Main text
+PRIDE,PXD010364,31027199,Answered,Partial,31027199 | ijms-20-02038-s001.zip
+PRIDE,PXD009825,30922127,Answered,Partial,30922127 | Supplement list
+PRIDE,PXD009361,30318839,No usable paper input,Not submitted,30318839 | Main text
+PRIDE,PXD009118,30487605,Answered,Partial,30487605 | ems80369-supplement-extended_data_table_1.eps; 30487605 | ems80369-supplement-extended_data_table_2.eps; 30487605 | ems80369-supplement-extended_data_table_3.eps; 30487605 | ems80369-supplement-video_1.avi; 30487605 | ems80369-supplement-video_2.avi; 30487605 | ems80369-supplement-video_3.avi; 30487605 | ems80369-supplement-video_4.avi; 30487605 | ems80369-supplement-video_5.avi; 30487605 | ems80369-supplement-video_6.avi
+PRIDE,PXD009025,30417587,Answered,All listed sources included,
+PRIDE,PXD008970,29610271,Answered,Partial,29610271 | supp_RA118.000696_136158_1_supp_105965_p6b1kt.xlsx; 29610271 | supp_RA118.000696_136158_1_supp_105958_p6rjww.xlsx
+PRIDE,PXD008600,29425317,No usable paper input,Not submitted,29425317 | Publication and supplements
+PRIDE,PXD008448,30031066,No usable paper input,Not submitted,30031066 | Main text
+PRIDE,PXD008368,36130519,Answered,Partial,36130519 | Supplement list
+PRIDE,PXD008079,30242111,Answered,Partial,30242111 | Supplement list
+PRIDE,PXD008078,29249356,Answered,All listed sources included,
+PRIDE,PXD007721,40831280,Answered,All listed sources included,
+PRIDE,PXD006991,33631433,Answered,Partial,33631433 | mmc28.xlsx; 33631433 | mmc24.xlsx; 33631433 | mmc17.xlsx; 33631433 | mmc27.xlsx
+PRIDE,PXD006755,10.1016/j.bbapap.2017.07.003,No usable paper input,Not submitted,10.1016/j.bbapap.2017.07.003 | Main text
+PRIDE,PXD006654,28965414,No usable paper input,Not submitted,28965414 | Main text
+PRIDE,PXD006291,29500430,Answered,All listed sources included,
+PRIDE,PXD005045,28317260,No usable paper input,Not submitted,28317260 | Main text
+PRIDE,PXD004951,28245787,Answered,All listed sources included,
+PRIDE,PXD004956,28831049,Answered,All listed sources included,
+PRIDE,PXD004955,28831049,Answered,All listed sources included,
+PRIDE,PXD004723,28960081,Answered,All listed sources included,
+PRIDE,PXD003419,27001287,No usable paper input,Not submitted,27001287 | Main text
+PRIDE,PXD003145,,No publication listed,Not submitted,
+PRIDE,PXD003003,26839151,No usable paper input,Not submitted,26839151 | Main text
+PRIDE,PXD002967,27250503,Answered,All listed sources included,
+PRIDE,PXD002578,26342040,Answered,All listed sources included,
+PRIDE,PXD002391,26947931,Answered,All listed sources included,
+PRIDE,PXD002183,26206133,Answered,Partial,26206133 | ncomms8776-s4.xlsx; 26206133 | ncomms8776-s5.xlsx; 26206133 | ncomms8776-s3.xlsx; 26206133 | ncomms8776-s9.xlsx; 26206133 | ncomms8776-s8.xlsx
+PRIDE,PXD001840,25915775,Answered,Partial,25915775 | Supplement list
+PRIDE,PXD001836,25915775,Answered,Partial,25915775 | Supplement list
+PRIDE,PXD000561,24669763; 24870542,Answered,All listed sources included,
+PRIDE,PXD000754,23252913; 23362793,No usable paper input,Not submitted,23252913 | Main text; 23362793 | Main text
+PRIDE,PXD000744,,No publication listed,Not submitted,
+PRIDE,PXD000473,25329061,Answered,All listed sources included,
+PRIDE,PRD000474,19536202,Answered,All listed sources included,
+PRIDE,PRD000032,17721511,No usable paper input,Not submitted,17721511 | Main text

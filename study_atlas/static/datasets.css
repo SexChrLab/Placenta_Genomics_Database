@@ -1,0 +1,42 @@
+.repository-plot { font-variant-numeric: tabular-nums; }
+.repository-plot button[value] {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 100%;
+    gap: 12px;
+    text-align: left;
+    padding-block: 11px;
+    font-size: var(--meta);
+    line-height: 1.4;
+}
+.repository-plot button b { font-size: var(--caption); font-weight: 400; color: var(--muted); }
+.repository-plot button[value]:enabled:hover { color: var(--blue); }
+.repository-plot button[aria-pressed=true] { font-weight: 600; color: var(--blue); }
+.repository-plot button[aria-pressed=true] .repo-name::after { content: " ×"; }
+.repository-plot button:disabled { color: var(--muted); }
+.dataset-options label { display: flex; align-items: center; gap: 10px; padding-block: 8px; }
+.dataset-record .dataset-instrument { display: flex; gap: 18px; margin-top: 15px; }
+.dataset-instrument span { color: var(--muted); }
+.dataset-record #annotations { scroll-margin-top: 20px; margin-top: 30px; }
+.dataset-record #annotations > p { max-width: var(--measure); font-size: var(--ui); }
+.dataset-record #annotations .chapter:not(.chapter ~ .chapter) { margin-top: 18px; }
+.dataset-record .missing-sources { width: fit-content; }
+.missing-sources summary, .dataset-record .check-note, .dataset-record .evidence-note small {
+    color: #934420;
+    font-weight: 500;
+}
+.dataset-record .check-note { font-size: var(--ui); margin-top: 6px; }
+.dataset-record .evidence-note small { margin-left: 8px; white-space: nowrap; }
+.dataset-record .evidence-note summary { padding-block: 13px; }
+.dataset-record .evidence-note summary strong { font-size: var(--ui); font-weight: 500; }
+.dataset-record .evidence-note:last-child { border-bottom: none; }
+
+
+@media (max-width: 760px) {
+    .repository-plot > summary { display: none; }
+    .repository-plot button[value] { font-size: var(--ui); }
+    .dataset-options { margin-bottom: 4px; }
+    .dataset-record .dataset-instrument { display: block; }
+    .dataset-instrument span { margin-right: 6px; }
+}

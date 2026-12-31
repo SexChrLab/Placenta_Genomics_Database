@@ -1,0 +1,116 @@
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Suggest a dataset · Placenta Study Atlas</title>
+    <meta name="description" content="Suggest a public placental omics dataset for review by the Atlas team.">
+    <link rel="icon" type="image/svg+xml" href="/Placenta_Genomics_Database/static/atlas.svg">
+    <link rel="preload" href="/Placenta_Genomics_Database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/Placenta_Genomics_Database/static/style.css?v=atlas-22">
+    <link rel="stylesheet" href="/Placenta_Genomics_Database/static/suggest.css?v=atlas-19">
+
+</head>
+<body data-site-base="/Placenta_Genomics_Database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/Placenta_Genomics_Database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/Placenta_Genomics_Database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/Placenta_Genomics_Database/repository.html" class="index-link">GEO studies</a>
+                <a href="/Placenta_Genomics_Database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/Placenta_Genomics_Database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/Placenta_Genomics_Database/suggest.html" aria-current="page">Suggest<span> a dataset</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+
+<article class="wrap suggestion">
+    <h1>Suggest a dataset</h1>
+    <p>Know a public placental dataset we missed? Share its title and either an accession or a link. The team reviews suggestions before adding them to the atlas.</p>
+    <form id="suggestion" method="post" action="/Placenta_Genomics_Database/api/suggestions" novalidate>
+        <label>Study or dataset title
+            <input name="dataset_title" required maxlength="500" autocomplete="off">
+        </label>
+        <div class="identifiers">
+            <label>Accession
+                <input name="accession" maxlength="80" placeholder="e.g. GSE185119" spellcheck="false" autocapitalize="none">
+            </label>
+            <span>or</span>
+            <label>Public link
+                <input name="dataset_url" type="url" maxlength="2048" placeholder="https://" spellcheck="false" autocapitalize="none">
+            </label>
+        </div>
+        <details>
+            <summary>Details and contact <span>(optional)</span></summary>
+            <div class="optional">
+                <label>Repository
+                    <select name="repository">
+                        <option value="Unknown">Detect from accession</option>
+
+                        <option>GEO</option>
+
+                        <option>dbGaP</option>
+
+                        <option>MassIVE</option>
+
+                        <option>MetaboLights</option>
+
+                        <option>Metabolomics Workbench</option>
+
+                        <option>PRIDE</option>
+
+                        <option>Other</option>
+
+                    </select>
+                </label>
+                <label>Organism <input name="species" maxlength="100"></label>
+                <label class="wide">Data type <input name="data_type" maxlength="150" placeholder="e.g. RNA sequencing"></label>
+                <label class="wide">Notes for the reviewer
+                    <textarea name="comments" maxlength="3000" rows="3" aria-describedby="public-info"></textarea>
+                </label>
+                <label>Your name <input name="name" autocomplete="name" maxlength="150"></label>
+                <label>Your email <input name="email" autocomplete="email" type="email" maxlength="254"></label>
+            </div>
+        </details>
+        <p id="public-info">Leave out details that could identify a study participant.</p>
+        <p id="mode" hidden></p>
+        <noscript>Enable JavaScript to use this form.</noscript>
+        <p id="feedback" role="alert" tabindex="-1"></p>
+        <button class="primary-btn" type="submit" hidden>Submit for review</button>
+    </form>
+    <div id="receipt" tabindex="-1" aria-live="polite" hidden>
+        <h2>Suggestion saved for review</h2>
+        <p>It will stay out of the public index until a reviewer has checked it.</p>
+        <a href="/Placenta_Genomics_Database/suggest.html">Suggest another dataset</a>
+        <a href="/Placenta_Genomics_Database/repository.html">Browse GEO studies</a>
+    </div>
+</article>
+
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/Placenta_Genomics_Database/about.html#sources">Sources and methods</a>
+            <a href="/Placenta_Genomics_Database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+
+    <script src="/Placenta_Genomics_Database/static/atlas.js?v=atlas-22" defer></script>
+    <script src="/Placenta_Genomics_Database/static/suggest.js?v=atlas-11" defer></script>
+</body>
+</html>

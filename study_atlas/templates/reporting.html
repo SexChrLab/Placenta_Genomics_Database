@@ -1,0 +1,38 @@
+{% set figures = [
+    ('1', 'Repositories and tissues', 'The paper compares searches across tissues and groups placental datasets by repository and molecule type.'),
+    ('2', 'Submissions by year', 'The first panel counts datasets across six repositories. The second shows sample counts for GEO studies.'),
+    ('3', 'Assays over time', 'Each panel follows one type of assay. A dataset can contribute to more than one panel.'),
+    ('4', 'Pregnancy details', 'The upper panel covers 1,537 GEO studies. The lower panel covers 1,193 with paper annotations. Some printed percentages differ from those calculated from the workbook.'),
+    ('5', 'Pregnancy complications', 'Of 370 GEO studies flagged for pregnancy complications, 369 name at least one condition. A study can appear in multiple categories.'),
+    ('6', 'Species and geography', 'A study can include multiple species. The map shows the locations of submitting institutions. Samples may have been collected elsewhere.'),
+    ('S2', 'Tissue comparisons', 'The five panels compare tissue searches in different repositories. Each panel has its own scale.'),
+    ('S3', 'Reporting across repositories', 'The comparison separates information in a repository record from information in a linked paper.')
+] %}
+<section class="figure-content" id="originals" aria-labelledby="paper-heading">
+    <h2 id="paper-heading">Figures from the paper</h2>
+    <div id="original-controls" hidden>
+        <label class="pick">
+            <span class="visually-hidden">Original figure</span>
+            <span id="original-name" aria-hidden="true"></span>{{ chevron() }}
+            <select id="original-picker">
+                {% for key, title, caption in figures %}
+                <option value="{{ key }}">Fig. {{ key }} · {{ title }}</option>
+                {% endfor %}
+            </select>
+        </label>
+        <button type="button" id="original-prev" aria-label="Previous figure" aria-controls="originals"
+                aria-keyshortcuts="ArrowLeft" title="Previous figure (←)">{{ arrow() }}</button>
+        <button type="button" id="original-next" aria-label="Next figure" aria-controls="originals"
+                aria-keyshortcuts="ArrowRight" title="Next figure (→)">{{ arrow() }}</button>
+    </div>
+    {% for key, title, caption in figures %}
+    {% set filename = ('Supplementary_Figure_' ~ key[1:] if key.startswith('S') else 'Figure_' ~ key) ~ '.png' %}
+    <figure id="original-{{ key }}">
+        <a href="{{ root }}static/figures/{{ filename }}" target="_blank" rel="noopener" aria-label="Open Figure {{ key }} at full size">
+            <img alt="Figure {{ key }}. {{ title }}. {{ caption }}" loading="lazy" width="700" src="{{ root }}static/figures/{{ filename }}">
+        </a>
+        <figcaption class="caption">{{ caption }} <a href="{{ root }}static/figures/{{ filename }}" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+    </figure>
+    {% endfor %}
+    <div class="visually-hidden" role="status" id="figure-update"></div>
+</section>

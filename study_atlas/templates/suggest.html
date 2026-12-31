@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Suggest a dataset · Placenta Study Atlas{% endblock %}
+{% block description %}Suggest a public placental omics dataset for review by the Atlas team.{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}static/suggest.css?v=atlas-19">{% endblock %}
+{% block main %}
+<article class="wrap suggestion">
+    <h1>Suggest a dataset</h1>
+    <p>Know a public placental dataset we missed? Share its title and either an accession or a link. The team reviews suggestions before adding them to the atlas.</p>
+    <form id="suggestion" method="post" action="{{ root }}api/suggestions" novalidate>
+        <label>Study or dataset title
+            <input name="dataset_title" required maxlength="500" autocomplete="off">
+        </label>
+        <div class="identifiers">
+            <label>Accession
+                <input name="accession" maxlength="80" placeholder="e.g. GSE185119" spellcheck="false" autocapitalize="none">
+            </label>
+            <span>or</span>
+            <label>Public link
+                <input name="dataset_url" type="url" maxlength="2048" placeholder="https://" spellcheck="false" autocapitalize="none">
+            </label>
+        </div>
+        <details>
+            <summary>Details and contact <span>(optional)</span></summary>
+            <div class="optional">
+                <label>Repository
+                    <select name="repository">
+                        <option value="Unknown">Detect from accession</option>
+                        {% for name in ['GEO', 'dbGaP', 'MassIVE', 'MetaboLights', 'Metabolomics Workbench', 'PRIDE', 'Other'] %}
+                        <option>{{ name }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>Organism <input name="species" maxlength="100"></label>
+                <label class="wide">Data type <input name="data_type" maxlength="150" placeholder="e.g. RNA sequencing"></label>
+                <label class="wide">Notes for the reviewer
+                    <textarea name="comments" maxlength="3000" rows="3" aria-describedby="public-info"></textarea>
+                </label>
+                <label>Your name <input name="name" autocomplete="name" maxlength="150"></label>
+                <label>Your email <input name="email" autocomplete="email" type="email" maxlength="254"></label>
+            </div>
+        </details>
+        <p id="public-info">Leave out details that could identify a study participant.</p>
+        <p id="mode" hidden></p>
+        <noscript>Enable JavaScript to use this form.</noscript>
+        <p id="feedback" role="alert" tabindex="-1"></p>
+        <button class="primary-btn" type="submit" hidden>Submit for review</button>
+    </form>
+    <div id="receipt" tabindex="-1" aria-live="polite" hidden>
+        <h2>Suggestion saved for review</h2>
+        <p>It will stay out of the public index until a reviewer has checked it.</p>
+        <a href="{{ root }}suggest{{ ext }}">Suggest another dataset</a>
+        <a href="{{ studies_url }}">Browse GEO studies</a>
+    </div>
+</article>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/suggest.js?v=atlas-11" defer></script>{% endblock %}

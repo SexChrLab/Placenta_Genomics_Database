@@ -1,0 +1,111 @@
+/* Nested in the repository filter panel on one index and the GEO sidebar on the other. */
+#year-filter > summary {
+    display: flex;
+    margin: 0;
+    min-height: 46px;
+    font-size: var(--ui);
+    font-weight: 540;
+    letter-spacing: inherit;
+}
+#year-filter:not([open]) > summary::after { transform: translate(-5px, -2px) rotate(45deg); }
+#year-filter[open] > summary::after { transform: translate(-5px, 2px) rotate(225deg); }
+#year-filter .year-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 2px 3px 5px;
+}
+#year-filter .year-fields label {
+    display: block;
+    padding: 0;
+    font-size: var(--caption);
+    font-weight: 400;
+    color: var(--muted);
+}
+#year-filter select {
+    display: block;
+    margin-top: 5px;
+    width: 100%;
+    min-height: 36px;
+    padding-inline: 8px;
+    color: var(--ink);
+    background: white;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font-size: var(--ui);
+    font-variant-numeric: tabular-nums;
+}
+#year-filter .year-note { margin: 10px 3px 0; color: var(--muted); font-size: var(--caption); }
+
+/* Both native sliders share one scale. Each input ends at the opposite thumb. */
+.year-slider {
+    --radius: 9px;
+    position: relative;
+    height: 40px;
+    margin-inline: 5px;
+    touch-action: pan-y;
+    cursor: pointer;
+    user-select: none;
+}
+.year-track {
+    position: absolute;
+    left: var(--radius);
+    right: var(--radius);
+    top: calc(50% - 1.5px);
+    height: 3px;
+    background: var(--rule);
+}
+.year-track::before {
+    content: "";
+    position: absolute;
+    inset: 0 calc((1 - var(--to)) * 100%) 0 calc(var(--from) * 100%);
+    background: var(--blue);
+}
+#year-filter .year-slider input {
+    appearance: none;
+    position: absolute;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    border: 0;
+    background: transparent;
+    outline: none;
+    pointer-events: none;
+}
+.year-slider input:first-of-type {
+    left: 0;
+    width: calc((100% - 2 * var(--radius)) * var(--to) + 2 * var(--radius));
+}
+.year-slider input:last-of-type {
+    right: 0;
+    width: calc((100% - 2 * var(--radius)) * (1 - var(--from)) + 2 * var(--radius));
+}
+.year-slider input:focus-visible { z-index: 1; --focus: 0 0 0 2px white, 0 0 0 4px var(--blue); }
+.year-slider input::-webkit-slider-thumb {
+    appearance: none;
+    width: calc(2 * var(--radius));
+    height: calc(2 * var(--radius));
+    border-radius: 50%;
+    border: 2px solid var(--blue);
+    background: white;
+    box-shadow: var(--focus, none);
+}
+.year-slider input::-moz-range-thumb {
+    box-sizing: border-box;
+    width: calc(2 * var(--radius));
+    height: calc(2 * var(--radius));
+    border-radius: 50%;
+    border: 2px solid var(--blue);
+    background: white;
+    box-shadow: var(--focus, none);
+}
+@media (max-width: 760px) {
+    #year-filter select { font-size: var(--body); min-height: 44px; }
+    .year-slider { --radius: 11px; height: 44px; }
+}
+@media (forced-colors: active) {
+    .year-track { background: GrayText; forced-color-adjust: none; }
+    .year-track::before { background: Highlight; }
+    #year-filter .year-slider input:focus-visible { outline: 2px solid Highlight; }
+}

@@ -1,0 +1,130 @@
+/* A single reading column for the study and its source material. */
+.record { max-width: 824px; }
+.record-title { margin-bottom: 6px; }
+.record-content .overview { padding-bottom: 30px; }
+.record-content .chapter-body > .muted { max-width: var(--measure); }
+.record-content .long-text[open] summary { width: fit-content; margin-bottom: 4px; }
+.record-content .long-text summary b { font-size: var(--ui); font-weight: 500; }
+.record-content .chapter-body { padding-block: 6px 28px; }
+.chapter-body > h2:first-child { margin-top: 0; }
+.chapter > summary { grid-template-columns: minmax(230px, 32%) minmax(0, 1fr) 14px; }
+.chapter > summary::after { justify-self: center; }
+
+.sample-facts:has(.all-traits[open]) > .traits { display: none; }
+
+/* Use one quiet margin for field names. Only the main sections need rules. */
+.record .field-list > div {
+    grid-template-columns: clamp(160px, 27%, 220px) minmax(0, 1fr);
+    gap: 22px;
+    padding: 4px 0;
+    border-bottom: 0;
+    font-size: inherit;
+}
+.record .field-list dd { font-weight: 400; white-space: pre-line; }
+.record .field-list dd:has(details), .record .reporting dd { white-space: normal; }
+.record .reporting dd { text-wrap: pretty; }
+.record .field-list .long-text p { white-space: pre-line; }
+.record .reporting dt { color: var(--ink); font-weight: 500; }
+.record .reporting > div + div { margin-top: 4px; }
+
+/* The status applies to the whole group. Keep each excerpt next to its question. */
+.record .reporting-notes > div { grid-template-columns: 135px minmax(0, 1fr); }
+.record .reporting-notes dt { padding-top: 7px; }
+.record .reporting-notes .evidence-note {
+    border: 0;
+    margin-left: 0;
+}
+.record .reporting-notes .evidence-note > summary {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding-block: 7px;
+    min-height: 40px;
+}
+.record .reporting-notes .evidence-note > summary::after {
+    order: -1;
+    align-self: flex-start;
+    margin: 9px 5px 0 6px;
+    transform: rotate(-45deg);
+}
+.record .reporting-notes .evidence-note[open] > summary::after { transform: rotate(45deg); }
+.record .reporting-notes .evidence-note > summary strong { font-weight: 500; font-size: var(--ui); }
+.record .evidence-note > summary:hover strong { text-decoration: underline; text-underline-offset: .19em; }
+#evidence .evidence-note summary small { display: inline; margin-left: 6px; }
+.record .evidence-note blockquote {
+    border-left: 2px solid var(--rule);
+    padding-left: 14px;
+    max-width: var(--measure);
+    white-space: pre-line;
+}
+.record .evidence-note footer { margin-block: 8px 22px; }
+.record .evidence-note footer > * { min-width: 0; }
+.record .reporting-notes .evidence-note > :is(p, blockquote, footer) { margin-left: 26px; }
+.record .evidence-group:last-child { border-bottom: none; }
+.record .evidence-group { margin-bottom: 2px; }
+.record .evidence-group[open] { padding-bottom: 12px; }
+
+@media (max-width: 760px) {
+    .record-content .chapter > summary { grid-template-columns: minmax(0, 1fr) 14px; gap: 3px 10px; }
+    .record-content .chapter > summary span { grid-column: 1; }
+    .record-content .chapter > summary::after { grid-area: 1 / 2 / 3; }
+    .record .field-list > div { grid-template-columns: 31% minmax(0, 1fr); gap: 14px; }
+    .record .reporting > div { display: block; padding-block: 6px; }
+    .record .reporting dt { padding: 0 0 2px; }
+    .record .evidence-note.short-answer summary { grid-template-columns: minmax(0, 1fr) 14px; gap: 2px 12px; }
+    .record .evidence-note.short-answer summary span { grid-column: 1; }
+    .record .evidence-note.short-answer summary::after { grid-area: 1 / 2 / 3; }
+}
+@media (max-width: 480px) {
+    .record .field-list > div { grid-template-columns: 36% minmax(0, 1fr); }
+    .record .field-list > div:has(.long-text) { display: block; }
+    .record .chapter-body { padding-bottom: 20px; }
+    .record .reporting-notes .evidence-note > :is(p, blockquote, footer) { margin-left: 8px; }
+}
+@media print {
+    .sample-facts:has(.all-traits) > .traits, .sample-facts .more > summary { display: none; }
+    .record .reporting-notes > div { break-inside: auto; }
+    .record .evidence-note > summary::after { display: none; }
+}
+
+.record .field-list > div.long-label { display: block; }
+.record .field-list > div.long-label dt { margin-bottom: 4px; }
+.record .field-list dt { color: var(--muted); font-size: var(--ui); }
+.record .field-list > div { align-items: baseline; padding-block: 6px; }
+.record .field-list .evidence-note summary { align-items: start; }
+.record .chapter { border-top: 1px solid var(--line); }
+.record .chapter > summary { min-height: 68px; gap: 12px 22px; color: var(--ink); }
+.record .chapter > summary strong { font-size: var(--lead); }
+.record .chapter > summary span { font-size: var(--meta); }
+.record .chapter > summary:hover strong { text-decoration: none; color: var(--blue); }
+.record .chapter[open] > summary strong { color: var(--blue); }
+.record .chapter[open] > summary span { visibility: hidden; }
+.record-content .long-text[open] { display: flex; flex-direction: column; }
+.record-content .long-text[open] summary { order: 1; padding-top: 6px; }
+.record .prose p, .record .prose .long-text { max-width: var(--measure); }
+.record .annotation-status { font-size: var(--ui); margin-bottom: 24px; }
+.record .annotation-status, .record .chapter .muted { text-wrap: pretty; }
+.record .evidence-note blockquote { background: var(--wash); padding: 12px 18px; border-left: 2px solid #97aac0; }
+.copy-id { display: inline-flex; align-items: center; gap: 6px; color: #234d78; border-radius: 4px; }
+.copy-id:hover { color: var(--blue); }
+.copy-id svg { color: var(--muted); }
+.copy-id .accession { color: inherit; }
+.copy-id [role=status] { color: #146c60; font-size: var(--caption); }
+.copy-id [role=status]:empty { display: none; }
+@media (max-width: 760px) {
+    .record .chapter > summary { gap: 5px 10px; }
+    .record .chapter[open] > summary span { display: none; }
+    .record .field-list > div { font-size: var(--ui); }
+    .record .field-list dt { font-size: var(--meta); }
+}
+
+.record .study-contacts dd { white-space: normal; }
+.study-contacts .person-search { color: var(--navy); text-decoration: underline; text-decoration-color: var(--rule); }
+.study-contacts .person-search:is(:hover,:focus-visible) { color: var(--blue); text-decoration-color: currentColor; }
+.study-contacts .contact-email, .study-contacts small { display: block; }
+.study-contacts small { font-size: var(--meta); color: var(--muted); margin-top: 3px; }
+.study-contacts + .field-list { margin-top: 12px; }
+@media (max-width: 540px) {
+    .record .study-contacts > div { display: block; padding-block: 8px; }
+    .study-contacts .contact-email { padding-block: 2px; }
+}

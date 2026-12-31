@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% from "years.html" import year_range %}
+{% block title %}Studies · Placenta Study Atlas{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}static/summary.css?v=atlas-23">{% endblock %}
+
+{% macro parameters(page=1, omit_name='', omit_value='') -%}
+?q={{ query|urlencode }}{% if page > 1 %}&page={{ page }}{% endif %}
+{%- for name, values in selected_filters.items() if omit_name != 'years' or name not in ('from_year', 'to_year') %}
+    {%- for value in values if name != omit_name or (omit_value and value != omit_value) %}&{{ name }}={{ value|urlencode }}{% endfor %}
+{%- endfor %}
+{%- endmacro %}
+
+{% set filter_labels = {'evidence': 'With paper evidence', 'age_reported': 'Gestational age reported', 'sex_reported': 'Offspring sex reported'} %}
+{% set filter_help = {'evidence': 'Includes notes from a linked paper or supplement.'} %}
+{% macro choices(name, items) %}
+    {% for item in items %}
+    <label{% if name in filter_help %} title="{{ filter_help[name] }}"{% endif %}>
+        <input type="checkbox" name="{{ name }}" value="{{ item.value }}"
+            {% if item.value in selected_filters[name] %}checked{% endif %}>
+        <span>{{ filter_labels.get(name, item.value) }}{% if name == 'trimester' and item.value in ('1st', '2nd', '3rd') %} trimester{% endif %}</span><span class="facet-count">{{ item.count }}</span>
+    </label>
+    {% endfor %}
+{% endmacro %}
+
+{% macro study_row(study) %}
+    <article class="study-result" id="study-{{ study.object_id }}" data-id="{{ study.object_id }}">
+        <div class="study-description">
+            <h2><a class="study-title" href="{{ root }}entry/{{ study.object_id }}{{ ext }}{{ study_query() }}">{{ study.title|display('GEO series ' ~ study.gse_id) }}</a></h2>
+            {{ study_meta(study) }}
+            {% if study.matched_researcher or static_site|default(false) %}
+            <a class="matched-person" {% if study.matched_researcher %}href="{{ root }}entry/{{ study.object_id }}{{ ext }}{{ study_query() }}#submission"{% else %}hidden{% endif %}>{{ study.matched_researcher|default('', true) }}</a>
+            {% endif %}
+            <p class="assay"{% if study.library_strategy|display('') or (not study.data_type|display('') and study.title) %} hidden{% endif %}>{{ study.data_type|display('No title or sample details in the atlas' if not study.title else '') }}</p>
+        </div>
+    </article>
+{% endmacro %}
+
+{% block main %}
+{% set first, last = filter_options.year_bounds %}
+{% set start_year = selected_filters.from_year|first|default(none) %}
+{% set end_year = selected_filters.to_year|first|default(none) %}
+<form class="wrap library" id="repositoryFilters" action="{{ studies_url }}" method="get" role="search" data-first-year="{{ first }}" data-last-year="{{ last }}">
+    <div class="library-body">
+        <div class="finder">
+            <a class="index-figure" href="{{ about_url }}" aria-label="View the full figure and study counts by organism" title="View study counts by organism">
+                {{ index_art() }}
+                <span class="figure-label"><span id="dotCaption">{% if active_filter_count or query %}{{ "{:,}".format(data.total) }} of {{ "{:,}".format(figure.total) }} studies{% else %}One dot per study{% endif %}</span> {{ arrow() }}</span>
+            </a>
+            <div class="finder-query">
+                <div class="search-intro">
+                    <h1>Placental omics in <abbr title="Gene Expression Omnibus">GEO</abbr></h1>
+                </div>
+                {{ search_box(query) }}
+            </div>
+        </div>
+        <div class="toolbar">
+            <div role="status" id="resultCount" data-total="{{ data.total }}" data-people="{{ data.name_count }}">
+                {% if data.total_pages > 1 %}
+                {% set start = (data.page - 1) * data.per_page %}
+                <span class="result-range">{{ "{:,}".format(start + 1) }}–{{ "{:,}".format(start + data.results|length) }} of </span>
+                {% endif %}
+                {{ "{:,}".format(data.total) }} {{ 'study' if data.total == 1 else 'studies' }}{% if query %}<span class="result-query"> for “{{ query }}”</span>{% endif %}
+            </div>
+            {{ filter_toggle() }}
+            <a id="clearFilters" href="{{ studies_url }}"{% if not active_filter_count and not query %} hidden{% endif %}>Reset</a>
+            <button type="button" id="breakdownToggle" aria-expanded="false" aria-controls="resultsBreakdown"
+                    aria-label="Results breakdown" hidden>
+                <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <path d="M4 17V9M10 17V2M16 17V6"/>
+                </svg>
+                <span>Breakdown</span>{{ chevron() }}
+            </button>
+            <a id="downloadCsv" aria-label="Download CSV" {% if static_site|default(false) %}hidden href="#" data-fields="{{ export_fields|join(',') }}"{% else %}href="{{ studies_url }}/export.csv{{ parameters() }}"{% endif %}>
+                <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/>
+                </svg><span><span class="download-label">Download </span>CSV</span>
+            </a>
+            <nav class="pager" aria-label="Result pages"{% if data.total_pages <= 1 %} hidden{% endif %}>
+                <a class="prev" aria-label="Previous page" {% if data.page > 1 %}href="{{ parameters(data.page-1) }}"{% else %}aria-disabled="true"{% endif %}>{{ chevron() }}</a>
+                <a class="next" aria-label="Next page" {% if data.page < data.total_pages %}href="{{ parameters(data.page+1) }}"{% else %}aria-disabled="true"{% endif %}>{{ chevron() }}</a>
+            </nav>
+        </div>
+        <aside class="filters" aria-label="Study filters">
+            <div id="facets">
+                <h2 class="filter-title">Filters</h2>
+                {% for name, label, key in [
+                    ('organism', 'Organism', 'organisms'),
+                    ('trimester', 'Pregnancy stage', 'trimesters'),
+                    ('data_type', 'Data type', 'data_types'),
+                    ('library_strategy', 'Library strategy', 'library_strategies'),
+                    ('country', 'Sample country', 'countries')
+                ] %}
+                <details class="filter-section"{% if selected_filters[name] or (name == 'organism' and not active_filter_count) %} open{% endif %}>
+                    <summary>{{ label }}</summary>
+                    {% set options = filter_options[key] %}
+                    {% set limit = 2 if name == 'organism' else 9 %}
+                    {{ choices(name, options[:limit]) }}
+                    {% set more = options[limit:] + filter_options.get(key ~ '_more', []) %}
+                    {% if more %}
+                    <details class="more"{% if more|selectattr('value','in',selected_filters[name])|list %} open{% endif %}>
+                        <summary><span>Show more</span><span>Show fewer</span></summary>
+                        {{ choices(name, more) }}
+                    </details>
+                    {% endif %}
+                </details>
+                {% endfor %}
+                {{ year_range(first, last, start_year, end_year) }}
+                <div class="filter-section evidence-filter">
+                    {{ choices('evidence', filter_options.evidence[:1]) }}
+                </div>
+                <div class="filter-actions"><button class="primary-btn" type="submit">Apply filters</button></div>
+            </div>
+        </aside>
+        <section aria-label="Study results" class="results">
+            <div class="selected-filters" id="selectedFilters"{% if not active_filter_count %} hidden{% endif %}>
+                {% if start_year or end_year %}
+                {% set start = start_year or first %}
+                {% set end = end_year or last %}
+                <a href="{{ parameters(1, 'years') }}" aria-label="Remove submission year filter">Submitted {{ start }}{% if end != start %}–{{ end }}{% endif %} ×</a>
+                {% endif %}
+                {% for name, values in selected_filters.items() if name not in ('from_year', 'to_year') %}
+                {% if name in ('required_type', 'age_reported', 'sex_reported') %}
+                {% for value in values %}<input type="hidden" name="{{ name }}" value="{{ value }}">{% endfor %}
+                {% endif %}
+                {% if values|length > 2 and name != 'required_type' %}
+                {% set group_label = {'organism':'Organism', 'trimester':'Pregnancy stage', 'country':'Country', 'library_strategy':'Library strategy', 'data_type':'Data type'}[name] %}
+                <a href="{{ parameters(1, name) }}" title="{{ values|join(', ') }}" aria-label="Remove all {{ group_label|lower }} filters">{{ group_label }} ({{ values|length }}) ×</a>
+                {% else %}
+                {% for value in values %}
+                {% set selected_label = filter_labels.get(name, value) %}
+                {% if value == 'Unrecorded' %}{% set selected_label = 'Organism unrecorded' if name == 'organism' else 'Data type unrecorded' %}{% endif %}
+                {% if name == 'required_type' and selected_filters.data_type %}{% set selected_label = 'Also ' ~ value %}{% endif %}
+                <a href="{{ parameters(1, name, value) }}" aria-label="Remove {{ selected_label }}">{{ selected_label }} ×</a>
+                {% endfor %}
+                {% endif %}
+                {% endfor %}
+            </div>
+            <figure id="resultsBreakdown" hidden>
+                <figcaption class="visually-hidden" id="breakdownTotal" aria-live="polite"></figcaption>
+                <table aria-labelledby="breakdownTotal" aria-describedby="breakdownNote">
+                    <thead>
+                        <tr>
+                            <th scope="col">Data type</th>
+                            <th scope="col">Method</th>
+                            <th scope="col">Studies</th>
+                        </tr>
+                    </thead>
+                    <tbody id="commonTypes"></tbody>
+                    <tbody id="moreTypes" hidden></tbody>
+                </table>
+                <div class="breakdown-notes">
+                    <button type="button" aria-expanded="false" aria-controls="moreTypes" hidden>Show more</button>
+                    <p id="breakdownNote"></p>
+                </div>
+            </figure>
+            {% if static_site|default(false) %}
+            <noscript>Enable JavaScript to search, filter and export studies. The first 25 studies are listed below.</noscript>
+            <template id="studyRow">{{ study_row(data.results[0]) if data.results }}</template>
+            {% endif %}
+            <div class="study-list" id="studies">
+                {% for study in data.results %}{{ study_row(study) }}{% endfor %}
+            </div>
+            <p class="empty-state" id="repositoryEmpty"{% if data.total %} hidden{% endif %}>
+                No studies matched your search. <a href="{{ studies_url }}">Clear filters</a> or <a href="{{ root }}suggest{{ ext }}">suggest a missing dataset</a>.
+            </p>
+            <nav class="pagination" aria-label="Pagination"{% if data.total_pages <= 1 %} hidden{% endif %}>
+                <a id="previousPage" href="{{ parameters(data.page-1) }}"{% if data.page <= 1 %} hidden{% endif %} class="previous">{{ chevron() }} Previous</a>
+                <noscript>Page {{ data.page }} of {{ data.total_pages }}</noscript>
+                {{ page_input(data.page, data.total_pages) }}
+                <a id="nextPage" href="{{ parameters(data.page+1) }}"{% if data.page >= data.total_pages %} hidden{% endif %} class="next">Next {{ chevron() }}</a>
+            </nav>
+        </section>
+    </div>
+</form>
+{% endblock %}
+{% block scripts %}
+{% if not static_site|default(false) %}
+<script type="application/json" id="breakdownData">{{ results_breakdown|tojson }}</script>
+{% endif %}
+<script src="{{ root }}static/summary.js?v=atlas-23" defer></script>
+<script src="{{ root }}static/repository.js?v=atlas-23" defer></script>
+{% endblock %}

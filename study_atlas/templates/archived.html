@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ gse_id }} · Placenta Study Atlas{% endblock %}
+{% block styles %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="{{ studies_url }}">{{ chevron() }} Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series {{ gse_id }}</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={{ gse_id }}">View {{ gse_id }} in GEO {{ arrow() }}</a>
+    </header>
+</article>
+{% endblock %}

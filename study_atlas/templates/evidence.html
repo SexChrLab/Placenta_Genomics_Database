@@ -1,0 +1,60 @@
+{% from "record.html" import reporting, note_label %}
+{% macro annotation(note) %}
+    {% if note.withheld %}
+    <p class="muted">Excerpt withheld because it contains contact details.</p>
+    {% elif note.quote %}
+    <blockquote>{{ note.quote }}</blockquote>
+    {% else %}
+    <p class="muted">No excerpt accompanies this answer.</p>
+    {% endif %}
+    <footer>
+        {% if note.supplement %}
+        <strong>Supplement{% if note.action == 'change' %} · revised answer{% elif note.action == 'confirm' %} · confirmed answer{% endif %}</strong>
+        {% endif %}
+        {% if note.source %}<span>{{ note.source }}</span>{% endif %}
+        {% for pmcid in (note.pmcid or '').split('; ') if pmcid %}
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/{{ pmcid|urlencode }}/">{{ pmcid }}</a>
+        {% endfor %}
+        {% for doi in (note.doi or '').split('; ') if doi %}
+        <a href="https://doi.org/{{ doi|urlencode }}">{{ doi }}</a>
+        {% endfor %}
+        {% if note.confidence %}<span>{{ note.confidence|capitalize }} model confidence</span>{% endif %}
+    </footer>
+{% endmacro %}
+
+{% macro answer(question, item, grouped=false) %}
+    {% set mixed = item.answers|length > 1 %}
+    {% set value = item.answers|first %}
+    <details class="evidence-note{% if mixed or value|length < 16 %} short-answer{% endif %}" data-question="{{ question }}">
+        <summary>
+            <strong>{{ note_label(item.label, grouped) }}{% if item.supplements %} <small>Includes supplement</small>{% endif %}</strong>
+            {% if mixed %}<span class="varied{% if grouped %} visually-hidden{% endif %}">Answers differ</span>{% else %}<span data-answer{% if grouped %} class="visually-hidden"{% endif %}>{{ value }}</span>{% endif %}
+        </summary>
+        {% for value, notes in item.answers.items() %}
+        {% if mixed %}<p class="variant" data-answer>{{ value }}{% if value == item.selected %} <small>Workbook answer</small>{% endif %}</p>{% endif %}
+        {% for note in notes %}{{ annotation(note) }}{% endfor %}
+        {% endfor %}
+    </details>
+{% endmacro %}
+
+<p class="muted">Open a question to see the source notes and any available excerpts. “Not reported” means the review found no mention of that detail. When answers differ, the selected workbook answer is marked. <a href="{{ about_url }}#evidence-notes">How to read these notes</a></p>
+{% for heading, items in topics.items() %}
+{% if heading == 'Publication topic' %}
+    {% for question, item in items.items() %}{{ answer(question, item) }}{% endfor %}
+{% else %}
+    {% set mixed = items.values()|map(attribute='answers')|map('length')|select('gt', 1)|list|length %}
+    <details class="evidence-group">
+        <summary>
+            <strong>{{ heading }}</strong>
+            <span>{{ items|length }} questions{% if mixed %} · {{ mixed }} with differing answers{% endif %}{% if items.values()|sum(attribute='supplements') %} · Includes supplements{% endif %}</span>
+        </summary>
+        {% if heading in ('Pregnancy and offspring', 'Parents and ancestry') %}
+            {% call(question, item) reporting(items.items(), 'geo') %}
+                {{ answer(question, item, true) }}
+            {% endcall %}
+        {% else %}
+            {% for question, item in items.items() %}{{ answer(question, item) }}{% endfor %}
+        {% endif %}
+    </details>
+{% endif %}
+{% endfor %}

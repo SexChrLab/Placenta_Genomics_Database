@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Study not found · Placenta Study Atlas{% endblock %}
+{% block main %}
+<div class="wrap about-text">
+    <h1>Study not found</h1>
+    <p>Check the accession or <a href="{{ root }}suggest{{ ext }}">suggest a missing dataset</a>.</p>
+    <a class="browse" href="{{ studies_url }}">Browse studies {{ arrow() }}</a>
+</div>
+{% endblock %}

@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Other repositories · Placenta Study Atlas{% endblock %}
+{% block description %}Find placental datasets from PRIDE, Metabolomics Workbench, MassIVE, dbGaP and MetaboLights.{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}static/datasets.css?v=atlas-20">{% endblock %}
+
+{% block main %}
+<div class="wrap dataset-directory">
+    <header class="finder">
+        <figure class="index-figure">
+            {{ index_art() }}
+            <figcaption class="figure-label" id="dotCaption">One dot per dataset</figcaption>
+        </figure>
+        <form role="search" id="datasetSearch" class="dataset-search finder-query" hidden>
+            <div class="search-intro">
+                <h1>Other repositories</h1>
+            </div>
+            {{ search_box(datasets=true) }}
+        </form>
+        <noscript><h1>Other repositories</h1></noscript>
+    </header>
+    <div class="toolbar" id="dataset-results" tabindex="-1" hidden>
+        <div role="status" id="resultCount"></div>
+        {{ filter_toggle() }}
+        <a id="clearFilters" href="{{ root }}datasets{{ ext }}">Reset</a>
+        <button id="downloadCsv" type="button" aria-label="Download filtered dataset index as CSV">
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/>
+            </svg><span><span class="download-label">Download </span>CSV</span>
+        </button>
+        <nav class="pager" aria-label="Result pages">
+            <a class="prev" aria-label="Previous page">{{ chevron() }}</a>
+            <a class="next" aria-label="Next page">{{ chevron() }}</a>
+        </nav>
+    </div>
+    <details class="repository-plot" id="facets" open>
+        <summary id="plot-label">Repository</summary>
+        {% for name, count in totals %}
+        <button type="button" value="{{ name }}" aria-pressed="false" disabled title="{{ annotated[name] }} annotated out of {{ count }}">
+            <span class="repo-name">{{ name }}</span>
+            <b>{{ count }}</b>
+        </button>
+        {% endfor %}
+        {% if first_year is not none and first_year < last_year %}
+        {% from "years.html" import year_range %}
+        {{ year_range(first_year, last_year, label='Submission or release year', form='datasetSearch',
+                      note='dbGaP uses the release year.') }}
+        {% endif %}
+        <div class="dataset-options">
+            <label><input form="datasetSearch" type="checkbox" name="annotated"> With paper annotations</label>
+        </div>
+        <div class="filter-actions" hidden><button type="button" class="primary-btn">Show datasets</button></div>
+    </details>
+    <noscript>All {{ datasets|length }} datasets are listed below. Enable JavaScript to search and download results.</noscript>
+    <section aria-label="Dataset results">
+        <div class="selected-filters" id="selectedFilters" hidden></div>
+        {% for row in datasets %}
+        {% set url = root ~ "dataset/" ~ row.key ~ ext %}
+        <article class="study-result" id="{{ row.key }}">
+            <div>
+                <h2><a class="study-title" href="{{ url }}">{{ row.title }}</a></h2>
+                <div class="result-meta">
+                    <div class="study-id" data-species="{{ 'Multiple species' if ';' in row.organism else (row.organism.split(' (')[0] or 'Unrecorded') }}">
+                        <a class="accession" href="{{ url }}">{{ row.accession }}</a>
+                        <span class="database-name">{{ row.database }}</span>
+                    </div>
+                    {% if row.organism %}<i>{{ row.organism|truncate(65) }}</i>{% endif %}
+                    {% if row.data_type %}<span>{{ row.data_type|truncate(48) }}</span>{% endif %}
+                    {% if row.answers %}<a class="evidence-link" aria-label="Paper annotations for {{ row.accession }}" href="{{ url }}#annotations">Paper annotations</a>
+                    {% else %}<span>{{ 'No usable paper text' if row.status == 'No usable paper input' else row.status }}</span>{% endif %}
+                </div>
+                <a class="matched-person" hidden></a>
+            </div>
+        </article>
+        {% endfor %}
+        <p class="empty-state" hidden>No datasets matched. <a href="{{ root }}datasets{{ ext }}">Clear filters</a> or <a href="{{ root }}suggest{{ ext }}">suggest a missing dataset</a>.</p>
+        <nav class="pagination" aria-label="Pagination" hidden>
+            <a id="previousPage" class="previous">{{ chevron() }} Previous</a>
+            {{ page_input() }}
+            <a id="nextPage" class="next">Next {{ chevron() }}</a>
+        </nav>
+    </section>
+</div>
+{% endblock %}
+{% block scripts %}<script id="dataset-index" type="application/json">{{ index|tojson }}</script><script src="{{ root }}static/datasets.js?v=atlas-22" defer></script>{% endblock %}

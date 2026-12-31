@@ -1,0 +1,30 @@
+<div class="figure-content">
+    <section id="figure-2" hidden aria-label="Submissions by year">
+        <div class="figure-head">
+            <h3 id="timeline-title">Datasets by year</h3>
+            <label class="pick"><span class="visually-hidden">Repository</span>
+                <select id="year-repo"><option value="">All six repositories</option></select>{{ chevron() }}
+            </label>
+        </div>
+        <div id="year-bars" role="group" aria-labelledby="timeline-title"></div>
+        <div class="year-reading">
+            <label class="pick"><span class="visually-hidden">Submission year</span>
+                <select id="year"></select>{{ chevron() }}
+            </label>
+            <span id="annual-samples"></span>
+            <button type="button" class="open-rows" id="year-open"></button>
+        </div>
+        <p class="caption">The paper covers 2002–2025. We used the release year when the submission date was missing.</p>
+        <div class="visually-hidden" role="status" id="year-update"></div>
+    </section>
+    <section id="figure-matches" aria-labelledby="match-title" hidden>
+        <div class="figure-head">
+            <h3 id="match-title" tabindex="-1"></h3>
+            <button type="button" id="close-matches">Close list</button>
+        </div>
+        <p class="caption" id="match-description"></p>
+        <ul id="match-rows"></ul>
+        <button type="button" id="more-matches">More studies</button>
+    </section>
+</div>
+<script type="application/json" id="paper-data">{{ paper|tojson }}</script>

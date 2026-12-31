@@ -1,0 +1,149 @@
+{% set root = site_base|default('/') -%}
+{% set ext = page_suffix|default('') -%}
+{% set studies_url = root ~ 'repository' ~ ext -%}
+{% set about_url = root ~ 'about' ~ ext -%}
+{% macro arrow() -%}
+<svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg>
+{%- endmacro %}
+{% macro chevron() -%}
+<svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg>
+{%- endmacro %}
+{% macro study_dots(group, show_evidence=false) -%}
+{% for x, y, key, linked in group.dots -%}
+<circle cx="{{ x }}" cy="{{ y }}" r="{{ figure.radius }}" data-study="{{ key }}"{% if key in figure.dimmed %} class="dim"{% elif show_evidence and linked %} class="linked"{% endif %}/>
+{%- endfor %}
+{%- endmacro %}
+{% macro search_box(value='', datasets=false) %}
+{% set field = 'dataset-query' if datasets else 'atlas-search-input' %}
+<div class="search-box">
+    <label class="visually-hidden" for="{{ field }}">{{ 'Search datasets' if datasets else 'Search studies' }}</label>
+    <span class="visually-hidden" id="query-help">Search by topic, PI, author, repository contact, institution, accession or DOI.</span>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5.5 5.5"/>
+    </svg>
+    <input id="{{ field }}" type="search" name="q" value="{{ value }}" enterkeyhint="search" spellcheck="false"
+           aria-describedby="query-help" placeholder="Topic, author, institution, accession or DOI">
+    <button class="clear-search" type="button" hidden aria-label="Clear search">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M7 7l6 6m0-6-6 6" stroke="white" stroke-linecap="round" stroke-width="1.6"/>
+        </svg>
+    </button>
+    <button class="primary-btn" type="submit">Search</button>
+</div>
+<div class="name-links" hidden>
+    <a id="name-scope" hidden></a>
+    <a id="other-names" data-index="{{ 'GEO' if datasets else 'other repositories' }}"
+       href="{{ studies_url if datasets else root ~ 'datasets' ~ ext }}" hidden></a>
+</div>
+<script type="application/json" id="other-researchers">{{ other_researchers(datasets)|tojson }}</script>
+{% endmacro %}
+{% macro page_input(current=1, total=1) -%}
+<span class="page-select" hidden>
+    <label for="jumpPage">Page</label>
+    <input id="jumpPage" type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off"
+           value="{{ current }}" size="3" aria-label="Go to page" title="Type a page number and press Enter">
+    of <span>{{ total }}</span>
+    <button type="button">Go</button>
+</span>
+{%- endmacro %}
+{% macro filter_toggle() -%}
+<button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="facets">
+    <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M1 5h3m4 0h11M1 15h11m4 0h3"/><circle cx="6" cy="5" r="2"/><circle cx="14" cy="15" r="2"/>
+    </svg>Filters
+</button>
+{%- endmacro %}
+{% macro index_art() %}
+<svg viewBox="0 0 500 500" aria-hidden="true">
+    {% for group in figure.groups %}
+    <g class="{{ group.key }}">{{ study_dots(group) }}</g>
+    {% endfor %}
+    <g class="study-marker" visibility="hidden">
+        <circle r="12" fill="none" stroke="white" stroke-width="10"/>
+        <circle r="12" fill="none" stroke="currentColor" stroke-width="5"/>
+    </g>
+</svg>
+{% endmacro %}
+{# Keep repeated filter values, but determine the result page from the study's position. #}
+{% macro study_query(page=1) -%}
+    {%- set args = [] if static_site|default(false) else request.args.items(multi=true)|rejectattr(0, 'equalto', 'page')|list -%}
+    {%- if page > 1 %}{% set args = args + [('page', page)] %}{% endif -%}
+    {%- if args %}?{{ args|urlencode }}{% endif -%}
+{%- endmacro %}
+{% macro study_id(study) -%}
+{% set species = study.organism|display('Unrecorded') %}
+<div class="study-id" data-species="{{ species }}">
+    {% if entry is defined %}
+    <span class="accession">{{ study.gse_id }}</span>
+    {% else %}
+    <a class="accession" href="{{ root }}entry/{{ study.object_id }}{{ ext }}{{ study_query() }}">{{ study.gse_id }}</a>
+    {% endif %}
+    <i class="organism">{{ species }}</i>
+</div>
+{%- endmacro %}
+{% macro study_meta(study) %}
+{% set timing = study.pregnancy_trimester|display('') %}
+<div class="result-meta">
+    {{ study_id(study) }}
+    <span class="sample-size"{% if not study.sample_size %} hidden{% endif %}>{{ study.sample_size }} sample{{ '' if study.sample_size == 1 else 's' }}</span>
+    <span class="strategy"{% if not study.library_strategy|display('') %} hidden{% endif %} title="{{ study.data_type|display('') }}">{{ study.library_strategy|display('') }}</span>
+    <span class="timing"{% if not timing %} hidden{% endif %}>{{ timing }}{% if timing in ('1st','2nd','3rd') %} trimester{% endif %}</span>
+    <span class="country"{% if not study.sample_country|sample_location %} hidden{% endif %}>{{ study.sample_country|sample_location }}</span>
+    {% if entry is not defined %}
+    {% if study.evidence_count or static_site|default(false) %}
+    <a class="evidence-link" aria-label="Evidence for {{ study.gse_id }}" {% if study.evidence_count %}href="{{ root }}entry/{{ study.object_id }}{{ ext }}{{ study_query() }}#evidence"{% else %}hidden{% endif %}>Evidence</a>
+    {% endif %}
+    {% endif %}
+</div>
+{% endmacro -%}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Placenta Study Atlas{% endblock %}</title>
+    <meta name="description" content="{% block description %}Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.{% endblock %}">
+    <link rel="icon" type="image/svg+xml" href="{{ root }}static/atlas.svg">
+    <link rel="preload" href="{{ root }}static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ root }}static/style.css?v=atlas-22">
+    {% block styles %}{% endblock %}
+    {% if active_page in ('repository', 'datasets') and not entry and not dataset %}
+    <link rel="stylesheet" href="{{ root }}static/years.css?v=atlas-20">
+    {% endif %}
+</head>
+<body data-site-base="{{ root }}" data-page-suffix="{{ ext }}">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="{{ root }}" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="{{ root }}static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="{{ studies_url }}" class="index-link"{% if active_page == 'repository' %} aria-current="page"{% endif %}>GEO studies</a>
+                <a href="{{ root }}datasets{{ ext }}"{% if active_page == 'datasets' %} aria-current="page"{% endif %}><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="{{ about_url }}"{% if active_page == 'about' %} aria-current="page"{% endif %}>About<span> the atlas</span></a>
+                <a class="suggest-link" href="{{ root }}suggest{{ ext }}"{% if active_page == 'suggest' %} aria-current="page"{% endif %}>Suggest<span> a dataset</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        {% block main %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="{{ about_url }}#sources">Sources and methods</a>
+            <a href="{{ about_url }}#search-help">Search help</a>
+        </div>
+    </footer>
+    {% if active_page in ('repository', 'datasets') %}
+    <script src="{{ root }}static/researchers.js?v=atlas-21" defer></script>
+    <script src="{{ root }}static/years.js?v=atlas-20" defer></script>
+    {% endif %}
+    {% if static_site|default(false) and active_page == 'repository' %}
+    <script src="{{ root }}static/studies.js?v=atlas-23" defer></script>
+    {% endif %}
+    <script src="{{ root }}static/atlas.js?v=atlas-22" defer></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

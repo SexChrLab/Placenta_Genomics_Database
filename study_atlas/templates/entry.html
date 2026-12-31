@@ -1,0 +1,219 @@
+{% extends "base.html" %}
+{% from "record.html" import fields, prose, chapter, reporting, long_text, contact_fields %}
+{% block title %}{{ entry.gse_id }} · Placenta Study Atlas{% endblock %}
+{% block description %}{{ entry.title or entry.gse_id }}{% endblock %}
+
+{% block styles %}<link rel="stylesheet" href="{{ root }}static/record.css?v=atlas-21">{% endblock %}
+
+{% macro source(label, identifier, href) -%}
+<a href="{{ href }}" class="external" title="{{ identifier }}" target="_blank" rel="noopener">{{ label }}<span class="visually-hidden"> {{ identifier }}</span> {{ arrow() }}</a>
+{%- endmacro %}
+
+{% macro traits(groups, preview=false) %}
+<dl class="field-list traits">
+    {% for label, values in groups %}
+    <div{% if label|length > 64 %} class="long-label"{% endif %}>
+        <dt{% if '_(' in label %} title="{{ label }}"{% endif %}>{{ label[0]|upper }}{{ label[1:]|replace('_(', ' (') }}</dt>
+        <dd>
+            {%- if preview -%}
+                {{ values|unique(case_sensitive=true)|join(', ')|truncate(115) }}
+            {%- else -%}
+                {% set joined = values|join(', ') -%}
+                {% if joined|length > 155 %}{{ long_text(joined, joined|truncate(105), 'Show all') }}{% else %}{{ joined }}{% endif %}
+            {%- endif -%}
+        </dd>
+    </div>
+    {% endfor %}
+</dl>
+{% endmacro %}
+
+{% block main %}
+{% set current = entry.object_id %}
+{% set people = entry|study_contacts %}
+{% set geo_url = 'https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=' ~ entry.gse_id %}
+{% set country = entry.sample_country|sample_location %}
+{% set timing = entry.pregnancy_trimester|display('') %}
+{% set topic = entry.main_topic|display('') %}
+{% set assay = entry.assay_description %}
+{% set referral = assay == 'Refer to individual Series' %}
+{% set show_topic = topic and (not assay or referral) %}
+{% set groups = entry.characteristics|characteristic_groups|list %}
+{% set stage = timing ~ (' trimester' if timing in ('1st', '2nd', '3rd') else '') %}
+{% set has_methods = entry.extraction_protocol or entry.data_processing %}
+{% set has_pregnancy = topic or stage or country or entry.sex_provided or entry.pregnancy_complications_collected %}
+<article class="wrap record" data-id="{{ current }}">
+    <nav class="record-nav" aria-label="Study navigation">
+        <a class="back-link" href="{{ studies_url }}{{ study_query(entry_page|default(1, true)) }}#study-{{ current }}">{{ chevron() }} Back to studies</a>
+        <div class="neighbors">
+            <a class="previous" {% if entry_previous %}href="{{ root }}entry/{{ entry_previous }}{{ ext }}{{ study_query() }}"{% else %}hidden{% endif %}>{{ chevron() }} Previous<span> study</span></a>
+            <a class="next" {% if entry_next %}href="{{ root }}entry/{{ entry_next }}{{ ext }}{{ study_query() }}"{% else %}hidden{% endif %}>Next<span> study</span> {{ chevron() }}</a>
+        </div>
+    </nav>
+    <header class="record-title" id="study-details">
+        {% if entry.title %}
+        <div class="record-meta">
+            {{ study_id(entry) }}
+            <div class="result-meta">
+                {% if entry.sample_size %}<span>{{ entry.sample_size }} sample{{ '' if entry.sample_size == 1 else 's' }}</span>{% endif %}
+                {% if entry.library_strategy|display('') %}<span>{{ entry.library_strategy }}</span>{% endif %}
+                {% if stage %}<span>{{ stage }}</span>{% endif %}
+            </div>
+        </div>
+        {% endif %}
+        <h1>{{ entry.title|display('GEO series ' ~ entry.gse_id) }}</h1>
+        <nav class="record-sources" aria-label="Original sources">
+            {{ source('GEO', entry.gse_id, geo_url) }}
+            {% if entry.pmid and entry.pmid == entry.pmid %}
+            {{ source('PubMed', entry.pmid|int, 'https://pubmed.ncbi.nlm.nih.gov/' ~ entry.pmid|int ~ '/') }}
+            {% endif %}
+            {% if entry.pmcid %}
+            {{ source('PubMed Central', entry.pmcid, 'https://pmc.ncbi.nlm.nih.gov/articles/' ~ entry.pmcid ~ '/') }}
+            {% endif %}
+            {% if entry.doi %}{{ source('DOI', entry.doi, 'https://doi.org/' ~ entry.doi) }}{% endif %}
+        </nav>
+    </header>
+    <div class="record-content">
+        <div class="overview">
+            {% if show_topic %}
+            {{ prose('Publication topic', topic) }}
+            {% elif not referral %}
+            {{ prose('Study design', assay) }}
+            {% endif %}
+            {% if not groups and not entry.sample_size and not assay and not topic %}
+            <p class="muted">{% if entry.title %}The atlas has no sample count or study design for this series.{% else %}Only the accession is available in the atlas.{% endif %} See the original GEO record for details.</p>
+            {% elif not entry.sample_size %}
+            <p class="muted">Check the GEO record for the sample count.</p>
+            {% endif %}
+            {% if groups %}
+            <section class="sample-facts">
+                <h2>Sample characteristics</h2>
+                {# Preview distinct terms without assuming a sample count or pairing values across fields. #}
+                {% set summary = namespace(repeated=false) %}
+                {% for label, values in groups[:3] %}
+                    {% if values|unique(case_sensitive=true)|list|length < values|length %}{% set summary.repeated = true %}{% endif %}
+                {% endfor %}
+                {{ traits(groups[:3], summary.repeated) }}
+                {% if summary.repeated %}
+                <details class="more all-traits">
+                    <summary><span>Show all values, including repeats</span><span>Show distinct values</span></summary>
+                    {{ traits(groups) }}
+                </details>
+                {% elif groups|length > 3 %}
+                <details class="more">
+                    <summary><span>Show {{ groups|length - 3 }} more {{ 'characteristic' if groups|length == 4 else 'characteristics' }}</span><span>Show fewer characteristics</span></summary>
+                    {{ traits(groups[3:]) }}
+                </details>
+                {% endif %}
+            </section>
+            {% elif entry.sample_size %}
+            <p class="muted">No sample characteristics were recorded.</p>
+            {% endif %}
+        </div>
+        {% if has_pregnancy %}
+        {% set complication = entry.pregnancy_complications_list|display('') if entry.pregnancy_complications_list != 'None listed' else '' %}
+        {% set timing_label = stage or (entry.sampling_timing if entry.sampling_timing not in ('Not Provided', 'Not Applicable') else '') %}
+        {% set pregnancy_preview = [timing_label, complication, country]|select|join(' · ') %}
+        {% call chapter('pregnancy-context', 'Pregnancy and phenotype', pregnancy_preview or 'Timing, participants and complications') %}
+            {% if not show_topic %}{{ prose('Publication topic', topic) }}{% endif %}
+            <section>
+                <h2>Sampling</h2>
+                {{ fields([
+                    ('Timing', entry.sampling_timing),
+                    ('Single time point', entry.single_timepoint),
+                    ('Delivery before collection', entry.delivered_before_collection),
+                    ('Country of collection', entry.sample_country)
+                ]) }}
+            </section>
+            <section>
+                <h2>Pregnancy and offspring</h2>
+                {{ reporting([
+                    ('Gestational age at collection', entry.ga_collection_provided),
+                    ('Gestational age at delivery', entry.ga_delivery_provided),
+                    ('Birthweight', entry.birthweight_provided),
+                    ('Offspring weight at collection', entry.weight_at_collection_provided),
+                    ('Offspring sex', entry.sex_provided),
+                    ('Number of offspring per pregnancy', entry.offspring_number_provided),
+                    ('Mode of delivery', entry.delivery_mode_provided)
+                ]) }}
+            </section>
+            <section>
+                <h2>Parents and ancestry</h2>
+                {{ reporting([
+                    ('Maternal age at collection', entry.maternal_age_provided),
+                    ('Maternal height', entry.maternal_height_provided),
+                    ('Maternal pre-pregnancy weight', entry.maternal_weight_provided),
+                    ('Maternal pre-pregnancy BMI', entry.maternal_bmi_provided),
+                    ('Parity', entry.parity_provided),
+                    ('Gravidity', entry.gravidity_provided),
+                    ('Paternal age at collection', entry.paternal_age_provided),
+                    ('Paternal height', entry.paternal_height_provided),
+                    ('Paternal weight', entry.paternal_weight_provided),
+                    ('Self-reported maternal race or ethnicity', entry.race_ethnicity_provided),
+                    ('Genetic ancestry or strain', entry.genetic_ancestry_provided)
+                ]) }}
+            </section>
+            <section>
+                <h2>Phenotypes and complications</h2>
+                {{ fields([
+                    ('Samples from complicated pregnancies', entry.pregnancy_complications_collected),
+                    ('Pregnancy complications', entry.pregnancy_complications_list),
+                    ('Fetal complications listed', entry.fetal_complications_listed),
+                    ('Fetal complications', entry.fetal_complications_list)
+                ]) }}
+            </section>
+        {% endcall %}
+        {% else %}
+        <p class="muted annotation-status" id="pregnancy-context">No paper annotations are available for this study.{% if entry.pmid or entry.pmcid or entry.doi %} Check the linked publication for pregnancy details.{% endif %}</p>
+        {% endif %}
+        {% if entry.title or has_methods %}
+        {% set platform = entry.instrument_model|display('') or entry.data_type|display('') or entry.platform_id|display('') %}
+        {% call chapter('methods' if has_methods else 'assay', 'Assay and methods' if has_methods else 'Assay and platform', platform) %}
+            {% if entry.organism == 'Multiple species' %}{{ prose('Organisms', entry.organism_names) }}{% endif %}
+            {% if referral %}{{ prose('Study design', assay) }}{% endif %}
+            <h2>Assay</h2>
+            {{ fields([
+                ('Data type', entry.data_type),
+                ('Library strategy', entry.library_strategy),
+                ('Extracted molecule', entry.extracted_molecule),
+                ('Library source', entry.library_source),
+                ('Library selection', entry.library_selection),
+                ('Instrument model', entry.instrument_model)
+            ]) }}
+            <h2>Identifiers and files</h2>
+            {{ fields([
+                ('Platform ID', entry.platform_id),
+                ('SRA study ID', entry.sra_study_id),
+                ('BioProject ID', entry.bioproject_id),
+                ('File types', entry.file_types)
+            ]) }}
+            {{ prose('Extraction protocol', entry.extraction_protocol) }}
+            {{ prose('Data processing', entry.data_processing) }}
+        {% endcall %}
+        {% endif %}
+        {% if evidence or supplement_repairs %}
+        {% set topics = evidence|evidence_topics(supplement_repairs) %}
+        {% set questions = topics.values()|map('length')|sum %}
+        {% call chapter('evidence', 'Source evidence', questions ~ ' questions · ' ~ evidence|length ~ ' notes') %}
+            {% include "evidence.html" %}
+        {% endcall %}
+        {% endif %}
+        {% call chapter('submission', 'Submission and contacts', people.summary or entry.submission_date|display('')) %}
+            {{ contact_fields(people, entry.country, 'GEO', geo_url, studies_url) }}
+            {{ fields([
+                ('Sample collection center', entry.hospital_center), ('Submitted', entry.submission_date),
+                ('Last updated', entry.last_update_date)
+            ]) }}
+            {% if entry.superseries %}{{ fields([('Related GEO series', entry.superseries)]) }}{% endif %}
+            {% if entry.all_pmids and ',' in entry.all_pmids or entry.all_pmcids and ',' in entry.all_pmcids or entry.all_dois and ', ' in entry.all_dois %}
+            <h2>Publication identifiers</h2>
+            {{ fields([
+                ('PubMed', entry.all_pmids), ('PubMed Central', entry.all_pmcids), ('DOI', entry.all_dois)
+            ]) }}
+            {% endif %}
+        {% endcall %}
+    </div>
+</article>
+{% endblock %}
+{% block scripts %}
+<script src="{{ root }}static/entry.js?v=atlas-23" defer></script>
+{% endblock %}

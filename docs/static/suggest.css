@@ -1,0 +1,41 @@
+.suggestion { max-width:680px; padding-block:clamp(38px,6vw,88px); font-size: var(--body); }
+.suggestion > p { margin-top:14px; font-size:var(--lead); line-height:var(--reading-height); color:#405365; text-wrap:pretty; }
+.suggestion form, #receipt { margin-top:32px; }
+.suggestion label { display:block; min-width:0; font-weight: 500; }
+.suggestion :is(input,select,textarea) {
+    display:block; width:100%; font:inherit; color:var(--ink); font-weight: 400;
+    background:white; min-height:45px; padding:8px 12px; margin-top:6px;
+    border:1px solid #98a9b6; border-radius:3px;
+}
+.suggestion textarea { resize:vertical; }
+.suggestion :is(input,textarea)::placeholder { color:#647585; }
+.suggestion [aria-invalid] { border-color:#af4029; }
+.identifiers, .optional { display:grid; align-items:end; gap:18px; margin:20px 0 14px; }
+.identifiers { grid-template-columns:2fr auto 3fr; }
+.identifiers span { padding-bottom:10px; color:var(--muted); }
+.optional { grid-template-columns:1fr 1fr; margin-top:4px; }
+.optional .wide { grid-column:1/-1; }
+.suggestion summary { position:relative; padding:14px 24px 14px 0; color:var(--blue); font-weight: 500; }
+.suggestion summary span, #public-info, #mode { font-size: var(--ui); color:var(--muted); font-weight: 400; }
+.suggestion summary::after { content:"+"; position:absolute; right:2px; top:10px; font-size: var(--result-title); }
+.suggestion details[open] summary::after { content:"−"; }
+#public-info { margin-top:16px; }
+#mode { margin-top:4px; }
+#feedback:not(:empty) { margin-block:10px 14px; color:#93381e; }
+#feedback a, #receipt a { text-decoration:underline; }
+#receipt p { margin-block:10px 20px; }
+#receipt a { display:inline-block; margin-right:24px; }
+.suggestion button { margin-top:22px; }
+.suggestion button:disabled { opacity:.65; cursor:wait; }
+@media(max-width:540px) {
+    .suggestion { padding-block:26px 36px; }
+    .suggestion > p { margin-top:9px; }
+    .suggestion form { margin-top:21px; }
+    .suggestion summary { padding-block:12px; }
+    #public-info, #mode { font-size: var(--meta); line-height:1.35; }
+    .suggestion button { margin-top:16px; }
+    .identifiers, .optional { grid-template-columns:1fr; }
+    .identifiers { gap:12px; margin:12px 0 20px; }
+    .identifiers span { display:none; }
+    .identifiers label:last-child::before { content:"or "; font-weight: 400; color:var(--muted); }
+}

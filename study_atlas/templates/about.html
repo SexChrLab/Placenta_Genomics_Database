@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}About the atlas · Placenta Study Atlas{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ root }}static/reporting.css?v=atlas-18">{% endblock %}
+{% block main %}
+<article class="wrap about">
+    <div class="collection">
+        <header>
+            <h1>About the atlas</h1>
+            <p>The Placenta Study Atlas is a searchable index of placental omics data. It covers <a href="{{ studies_url }}">{{ "{:,}".format(atlas.total) }} GEO studies</a> and <a href="{{ root }}datasets{{ ext }}">{{ other.total }} datasets</a> from five other repositories, with links to the original records and supporting papers.</p>
+        </header>
+        <section class="figures" id="figures" aria-label="Atlas data">
+            <nav id="figure-nav" aria-label="Explore the atlas" hidden>
+                <a href="#species">Species in GEO</a>
+                <a href="#figure-2">Submissions by year</a>
+            </nav>
+            {% set callouts = {
+                'human': ('Human', 'M-6 104 H25 L90 158'),
+                'mouse': ('Mouse', 'M507 136 H479 L416 182'),
+                'other': ('Other species', 'M457 423 H433 L376 392'),
+                'mixed': ('Multiple species', 'M187 524 H226 L278 455')
+            } %}
+            <figure class="plate" id="species">
+                <div class="specimen">
+                    <svg viewBox="-168 -12 836 592" aria-hidden="true">
+                    {% for group in figure.groups %}
+                        <a href="{{ studies_url }}?{{ group.query }}" class="{{ group.key }}" data-group="{{ group.key }}" tabindex="-1">
+                            {{ study_dots(group, show_evidence=true) }}
+                            {% if group.key in callouts %}<path d="{{ callouts[group.key][1] }}"/>{% endif %}
+                        </a>
+                    {% endfor %}
+                    </svg>
+                    {% for group in figure.groups %}
+                    <a class="specimen-key {{ group.key }}" href="{{ studies_url }}?{{ group.query }}" data-group="{{ group.key }}">
+                        {{ callouts[group.key][0] if group.key in callouts else group.name }}
+                        <span data-all="{{ group.dots|length }}" data-linked="{{ group.linked }}">{{ group.dots|length }}</span>
+                    </a>
+                    {% endfor %}
+                </div>
+                <figcaption>
+                    <span>One dot per GEO study</span>
+                    <label hidden><input id="onlyEvidence" type="checkbox"> With evidence only</label>
+                </figcaption>
+            </figure>
+            {% include "timeline.html" %}
+        </section>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact the authors</h2>
+            <address>
+                Melissa A. Wilson, PhD<br>
+                <span>Corresponding author, <a href="https://irp.nih.gov/pi/melissa-wilson">Wilson Lab at NIH</a></span><br>
+                <a href="mailto:melissa.wilson3@nih.gov?subject=Placenta%20Study%20Atlas">melissa.wilson3@nih.gov</a>
+            </address>
+        </section>
+    </div>
+
+    {% include "reporting.html" %}
+
+    <section class="reading" id="sources" tabindex="-1">
+        <h2>Sources and methods</h2>
+        <p>We looked for placental omics datasets in the <a href="https://www.ncbi.nlm.nih.gov/geo/">Gene Expression Omnibus</a> (GEO), dbGaP, MassIVE, MetaboLights, Metabolomics Workbench and PRIDE. Each accession has its own record. A paper may describe several datasets, and a pregnancy may contribute several samples.</p>
+        <p>Our paper covers 2002–2025. It includes <a href="{{ studies_url }}?period=paper">{{ "{:,}".format(atlas.paper_total) }} GEO series</a> and <a href="{{ root }}datasets{{ ext }}?period=paper">{{ other.paper_total }} datasets from the other repositories</a>. We used submission dates where available and release dates otherwise. The full atlas includes earlier and later records.</p>
+        <p>GEO records list {{ "{:,}".format(atlas.sample_total) }} placental samples across all years. Check the original record if the sample count is missing or zero.</p>
+        <h3 id="evidence-notes">Reading the evidence</h3>
+        <p>{{ "{:,}".format(atlas.publication_links) }} GEO studies list a publication identifier. We have <a href="{{ studies_url }}?evidence=linked">source notes for {{ "{:,}".format(atlas.studies_with_evidence) }}</a>. Open <strong>Source evidence</strong> on a study page to see the passages behind each answer.</p>
+        <p>Two studies may both describe first-trimester samples. In one, researchers collected placental tissue at <a href="{{ root }}entry/29{{ ext }}#pregnancy-context">6–8 weeks</a>. In the other, they collected it at <a href="{{ root }}entry/187{{ ext }}#pregnancy-context">10–13 weeks</a>.</p>
+        <p>We used Gemini to extract information from papers and supplements. It can miss details. The confidence label is the model’s own assessment. When answers differ, the summary uses the one marked “Workbook answer”.</p>
+        <p>For questions about reporting, “No” means we found no mention of that detail in the sources we checked. Studies without annotations have no assessment.</p>
+        <p id="other-repositories">We matched the December 2026 annotations for <a href="{{ root }}datasets{{ ext }}">the other five repositories</a> by repository and accession. “Partial sources” means we could check only some of the listed material.</p>
+    </section>
+    <section class="reading" id="search-help" tabindex="-1">
+        <h2>Search help</h2>
+        <p>On either index, press <strong>⌘ K</strong> on Mac or <strong>Ctrl K</strong> on Windows to focus the search field.{% if static_site|default(false) %} Results update as you type.{% endif %}</p>
+        <p>Search by topic, accession, institution or DOI. In GEO you can also search by instrument, platform, BioProject or SRA study ID. You can narrow a search for <a href="{{ studies_url }}?q=preeclampsia&amp;organism=Homo+sapiens">human studies of preeclampsia</a> by pregnancy stage. Choosing two stages includes studies from either one.</p>
+        <p>To find a lab’s work, try a PI or corresponding author’s name, such as <a href="{{ studies_url }}?q=Geetu+Tuteja">Geetu Tuteja</a>. Both name orders work. You can also select a researcher’s name in the study details to find more records. For a common surname, use <strong>name:Li</strong> to exclude keyword matches. Lab membership is not recorded consistently, so this search can miss studies.</p>
+        <p>We assign a stage only when the sampling notes specify it. Sample country is where researchers collected the samples. To include studies of more than one species, search by scientific name.</p>
+        <p><strong>Submission year</strong> covers both endpoints. Set it to 2002–2025 to match the paper. For dbGaP we use the release year.</p>
+        <p><strong>With paper evidence</strong> limits results to studies with notes from a paper or supplement. Select a count in <strong>Breakdown</strong> to see the matching studies for that data type.</p>
+        <p><strong>Download CSV</strong> saves the full set of matching records across all pages.</p>
+    </section>
+</article>
+{% endblock %}
+{% block scripts %}
+<script src="{{ root }}static/figures.js?v=atlas-16" defer></script>
+<script src="{{ root }}static/about.js?v=atlas-16" defer></script>
+{% endblock %}
